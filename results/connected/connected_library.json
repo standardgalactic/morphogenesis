@@ -1,0 +1,227 @@
+{
+  "rooms": [
+    {
+      "name": "central_hall",
+      "width": 8,
+      "depth": 8,
+      "height": 3.0,
+      "thickness": 0.2,
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "yaw": 0.0
+    },
+    {
+      "name": "north_library",
+      "width": 6,
+      "depth": 8,
+      "height": 3.0,
+      "thickness": 0.2,
+      "translation": [
+        0.0,
+        13.399999999999999,
+        0.0
+      ],
+      "yaw": 0.0
+    },
+    {
+      "name": "south_library",
+      "width": 6,
+      "depth": 8,
+      "height": 3.0,
+      "thickness": 0.2,
+      "translation": [
+        -5.143516556418884e-16,
+        -13.399999999999999,
+        0.0
+      ],
+      "yaw": 3.141592653589793
+    },
+    {
+      "name": "east_library",
+      "width": 6,
+      "depth": 8,
+      "height": 3.0,
+      "thickness": 0.2,
+      "translation": [
+        13.399999999999999,
+        2.571758278209442e-16,
+        0.0
+      ],
+      "yaw": -1.5707963267948966
+    },
+    {
+      "name": "west_library",
+      "width": 6,
+      "depth": 8,
+      "height": 3.0,
+      "thickness": 0.2,
+      "translation": [
+        -13.399999999999999,
+        2.571758278209442e-16,
+        0.0
+      ],
+      "yaw": 1.5707963267948966
+    }
+  ],
+  "connections": [
+    [
+      [
+        "central_hall",
+        "north"
+      ],
+      [
+        "north_library",
+        "south"
+      ]
+    ],
+    [
+      [
+        "central_hall",
+        "south"
+      ],
+      [
+        "south_library",
+        "south"
+      ]
+    ],
+    [
+      [
+        "central_hall",
+        "east"
+      ],
+      [
+        "east_library",
+        "south"
+      ]
+    ],
+    [
+      [
+        "central_hall",
+        "west"
+      ],
+      [
+        "west_library",
+        "south"
+      ]
+    ]
+  ],
+  "corridors": [
+    {
+      "name": "central_hall__north_library",
+      "length": 5,
+      "width": 1.2,
+      "height": 2.2,
+      "thickness": 0.2,
+      "translation": [
+        0.0,
+        6.7,
+        0.0
+      ],
+      "yaw": 0.0
+    },
+    {
+      "name": "central_hall__south_library",
+      "length": 5,
+      "width": 1.2,
+      "height": 2.2,
+      "thickness": 0.2,
+      "translation": [
+        0.0,
+        -6.7,
+        0.0
+      ],
+      "yaw": -3.141592653589793
+    },
+    {
+      "name": "central_hall__east_library",
+      "length": 5,
+      "width": 1.2,
+      "height": 2.2,
+      "thickness": 0.2,
+      "translation": [
+        6.7,
+        0.0,
+        0.0
+      ],
+      "yaw": -1.5707963267948966
+    },
+    {
+      "name": "central_hall__west_library",
+      "length": 5,
+      "width": 1.2,
+      "height": 2.2,
+      "thickness": 0.2,
+      "translation": [
+        -6.7,
+        0.0,
+        0.0
+      ],
+      "yaw": 1.5707963267948966
+    }
+  ],
+  "corridor_connections": [
+    {
+      "corridor": "central_hall__north_library",
+      "source": [
+        "central_hall",
+        "north"
+      ],
+      "destination": [
+        "north_library",
+        "south"
+      ]
+    },
+    {
+      "corridor": "central_hall__south_library",
+      "source": [
+        "central_hall",
+        "south"
+      ],
+      "destination": [
+        "south_library",
+        "south"
+      ]
+    },
+    {
+      "corridor": "central_hall__east_library",
+      "source": [
+        "central_hall",
+        "east"
+      ],
+      "destination": [
+        "east_library",
+        "south"
+      ]
+    },
+    {
+      "corridor": "central_hall__west_library",
+      "source": [
+        "central_hall",
+        "west"
+      ],
+      "destination": [
+        "west_library",
+        "south"
+      ]
+    }
+  ],
+  "topology": {
+    "vertices": 720,
+    "edges": 1112,
+    "faces": 556,
+    "euler_characteristic": 164,
+    "connected_components": 86,
+    "boundary_edges": 0,
+    "boundary_components": 0,
+    "nonmanifold_edges": 0,
+    "nonmanifold_vertices": 0,
+    "manifold": true,
+    "closed": true,
+    "orientable": true,
+    "genus": null,
+    "crosscaps": null
+  }
+}

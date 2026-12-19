@@ -1,0 +1,274 @@
+{
+  "rooms": [
+    {
+      "name": "reception",
+      "width": 5,
+      "depth": 5,
+      "height": 3.0,
+      "thickness": 0.2,
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "yaw": 0.0
+    },
+    {
+      "name": "junction",
+      "width": 8,
+      "depth": 8,
+      "height": 3.0,
+      "thickness": 0.2,
+      "translation": [
+        0.0,
+        10.9,
+        0.0
+      ],
+      "yaw": 0.0
+    },
+    {
+      "name": "east_archive",
+      "width": 6,
+      "depth": 7,
+      "height": 3.0,
+      "thickness": 0.2,
+      "translation": [
+        11.899999999999999,
+        10.9,
+        0.0
+      ],
+      "yaw": -1.5707963267948966
+    },
+    {
+      "name": "east_repository",
+      "width": 7,
+      "depth": 7,
+      "height": 3.0,
+      "thickness": 0.2,
+      "translation": [
+        25.299999999999997,
+        10.9,
+        0.0
+      ],
+      "yaw": -1.5707963267948966
+    },
+    {
+      "name": "west_archive",
+      "width": 6,
+      "depth": 7,
+      "height": 3.0,
+      "thickness": 0.2,
+      "translation": [
+        -11.899999999999999,
+        10.9,
+        0.0
+      ],
+      "yaw": 1.5707963267948966
+    },
+    {
+      "name": "west_repository",
+      "width": 7,
+      "depth": 7,
+      "height": 3.0,
+      "thickness": 0.2,
+      "translation": [
+        -25.299999999999997,
+        10.9,
+        0.0
+      ],
+      "yaw": 1.5707963267948966
+    }
+  ],
+  "connections": [
+    [
+      [
+        "reception",
+        "north"
+      ],
+      [
+        "junction",
+        "south"
+      ]
+    ],
+    [
+      [
+        "junction",
+        "east"
+      ],
+      [
+        "east_archive",
+        "south"
+      ]
+    ],
+    [
+      [
+        "east_archive",
+        "north"
+      ],
+      [
+        "east_repository",
+        "south"
+      ]
+    ],
+    [
+      [
+        "junction",
+        "west"
+      ],
+      [
+        "west_archive",
+        "south"
+      ]
+    ],
+    [
+      [
+        "west_archive",
+        "north"
+      ],
+      [
+        "west_repository",
+        "south"
+      ]
+    ]
+  ],
+  "corridors": [
+    {
+      "name": "reception__junction",
+      "length": 4,
+      "width": 1.2,
+      "height": 2.2,
+      "thickness": 0.2,
+      "translation": [
+        0.0,
+        4.7,
+        0.0
+      ],
+      "yaw": 0.0
+    },
+    {
+      "name": "junction__east_archive",
+      "length": 4,
+      "width": 1.2,
+      "height": 2.2,
+      "thickness": 0.2,
+      "translation": [
+        6.2,
+        10.9,
+        0.0
+      ],
+      "yaw": -1.5707963267948966
+    },
+    {
+      "name": "east_archive__east_repository",
+      "length": 6,
+      "width": 1.2,
+      "height": 2.2,
+      "thickness": 0.2,
+      "translation": [
+        18.599999999999998,
+        10.9,
+        0.0
+      ],
+      "yaw": -1.5707963267948966
+    },
+    {
+      "name": "junction__west_archive",
+      "length": 4,
+      "width": 1.2,
+      "height": 2.2,
+      "thickness": 0.2,
+      "translation": [
+        -6.2,
+        10.9,
+        0.0
+      ],
+      "yaw": 1.5707963267948966
+    },
+    {
+      "name": "west_archive__west_repository",
+      "length": 6,
+      "width": 1.2,
+      "height": 2.2,
+      "thickness": 0.2,
+      "translation": [
+        -18.599999999999998,
+        10.9,
+        0.0
+      ],
+      "yaw": 1.5707963267948966
+    }
+  ],
+  "corridor_connections": [
+    {
+      "corridor": "reception__junction",
+      "source": [
+        "reception",
+        "north"
+      ],
+      "destination": [
+        "junction",
+        "south"
+      ]
+    },
+    {
+      "corridor": "junction__east_archive",
+      "source": [
+        "junction",
+        "east"
+      ],
+      "destination": [
+        "east_archive",
+        "south"
+      ]
+    },
+    {
+      "corridor": "east_archive__east_repository",
+      "source": [
+        "east_archive",
+        "north"
+      ],
+      "destination": [
+        "east_repository",
+        "south"
+      ]
+    },
+    {
+      "corridor": "junction__west_archive",
+      "source": [
+        "junction",
+        "west"
+      ],
+      "destination": [
+        "west_archive",
+        "south"
+      ]
+    },
+    {
+      "corridor": "west_archive__west_repository",
+      "source": [
+        "west_archive",
+        "north"
+      ],
+      "destination": [
+        "west_repository",
+        "south"
+      ]
+    }
+  ],
+  "topology": {
+    "vertices": 880,
+    "edges": 1360,
+    "faces": 680,
+    "euler_characteristic": 200,
+    "connected_components": 105,
+    "boundary_edges": 0,
+    "boundary_components": 0,
+    "nonmanifold_edges": 0,
+    "nonmanifold_vertices": 0,
+    "manifold": true,
+    "closed": true,
+    "orientable": true,
+    "genus": null,
+    "crosscaps": null
+  }
+}

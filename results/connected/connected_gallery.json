@@ -1,0 +1,227 @@
+{
+  "rooms": [
+    {
+      "name": "entrance",
+      "width": 5,
+      "depth": 5,
+      "height": 3.0,
+      "thickness": 0.2,
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "yaw": 0.0
+    },
+    {
+      "name": "gallery_1",
+      "width": 6,
+      "depth": 8,
+      "height": 3.0,
+      "thickness": 0.2,
+      "translation": [
+        0.0,
+        9.9,
+        0.0
+      ],
+      "yaw": 0.0
+    },
+    {
+      "name": "gallery_2",
+      "width": 6,
+      "depth": 8,
+      "height": 3.0,
+      "thickness": 0.2,
+      "translation": [
+        0.0,
+        22.3,
+        0.0
+      ],
+      "yaw": 0.0
+    },
+    {
+      "name": "gallery_3",
+      "width": 6,
+      "depth": 8,
+      "height": 3.0,
+      "thickness": 0.2,
+      "translation": [
+        0.0,
+        35.7,
+        0.0
+      ],
+      "yaw": 0.0
+    },
+    {
+      "name": "gallery_4",
+      "width": 6,
+      "depth": 8,
+      "height": 3.0,
+      "thickness": 0.2,
+      "translation": [
+        0.0,
+        50.10000000000001,
+        0.0
+      ],
+      "yaw": 0.0
+    }
+  ],
+  "connections": [
+    [
+      [
+        "entrance",
+        "north"
+      ],
+      [
+        "gallery_1",
+        "south"
+      ]
+    ],
+    [
+      [
+        "gallery_1",
+        "north"
+      ],
+      [
+        "gallery_2",
+        "south"
+      ]
+    ],
+    [
+      [
+        "gallery_2",
+        "north"
+      ],
+      [
+        "gallery_3",
+        "south"
+      ]
+    ],
+    [
+      [
+        "gallery_3",
+        "north"
+      ],
+      [
+        "gallery_4",
+        "south"
+      ]
+    ]
+  ],
+  "corridors": [
+    {
+      "name": "entrance__gallery_1",
+      "length": 3,
+      "width": 1.2,
+      "height": 2.2,
+      "thickness": 0.2,
+      "translation": [
+        0.0,
+        4.2,
+        0.0
+      ],
+      "yaw": 0.0
+    },
+    {
+      "name": "gallery_1__gallery_2",
+      "length": 4,
+      "width": 1.2,
+      "height": 2.2,
+      "thickness": 0.2,
+      "translation": [
+        0.0,
+        16.1,
+        0.0
+      ],
+      "yaw": 0.0
+    },
+    {
+      "name": "gallery_2__gallery_3",
+      "length": 5,
+      "width": 1.2,
+      "height": 2.2,
+      "thickness": 0.2,
+      "translation": [
+        0.0,
+        29.0,
+        0.0
+      ],
+      "yaw": 0.0
+    },
+    {
+      "name": "gallery_3__gallery_4",
+      "length": 6,
+      "width": 1.2,
+      "height": 2.2,
+      "thickness": 0.2,
+      "translation": [
+        0.0,
+        42.900000000000006,
+        0.0
+      ],
+      "yaw": 0.0
+    }
+  ],
+  "corridor_connections": [
+    {
+      "corridor": "entrance__gallery_1",
+      "source": [
+        "entrance",
+        "north"
+      ],
+      "destination": [
+        "gallery_1",
+        "south"
+      ]
+    },
+    {
+      "corridor": "gallery_1__gallery_2",
+      "source": [
+        "gallery_1",
+        "north"
+      ],
+      "destination": [
+        "gallery_2",
+        "south"
+      ]
+    },
+    {
+      "corridor": "gallery_2__gallery_3",
+      "source": [
+        "gallery_2",
+        "north"
+      ],
+      "destination": [
+        "gallery_3",
+        "south"
+      ]
+    },
+    {
+      "corridor": "gallery_3__gallery_4",
+      "source": [
+        "gallery_3",
+        "north"
+      ],
+      "destination": [
+        "gallery_4",
+        "south"
+      ]
+    }
+  ],
+  "topology": {
+    "vertices": 720,
+    "edges": 1112,
+    "faces": 556,
+    "euler_characteristic": 164,
+    "connected_components": 86,
+    "boundary_edges": 0,
+    "boundary_components": 0,
+    "nonmanifold_edges": 0,
+    "nonmanifold_vertices": 0,
+    "manifold": true,
+    "closed": true,
+    "orientable": true,
+    "genus": null,
+    "crosscaps": null
+  }
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "vertices": 720,
+    "edges": 1112,
+    "faces": 556,
+    "euler_characteristic": 164,
+    "connected_components": 86,
+    "boundary_edges": 0,
+    "boundary_components": 0,
+    "nonmanifold_edges": 0,
+    "nonmanifold_vertices": 0,
+    "manifold": true,
+    "closed": true,
+    "orientable": true,
+    "genus": null,
+    "crosscaps": null,
+    "name": "connected_gallery",
+    "seconds": 0.4914667599950917,
+    "blend_bytes": 892056,
+    "glb_bytes": 59404,
+    "assets": {
+      "blend": "assets/connected/connected_gallery.blend",
+      "glb": "assets/connected/connected_gallery.glb"
+    }
+  },
+  {
+    "vertices": 720,
+    "edges": 1112,
+    "faces": 556,
+    "euler_characteristic": 164,
+    "connected_components": 86,
+    "boundary_edges": 0,
+    "boundary_components": 0,
+    "nonmanifold_edges": 0,
+    "nonmanifold_vertices": 0,
+    "manifold": true,
+    "closed": true,
+    "orientable": true,
+    "genus": null,
+    "crosscaps": null,
+    "name": "connected_library",
+    "seconds": 0.034799816996383015,
+    "blend_bytes": 892056,
+    "glb_bytes": 59408,
+    "assets": {
+      "blend": "assets/connected/connected_library.blend",
+      "glb": "assets/connected/connected_library.glb"
+    }
+  },
+  {
+    "vertices": 880,
+    "edges": 1360,
+    "faces": 680,
+    "euler_characteristic": 200,
+    "connected_components": 105,
+    "boundary_edges": 0,
+    "boundary_components": 0,
+    "nonmanifold_edges": 0,
+    "nonmanifold_vertices": 0,
+    "manifold": true,
+    "closed": true,
+    "orientable": true,
+    "genus": null,
+    "crosscaps": null,
+    "name": "connected_archive",
+    "seconds": 0.02234057900204789,
+    "blend_bytes": 903640,
+    "glb_bytes": 72384,
+    "assets": {
+      "blend": "assets/connected/connected_archive.blend",
+      "glb": "assets/connected/connected_archive.glb"
+    }
+  }
+]
