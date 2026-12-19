@@ -1,0 +1,177 @@
+{
+  "library": {
+    "coverage": {
+      "entities": 9,
+      "relations": 9,
+      "bindings": 11,
+      "rooms": 5,
+      "represented_entities": 8,
+      "unrepresented_entities": [
+        "synthetic:7ba0cf6dd8b2299ff263e8b3c40c897a13198bf785dfc0303426b01dffb134b4"
+      ],
+      "coverage_ratio": 0.8888888888888888,
+      "occupied_rooms": 5,
+      "empty_rooms": [],
+      "room_occupation_ratio": 1.0,
+      "multiply_located_entities": [
+        "synthetic:88a8e09d06ae58d9612e0e554328ce0a469074b1f002c2eeed8f4eb21ce29154",
+        "synthetic:cad944669a01dd695c521a6f109ecaef5e0fd2642929dde396ded321b264cd78",
+        "synthetic:d802d9db5ff72255575458d78156401e218e54918c58b29f2414f401210f2325"
+      ],
+      "entity_kinds": {
+        "collection": 2,
+        "concept": 1,
+        "document": 6
+      },
+      "relationship_kinds": {
+        "applies": 1,
+        "contains": 4,
+        "elaborated_by": 1,
+        "related_to": 3
+      }
+    },
+    "search_results": [
+      {
+        "identifier": "synthetic:c1fccc497544525eb76779683f71f1eb0851be43f018f70fef8f6f194a60f828",
+        "title": "Computational Geometry",
+        "kind": "document",
+        "score": 4
+      },
+      {
+        "identifier": "synthetic:d802d9db5ff72255575458d78156401e218e54918c58b29f2414f401210f2325",
+        "title": "Differential Geometry",
+        "kind": "concept",
+        "score": 3
+      },
+      {
+        "identifier": "synthetic:b205a3abbd4b45ce3439e0ad629a83fc9207f11d3fe2722cc9ad13308819c403",
+        "title": "Curvature and Geometric Evolution",
+        "kind": "document",
+        "score": 1
+      },
+      {
+        "identifier": "synthetic:e2b4fb66b0685a089742235a2a755c4a3793cf04d973b8bd5585dd879ed853d5",
+        "title": "Field Dynamics",
+        "kind": "document",
+        "score": 1
+      },
+      {
+        "identifier": "synthetic:88a8e09d06ae58d9612e0e554328ce0a469074b1f002c2eeed8f4eb21ce29154",
+        "title": "Mathematical Collection",
+        "kind": "collection",
+        "score": 1
+      },
+      {
+        "identifier": "synthetic:17f990cbfbb5135c9725c67b580b615cb42e5686477ef2a70666fac045195f01",
+        "title": "Topological Invariants",
+        "kind": "document",
+        "score": 1
+      }
+    ],
+    "navigation": [
+      {
+        "agent": "pedestrian",
+        "destination": {
+          "entity": "synthetic:b205a3abbd4b45ce3439e0ad629a83fc9207f11d3fe2722cc9ad13308819c403",
+          "title": "Curvature and Geometric Evolution",
+          "destination": "mathematics",
+          "bindings": [
+            {
+              "entity": "synthetic:b205a3abbd4b45ce3439e0ad629a83fc9207f11d3fe2722cc9ad13308819c403",
+              "room": "mathematics",
+              "furnishing": "collection_shelf",
+              "role": "document"
+            }
+          ],
+          "path": {
+            "rooms": [
+              "entrance",
+              "mathematics"
+            ],
+            "distance": 13.399999999999999,
+            "connections": 1,
+            "minimum_width": 1.2,
+            "minimum_height": 2.2,
+            "maximum_step": 0.0
+          }
+        }
+      },
+      {
+        "agent": "wide_occupant",
+        "destination": null
+      },
+      {
+        "agent": "compact_robot",
+        "destination": {
+          "entity": "synthetic:b205a3abbd4b45ce3439e0ad629a83fc9207f11d3fe2722cc9ad13308819c403",
+          "title": "Curvature and Geometric Evolution",
+          "destination": "mathematics",
+          "bindings": [
+            {
+              "entity": "synthetic:b205a3abbd4b45ce3439e0ad629a83fc9207f11d3fe2722cc9ad13308819c403",
+              "room": "mathematics",
+              "furnishing": "collection_shelf",
+              "role": "document"
+            }
+          ],
+          "path": {
+            "rooms": [
+              "entrance",
+              "mathematics"
+            ],
+            "distance": 13.399999999999999,
+            "connections": 1,
+            "minimum_width": 1.2,
+            "minimum_height": 2.2,
+            "maximum_step": 0.0
+          }
+        }
+      },
+      {
+        "agent": "tall_occupant",
+        "destination": null
+      }
+    ],
+    "fingerprint": "d5689ea51d77cde5f1d52b4ee29677e039dde75e2c341067d34e38e8f23523f7",
+    "total_seconds": 0.002209924001363106
+  },
+  "scaling": [
+    {
+      "entities": 100,
+      "bindings": 100,
+      "search_matches": 10,
+      "coverage_ratio": 1.0,
+      "serialized_bytes": 55563,
+      "construction_seconds": 0.0024513610114809126,
+      "analysis_seconds": 0.0008560539863537997,
+      "serialization_seconds": 0.002261674002511427,
+      "restoration_seconds": 0.003628300008131191,
+      "total_seconds": 0.011546527006430551
+    },
+    {
+      "entities": 1000,
+      "bindings": 1000,
+      "search_matches": 100,
+      "coverage_ratio": 1.0,
+      "serialized_bytes": 551463,
+      "construction_seconds": 0.023992475005798042,
+      "analysis_seconds": 0.001838840005802922,
+      "serialization_seconds": 0.021821089991135523,
+      "restoration_seconds": 0.03320198200526647,
+      "total_seconds": 0.10257252400333527
+    },
+    {
+      "entities": 5000,
+      "bindings": 5000,
+      "search_matches": 500,
+      "coverage_ratio": 1.0,
+      "serialized_bytes": 2755463,
+      "construction_seconds": 0.10704849599278532,
+      "analysis_seconds": 0.011939295000047423,
+      "serialization_seconds": 0.11967893900873605,
+      "restoration_seconds": 0.1761799709929619,
+      "total_seconds": 0.5258494820009219
+    }
+  ],
+  "total_seconds": 0.6431838379940018
+}

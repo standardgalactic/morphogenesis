@@ -1,0 +1,269 @@
+{
+  "fingerprint": "d5689ea51d77cde5f1d52b4ee29677e039dde75e2c341067d34e38e8f23523f7",
+  "registry": {
+    "entities": [
+      {
+        "categories": [
+          "mathematics"
+        ],
+        "description": "",
+        "identifier": "synthetic:17f990cbfbb5135c9725c67b580b615cb42e5686477ef2a70666fac045195f01",
+        "kind": "document",
+        "source": "",
+        "tags": [
+          "geometry",
+          "topology"
+        ],
+        "title": "Topological Invariants"
+      },
+      {
+        "categories": [
+          "philosophy"
+        ],
+        "description": "",
+        "identifier": "synthetic:2d4d0c7924d96798ac7098982abf4173f1beeb312fda2b5c7a7ce112948edd8e",
+        "kind": "document",
+        "source": "",
+        "tags": [
+          "constraints",
+          "logic"
+        ],
+        "title": "Constraint and Logical Inference"
+      },
+      {
+        "categories": [
+          "mathematics"
+        ],
+        "description": "",
+        "identifier": "synthetic:7ba0cf6dd8b2299ff263e8b3c40c897a13198bf785dfc0303426b01dffb134b4",
+        "kind": "document",
+        "source": "",
+        "tags": [
+          "draft"
+        ],
+        "title": "Unassigned Research Notes"
+      },
+      {
+        "categories": [
+          "mathematics"
+        ],
+        "description": "",
+        "identifier": "synthetic:88a8e09d06ae58d9612e0e554328ce0a469074b1f002c2eeed8f4eb21ce29154",
+        "kind": "collection",
+        "source": "",
+        "tags": [
+          "algebra",
+          "geometry"
+        ],
+        "title": "Mathematical Collection"
+      },
+      {
+        "categories": [
+          "mathematics"
+        ],
+        "description": "",
+        "identifier": "synthetic:b205a3abbd4b45ce3439e0ad629a83fc9207f11d3fe2722cc9ad13308819c403",
+        "kind": "document",
+        "source": "",
+        "tags": [
+          "curvature",
+          "geometry"
+        ],
+        "title": "Curvature and Geometric Evolution"
+      },
+      {
+        "categories": [
+          "computation"
+        ],
+        "description": "",
+        "identifier": "synthetic:c1fccc497544525eb76779683f71f1eb0851be43f018f70fef8f6f194a60f828",
+        "kind": "document",
+        "source": "",
+        "tags": [
+          "algorithms",
+          "geometry"
+        ],
+        "title": "Computational Geometry"
+      },
+      {
+        "categories": [
+          "physics"
+        ],
+        "description": "",
+        "identifier": "synthetic:cad944669a01dd695c521a6f109ecaef5e0fd2642929dde396ded321b264cd78",
+        "kind": "collection",
+        "source": "",
+        "tags": [
+          "dynamics",
+          "fields"
+        ],
+        "title": "Physical Sciences Collection"
+      },
+      {
+        "categories": [
+          "mathematics"
+        ],
+        "description": "",
+        "identifier": "synthetic:d802d9db5ff72255575458d78156401e218e54918c58b29f2414f401210f2325",
+        "kind": "concept",
+        "source": "",
+        "tags": [
+          "curvature",
+          "manifold"
+        ],
+        "title": "Differential Geometry"
+      },
+      {
+        "categories": [
+          "physics"
+        ],
+        "description": "",
+        "identifier": "synthetic:e2b4fb66b0685a089742235a2a755c4a3793cf04d973b8bd5585dd879ed853d5",
+        "kind": "document",
+        "source": "",
+        "tags": [
+          "fields",
+          "geometry"
+        ],
+        "title": "Field Dynamics"
+      }
+    ],
+    "relations": [
+      {
+        "destination": "synthetic:d802d9db5ff72255575458d78156401e218e54918c58b29f2414f401210f2325",
+        "relationship": "related_to",
+        "source": "synthetic:17f990cbfbb5135c9725c67b580b615cb42e5686477ef2a70666fac045195f01"
+      },
+      {
+        "destination": "synthetic:c1fccc497544525eb76779683f71f1eb0851be43f018f70fef8f6f194a60f828",
+        "relationship": "related_to",
+        "source": "synthetic:2d4d0c7924d96798ac7098982abf4173f1beeb312fda2b5c7a7ce112948edd8e"
+      },
+      {
+        "destination": "synthetic:17f990cbfbb5135c9725c67b580b615cb42e5686477ef2a70666fac045195f01",
+        "relationship": "contains",
+        "source": "synthetic:88a8e09d06ae58d9612e0e554328ce0a469074b1f002c2eeed8f4eb21ce29154"
+      },
+      {
+        "destination": "synthetic:b205a3abbd4b45ce3439e0ad629a83fc9207f11d3fe2722cc9ad13308819c403",
+        "relationship": "contains",
+        "source": "synthetic:88a8e09d06ae58d9612e0e554328ce0a469074b1f002c2eeed8f4eb21ce29154"
+      },
+      {
+        "destination": "synthetic:d802d9db5ff72255575458d78156401e218e54918c58b29f2414f401210f2325",
+        "relationship": "contains",
+        "source": "synthetic:88a8e09d06ae58d9612e0e554328ce0a469074b1f002c2eeed8f4eb21ce29154"
+      },
+      {
+        "destination": "synthetic:d802d9db5ff72255575458d78156401e218e54918c58b29f2414f401210f2325",
+        "relationship": "applies",
+        "source": "synthetic:c1fccc497544525eb76779683f71f1eb0851be43f018f70fef8f6f194a60f828"
+      },
+      {
+        "destination": "synthetic:e2b4fb66b0685a089742235a2a755c4a3793cf04d973b8bd5585dd879ed853d5",
+        "relationship": "contains",
+        "source": "synthetic:cad944669a01dd695c521a6f109ecaef5e0fd2642929dde396ded321b264cd78"
+      },
+      {
+        "destination": "synthetic:b205a3abbd4b45ce3439e0ad629a83fc9207f11d3fe2722cc9ad13308819c403",
+        "relationship": "elaborated_by",
+        "source": "synthetic:d802d9db5ff72255575458d78156401e218e54918c58b29f2414f401210f2325"
+      },
+      {
+        "destination": "synthetic:b205a3abbd4b45ce3439e0ad629a83fc9207f11d3fe2722cc9ad13308819c403",
+        "relationship": "related_to",
+        "source": "synthetic:e2b4fb66b0685a089742235a2a755c4a3793cf04d973b8bd5585dd879ed853d5"
+      }
+    ]
+  },
+  "schema_version": 1,
+  "spatial": {
+    "bindings": [
+      {
+        "entity": "synthetic:17f990cbfbb5135c9725c67b580b615cb42e5686477ef2a70666fac045195f01",
+        "furnishing": "collection_shelf",
+        "role": "document",
+        "room": "mathematics"
+      },
+      {
+        "entity": "synthetic:2d4d0c7924d96798ac7098982abf4173f1beeb312fda2b5c7a7ce112948edd8e",
+        "furnishing": null,
+        "role": "document",
+        "room": "philosophy"
+      },
+      {
+        "entity": "synthetic:88a8e09d06ae58d9612e0e554328ce0a469074b1f002c2eeed8f4eb21ce29154",
+        "furnishing": null,
+        "role": "index",
+        "room": "entrance"
+      },
+      {
+        "entity": "synthetic:88a8e09d06ae58d9612e0e554328ce0a469074b1f002c2eeed8f4eb21ce29154",
+        "furnishing": "collection_shelf",
+        "role": "collection",
+        "room": "mathematics"
+      },
+      {
+        "entity": "synthetic:b205a3abbd4b45ce3439e0ad629a83fc9207f11d3fe2722cc9ad13308819c403",
+        "furnishing": "collection_shelf",
+        "role": "document",
+        "room": "mathematics"
+      },
+      {
+        "entity": "synthetic:c1fccc497544525eb76779683f71f1eb0851be43f018f70fef8f6f194a60f828",
+        "furnishing": "algorithm_panel",
+        "role": "exhibit",
+        "room": "computation"
+      },
+      {
+        "entity": "synthetic:cad944669a01dd695c521a6f109ecaef5e0fd2642929dde396ded321b264cd78",
+        "furnishing": null,
+        "role": "index",
+        "room": "entrance"
+      },
+      {
+        "entity": "synthetic:cad944669a01dd695c521a6f109ecaef5e0fd2642929dde396ded321b264cd78",
+        "furnishing": null,
+        "role": "collection",
+        "room": "physics"
+      },
+      {
+        "entity": "synthetic:d802d9db5ff72255575458d78156401e218e54918c58b29f2414f401210f2325",
+        "furnishing": "algorithm_panel",
+        "role": "cross_reference",
+        "room": "computation"
+      },
+      {
+        "entity": "synthetic:d802d9db5ff72255575458d78156401e218e54918c58b29f2414f401210f2325",
+        "furnishing": "geometry_panel",
+        "role": "exhibit",
+        "room": "mathematics"
+      },
+      {
+        "entity": "synthetic:e2b4fb66b0685a089742235a2a755c4a3793cf04d973b8bd5585dd879ed853d5",
+        "furnishing": "field_panel",
+        "role": "exhibit",
+        "room": "physics"
+      }
+    ],
+    "furnishings": {
+      "computation": [
+        "algorithm_panel"
+      ],
+      "mathematics": [
+        "collection_shelf",
+        "geometry_panel"
+      ],
+      "physics": [
+        "field_panel"
+      ]
+    },
+    "rooms": [
+      "computation",
+      "entrance",
+      "mathematics",
+      "philosophy",
+      "physics"
+    ]
+  }
+}

@@ -104,3 +104,8 @@ grammars:
 
 furnishings:
 >timeout -k 1s 5s python3 experiments/architecture/furnishing_catalogue.py
+
+.PHONY: semantics
+
+semantics:
+>timeout -k 1s 5s python3 experiments/spatial/semantic_catalogue.py
