@@ -5,6 +5,7 @@
     const collision = globalThis.MorphCollision;
     const wayfinding = globalThis.MorphWayfinding;
     const inspection = globalThis.MorphInspection;
+    const discovery = globalThis.MorphDiscovery;
     const $ = id => document.getElementById(id);
 
     if (!scene || !collision || !wayfinding || !inspection) {
@@ -267,6 +268,7 @@
             source.textContent = doc.source || "No source URL.";
         }
 
+        renderRelated("inspection-related", doc);
         $("looked-at").hidden = true;
 
         dialog.showModal();
@@ -351,11 +353,58 @@
             `${Math.min(100, matches.length)} of ${matches.length} matches`;
     }
 
+    function renderRelated(id, doc) {
+        const section = $(id);
+        if (!section || !discovery) return;
+
+        const entries = doc
+            ? discovery.related(scene, doc.identifier, documents)
+            : [];
+        const count = discovery.render(
+            section.querySelector(".related-list"),
+            entries,
+            roomTitle,
+            navigateRelated
+        );
+
+        section.hidden = count === 0;
+    }
+
+    function navigateRelated(identifier) {
+        const doc = documents.get(identifier);
+        if (!doc) return;
+
+        // Keep the destination visible even when the old scope or query
+        // would exclude it.
+        $("scope").value = "all";
+        $("search").value = "";
+        selectDocument(identifier);
+        refreshDirectory();
+
+        if ($("documents").value !== identifier) {
+            $("search").value = doc.title;
+            refreshDirectory();
+        }
+
+        if (dialog.open) dialog.close();
+        canvas.focus();
+    }
+
     function showDocument() {
-        selected = $("documents").value || null;
+        selectDocument($("documents").value || null);
+    }
+
+    function selectDocument(identifier) {
+        selected = identifier;
         const doc = documents.get(selected);
 
-        if (!doc) return;
+        if (!doc) {
+            $("details").textContent = "Select a document from the directory.";
+            $("source").replaceChildren();
+            renderRelated("directory-related", null);
+            refreshRoute();
+            return;
+        }
 
         $("details").textContent =
             `${doc.title}\nRoom: ${roomTitle(doc.room)}\nShelf: ${doc.furnishing}`;
@@ -387,6 +436,7 @@
             $("source").textContent = doc.source || "No source URL.";
         }
 
+        renderRelated("directory-related", doc);
         refreshRoute();
     }
 

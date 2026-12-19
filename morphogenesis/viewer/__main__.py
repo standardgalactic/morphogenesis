@@ -11,6 +11,7 @@ from morphogenesis.corpus.realization import realize_corpus
 from morphogenesis.spatial.admissibility import AGENT_PROFILES
 
 from .scene import build_scene
+from .discovery import build_discovery
 
 
 def main():
@@ -24,14 +25,19 @@ def main():
         "--lexical-order", action="store_true",
         help="Supplement semantic cartography with title and abstract affinities",
     )
+    parser.add_argument(
+        "--discover", action="store_true",
+        help="Include related-document discovery without changing room ordering",
+    )
     args = parser.parse_args()
 
     start = perf_counter()
 
     print("Compiling corpus...", flush=True)
 
+    index = read_corpus(args.index)
     compiled = compile_corpus(
-        read_corpus(args.index),
+        index,
         namespace=args.namespace,
         semantic_order=args.semantic_order,
         lexical_order=args.lexical_order,
@@ -46,6 +52,17 @@ def main():
             "accepted_swaps": report["accepted_swaps"],
         }, indent=2), flush=True)
 
+    discovery = None
+    if args.discover or args.lexical_order:
+        print("Indexing related documents...", flush=True)
+        discovery = build_discovery(index, compiled)
+        print(
+            f"  inferred={discovery['inferred_pairs']} "
+            f"references={discovery['explicit_reference_edges']} "
+            f"links={discovery['displayed_links']}",
+            flush=True,
+        )
+
     print("Realizing architecture...", flush=True)
 
     realized = realize_corpus(
@@ -55,7 +72,9 @@ def main():
 
     print("Consolidating interactive scene...", flush=True)
 
-    scene = build_scene(realized, detailed=not args.proxy)
+    scene = build_scene(
+        realized, detailed=not args.proxy, discovery=discovery,
+    )
 
     payload = (
         "globalThis.MORPHOGENESIS_SCENE = "

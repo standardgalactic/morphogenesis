@@ -49,7 +49,7 @@ def mesh_record(vertices, faces, kind, name):
     }
 
 
-def build_scene(realized, max_triangles=100000, detailed=True):
+def build_scene(realized, max_triangles=100000, detailed=True, discovery=None):
     assembly = realized.realization.assembly
     compiled = realized.compiled
     titles = room_titles(realized)
@@ -237,6 +237,7 @@ def build_scene(realized, max_triangles=100000, detailed=True):
 
     return {
         "schema_version": 1,
+        **({"discovery": discovery} if discovery is not None else {}),
         **({"cartography": compiled.cartography}
            if compiled.cartography is not None else {}),
         "meshes": meshes,

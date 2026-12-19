@@ -122,6 +122,17 @@ button { cursor: pointer; }
 
 button:hover { background: #34473b; }
 
+.related-document {
+    text-align: left;
+    overflow-wrap: anywhere;
+}
+
+.related-document span, .related-document small {
+    display: block;
+}
+
+.related-document small { margin-top: 5px; }
+
 a { color: #98d9aa; }
 
 p { line-height: 1.55; overflow-wrap: anywhere; }
@@ -174,6 +185,11 @@ small { color: #91a59a; line-height: 1.5; }
         <p id="details">Select a document from the directory.</p>
         <p id="source"></p>
 
+        <section id="directory-related" hidden>
+            <h2>Related works</h2>
+            <div class="related-list"></div>
+        </section>
+
         <h2>Navigation</h2>
         <p id="route"></p>
 
@@ -195,6 +211,10 @@ small { color: #91a59a; line-height: 1.5; }
     <p id="inspection-summary"></p>
     <p id="inspection-tags"></p>
     <p id="inspection-source"></p>
+    <section id="inspection-related" hidden>
+        <h2>Related works</h2>
+        <div class="related-list"></div>
+    </section>
     <form method="dialog">
         <button>Close</button>
     </form>
@@ -203,6 +223,7 @@ small { color: #91a59a; line-height: 1.5; }
 <script src="collision.js"></script>
 <script src="wayfinding.js"></script>
 <script src="inspection.js"></script>
+<script src="discovery.js"></script>
 <script src="viewer.js"></script>
 </body>
 </html>
