@@ -1,0 +1,98 @@
+[
+  {
+    "vertices": 144,
+    "edges": 216,
+    "faces": 108,
+    "euler_characteristic": 36,
+    "connected_components": 18,
+    "boundary_edges": 0,
+    "boundary_components": 0,
+    "nonmanifold_edges": 0,
+    "nonmanifold_vertices": 0,
+    "manifold": true,
+    "closed": true,
+    "orientable": true,
+    "genus": null,
+    "crosscaps": null,
+    "name": "entrance_chamber",
+    "seconds": 0.46424425399891334,
+    "blend_bytes": 850264,
+    "glb_bytes": 12548,
+    "assets": {
+      "blend": "assets/rooms/entrance_chamber.blend",
+      "glb": "assets/rooms/entrance_chamber.glb"
+    }
+  },
+  {
+    "vertices": 176,
+    "edges": 264,
+    "faces": 132,
+    "euler_characteristic": 44,
+    "connected_components": 22,
+    "boundary_edges": 0,
+    "boundary_components": 0,
+    "nonmanifold_edges": 0,
+    "nonmanifold_vertices": 0,
+    "manifold": true,
+    "closed": true,
+    "orientable": true,
+    "genus": null,
+    "crosscaps": null,
+    "name": "library_chamber",
+    "seconds": 0.006282387999817729,
+    "blend_bytes": 852536,
+    "glb_bytes": 15136,
+    "assets": {
+      "blend": "assets/rooms/library_chamber.blend",
+      "glb": "assets/rooms/library_chamber.glb"
+    }
+  },
+  {
+    "vertices": 208,
+    "edges": 312,
+    "faces": 156,
+    "euler_characteristic": 52,
+    "connected_components": 26,
+    "boundary_edges": 0,
+    "boundary_components": 0,
+    "nonmanifold_edges": 0,
+    "nonmanifold_vertices": 0,
+    "manifold": true,
+    "closed": true,
+    "orientable": true,
+    "genus": null,
+    "crosscaps": null,
+    "name": "junction_chamber",
+    "seconds": 0.0068572559976018965,
+    "blend_bytes": 854808,
+    "glb_bytes": 17732,
+    "assets": {
+      "blend": "assets/rooms/junction_chamber.blend",
+      "glb": "assets/rooms/junction_chamber.glb"
+    }
+  },
+  {
+    "vertices": 240,
+    "edges": 360,
+    "faces": 180,
+    "euler_characteristic": 60,
+    "connected_components": 30,
+    "boundary_edges": 0,
+    "boundary_components": 0,
+    "nonmanifold_edges": 0,
+    "nonmanifold_vertices": 0,
+    "manifold": true,
+    "closed": true,
+    "orientable": true,
+    "genus": null,
+    "crosscaps": null,
+    "name": "windowed_gallery",
+    "seconds": 0.007631658998434432,
+    "blend_bytes": 857080,
+    "glb_bytes": 20324,
+    "assets": {
+      "blend": "assets/rooms/windowed_gallery.blend",
+      "glb": "assets/rooms/windowed_gallery.glb"
+    }
+  }
+]
