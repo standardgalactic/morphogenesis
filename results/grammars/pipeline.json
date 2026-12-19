@@ -1,0 +1,149 @@
+{
+  "rooms": 5,
+  "corridors": 4,
+  "consolidated": {
+    "rooms": 5,
+    "corridors": 4,
+    "positive_boxes": 9,
+    "negative_boxes": 17,
+    "vertices": 960,
+    "faces": 956,
+    "grid_shape": [
+      7,
+      19,
+      5
+    ],
+    "candidate_cells": 665,
+    "occupied_cells": 474,
+    "material_volume": 176.41600000000014
+  },
+  "boundary_components": [
+    {
+      "vertices": 688,
+      "edges": 1372,
+      "faces": 686,
+      "euler_characteristic": 2,
+      "connected_components": 1,
+      "boundary_edges": 0,
+      "boundary_components": 0,
+      "nonmanifold_edges": 0,
+      "nonmanifold_vertices": 0,
+      "manifold": true,
+      "closed": true,
+      "orientable": true,
+      "genus": 0,
+      "crosscaps": null,
+      "signed_volume": 762.88,
+      "orientation": "positive"
+    },
+    {
+      "vertices": 272,
+      "edges": 540,
+      "faces": 270,
+      "euler_characteristic": 2,
+      "connected_components": 1,
+      "boundary_edges": 0,
+      "boundary_components": 0,
+      "nonmanifold_edges": 0,
+      "nonmanifold_vertices": 0,
+      "manifold": true,
+      "closed": true,
+      "orientable": true,
+      "genus": 0,
+      "crosscaps": null,
+      "signed_volume": -586.464,
+      "orientation": "negative"
+    }
+  ],
+  "navigation": {
+    "agent": "pedestrian",
+    "entrance": "entrance",
+    "total_rooms": 5,
+    "admissible_rooms": 5,
+    "admissible_connections": 4,
+    "rejected_connections": 0,
+    "components": 1,
+    "component_members": [
+      [
+        "entrance",
+        "entrance/next",
+        "entrance/next/next",
+        "entrance/next/next/next",
+        "entrance/next/next/next/next"
+      ]
+    ],
+    "cycle_rank": 0,
+    "reachable_rooms": [
+      "entrance",
+      "entrance/next",
+      "entrance/next/next",
+      "entrance/next/next/next",
+      "entrance/next/next/next/next"
+    ],
+    "reachable_count": 5,
+    "accessibility_ratio": 1.0,
+    "inaccessible_rooms": [],
+    "articulation_points": [
+      "entrance/next",
+      "entrance/next/next",
+      "entrance/next/next/next"
+    ],
+    "bridges": [
+      [
+        "entrance",
+        "entrance/next"
+      ],
+      [
+        "entrance/next",
+        "entrance/next/next"
+      ],
+      [
+        "entrance/next/next",
+        "entrance/next/next/next"
+      ],
+      [
+        "entrance/next/next/next",
+        "entrance/next/next/next/next"
+      ]
+    ],
+    "degrees": {
+      "entrance": 1,
+      "entrance/next": 2,
+      "entrance/next/next": 2,
+      "entrance/next/next/next": 2,
+      "entrance/next/next/next/next": 1
+    },
+    "dead_ends": [
+      "entrance",
+      "entrance/next/next/next/next"
+    ],
+    "isolated_rooms": [],
+    "bottlenecks": [
+      {
+        "source": "entrance",
+        "destination": "entrance/next",
+        "width_slack": 0.5,
+        "height_slack": 0.3500000000000001
+      },
+      {
+        "source": "entrance/next",
+        "destination": "entrance/next/next",
+        "width_slack": 0.5,
+        "height_slack": 0.3500000000000001
+      },
+      {
+        "source": "entrance/next/next",
+        "destination": "entrance/next/next/next",
+        "width_slack": 0.5,
+        "height_slack": 0.3500000000000001
+      },
+      {
+        "source": "entrance/next/next/next",
+        "destination": "entrance/next/next/next/next",
+        "width_slack": 0.5,
+        "height_slack": 0.3500000000000001
+      }
+    ]
+  },
+  "total_seconds": 0.013223160000052303
+}

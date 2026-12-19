@@ -1,0 +1,862 @@
+{
+  "name": "semantic_library",
+  "prediction": {
+    "nodes": 22,
+    "edges": 21,
+    "depth_limit": 3,
+    "node_budget": 512,
+    "prediction_states": 6
+  },
+  "topology": {
+    "vertices": 22,
+    "edges": 21,
+    "components": 1,
+    "component_members": [
+      [
+        "entrance",
+        "entrance/mathematics",
+        "entrance/mathematics/algebra",
+        "entrance/mathematics/algebra/collection_001",
+        "entrance/mathematics/algebra/collection_002",
+        "entrance/mathematics/geometry",
+        "entrance/mathematics/geometry/collection_001",
+        "entrance/mathematics/geometry/collection_002",
+        "entrance/philosophy",
+        "entrance/philosophy/epistemology",
+        "entrance/philosophy/epistemology/collection_001",
+        "entrance/philosophy/epistemology/collection_002",
+        "entrance/philosophy/logic",
+        "entrance/philosophy/logic/collection_001",
+        "entrance/philosophy/logic/collection_002",
+        "entrance/physics",
+        "entrance/physics/fields",
+        "entrance/physics/fields/collection_001",
+        "entrance/physics/fields/collection_002",
+        "entrance/physics/mechanics",
+        "entrance/physics/mechanics/collection_001",
+        "entrance/physics/mechanics/collection_002"
+      ]
+    ],
+    "connected": true,
+    "cycle_rank": 0,
+    "acyclic": true,
+    "tree": true,
+    "degrees": {
+      "entrance": 3,
+      "entrance/mathematics": 3,
+      "entrance/mathematics/algebra": 3,
+      "entrance/mathematics/algebra/collection_001": 1,
+      "entrance/mathematics/algebra/collection_002": 1,
+      "entrance/mathematics/geometry": 3,
+      "entrance/mathematics/geometry/collection_001": 1,
+      "entrance/mathematics/geometry/collection_002": 1,
+      "entrance/philosophy": 3,
+      "entrance/philosophy/epistemology": 3,
+      "entrance/philosophy/epistemology/collection_001": 1,
+      "entrance/philosophy/epistemology/collection_002": 1,
+      "entrance/philosophy/logic": 3,
+      "entrance/philosophy/logic/collection_001": 1,
+      "entrance/philosophy/logic/collection_002": 1,
+      "entrance/physics": 3,
+      "entrance/physics/fields": 3,
+      "entrance/physics/fields/collection_001": 1,
+      "entrance/physics/fields/collection_002": 1,
+      "entrance/physics/mechanics": 3,
+      "entrance/physics/mechanics/collection_001": 1,
+      "entrance/physics/mechanics/collection_002": 1
+    },
+    "maximum_degree": 3,
+    "leaves": [
+      "entrance/mathematics/algebra/collection_001",
+      "entrance/mathematics/algebra/collection_002",
+      "entrance/mathematics/geometry/collection_001",
+      "entrance/mathematics/geometry/collection_002",
+      "entrance/philosophy/epistemology/collection_001",
+      "entrance/philosophy/epistemology/collection_002",
+      "entrance/philosophy/logic/collection_001",
+      "entrance/philosophy/logic/collection_002",
+      "entrance/physics/fields/collection_001",
+      "entrance/physics/fields/collection_002",
+      "entrance/physics/mechanics/collection_001",
+      "entrance/physics/mechanics/collection_002"
+    ],
+    "junctions": [
+      "entrance",
+      "entrance/mathematics",
+      "entrance/mathematics/algebra",
+      "entrance/mathematics/geometry",
+      "entrance/philosophy",
+      "entrance/philosophy/epistemology",
+      "entrance/philosophy/logic",
+      "entrance/physics",
+      "entrance/physics/fields",
+      "entrance/physics/mechanics"
+    ],
+    "isolated": []
+  },
+  "prediction_seconds": 1.5029989299364388e-05,
+  "expansion_seconds": 0.0001584900019224733,
+  "analysis_seconds": 2.8440001187846065e-05,
+  "total_seconds": 0.00020195999240968376,
+  "expansion": {
+    "grammar": {
+      "root": "library",
+      "rules": [
+        {
+          "symbol": "collection",
+          "template": {
+            "width": 6.0,
+            "depth": 6.0,
+            "height": 3.0,
+            "thickness": 0.2,
+            "category": "",
+            "content": "Document collection"
+          },
+          "children": []
+        },
+        {
+          "symbol": "gallery",
+          "template": {
+            "width": 6.0,
+            "depth": 6.0,
+            "height": 3.0,
+            "thickness": 0.2,
+            "category": "",
+            "content": "Thematic gallery"
+          },
+          "children": [
+            {
+              "label": "collection",
+              "symbol": "collection",
+              "count": 2,
+              "attachment": {
+                "length": 4.0,
+                "width": 1.2,
+                "height": 2.2,
+                "thickness": 0.2,
+                "relationship": "containment"
+              }
+            }
+          ]
+        },
+        {
+          "symbol": "library",
+          "template": {
+            "width": 12.0,
+            "depth": 12.0,
+            "height": 3.0,
+            "thickness": 0.2,
+            "category": "library",
+            "content": "General index"
+          },
+          "children": [
+            {
+              "label": "mathematics",
+              "symbol": "mathematics",
+              "count": 1,
+              "attachment": {
+                "length": 6.0,
+                "width": 1.2,
+                "height": 2.2,
+                "thickness": 0.2,
+                "relationship": "classification"
+              }
+            },
+            {
+              "label": "physics",
+              "symbol": "physics",
+              "count": 1,
+              "attachment": {
+                "length": 6.0,
+                "width": 1.2,
+                "height": 2.2,
+                "thickness": 0.2,
+                "relationship": "classification"
+              }
+            },
+            {
+              "label": "philosophy",
+              "symbol": "philosophy",
+              "count": 1,
+              "attachment": {
+                "length": 6.0,
+                "width": 1.2,
+                "height": 2.2,
+                "thickness": 0.2,
+                "relationship": "classification"
+              }
+            }
+          ]
+        },
+        {
+          "symbol": "mathematics",
+          "template": {
+            "width": 6.0,
+            "depth": 6.0,
+            "height": 3.0,
+            "thickness": 0.2,
+            "category": "mathematics",
+            "content": "Mathematical index"
+          },
+          "children": [
+            {
+              "label": "geometry",
+              "symbol": "gallery",
+              "count": 1,
+              "attachment": {
+                "length": 4.0,
+                "width": 1.2,
+                "height": 2.2,
+                "thickness": 0.2,
+                "relationship": "containment"
+              }
+            },
+            {
+              "label": "algebra",
+              "symbol": "gallery",
+              "count": 1,
+              "attachment": {
+                "length": 4.0,
+                "width": 1.2,
+                "height": 2.2,
+                "thickness": 0.2,
+                "relationship": "containment"
+              }
+            }
+          ]
+        },
+        {
+          "symbol": "philosophy",
+          "template": {
+            "width": 6.0,
+            "depth": 6.0,
+            "height": 3.0,
+            "thickness": 0.2,
+            "category": "philosophy",
+            "content": "Philosophical index"
+          },
+          "children": [
+            {
+              "label": "logic",
+              "symbol": "gallery",
+              "count": 1,
+              "attachment": {
+                "length": 4.0,
+                "width": 1.2,
+                "height": 2.2,
+                "thickness": 0.2,
+                "relationship": "containment"
+              }
+            },
+            {
+              "label": "epistemology",
+              "symbol": "gallery",
+              "count": 1,
+              "attachment": {
+                "length": 4.0,
+                "width": 1.2,
+                "height": 2.2,
+                "thickness": 0.2,
+                "relationship": "containment"
+              }
+            }
+          ]
+        },
+        {
+          "symbol": "physics",
+          "template": {
+            "width": 6.0,
+            "depth": 6.0,
+            "height": 3.0,
+            "thickness": 0.2,
+            "category": "physics",
+            "content": "Physical sciences index"
+          },
+          "children": [
+            {
+              "label": "mechanics",
+              "symbol": "gallery",
+              "count": 1,
+              "attachment": {
+                "length": 4.0,
+                "width": 1.2,
+                "height": 2.2,
+                "thickness": 0.2,
+                "relationship": "containment"
+              }
+            },
+            {
+              "label": "fields",
+              "symbol": "gallery",
+              "count": 1,
+              "attachment": {
+                "length": 4.0,
+                "width": 1.2,
+                "height": 2.2,
+                "thickness": 0.2,
+                "relationship": "containment"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "root": "entrance",
+    "prediction": {
+      "nodes": 22,
+      "edges": 21,
+      "depth_limit": 3,
+      "node_budget": 512,
+      "prediction_states": 6
+    },
+    "graph": {
+      "nodes": [
+        {
+          "name": "entrance",
+          "width": 12.0,
+          "depth": 12.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "library",
+          "content": "General index"
+        },
+        {
+          "name": "entrance/mathematics",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "mathematics",
+          "content": "Mathematical index"
+        },
+        {
+          "name": "entrance/mathematics/geometry",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "mathematics",
+          "content": "Thematic gallery"
+        },
+        {
+          "name": "entrance/mathematics/geometry/collection_001",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "mathematics",
+          "content": "Document collection"
+        },
+        {
+          "name": "entrance/mathematics/geometry/collection_002",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "mathematics",
+          "content": "Document collection"
+        },
+        {
+          "name": "entrance/mathematics/algebra",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "mathematics",
+          "content": "Thematic gallery"
+        },
+        {
+          "name": "entrance/mathematics/algebra/collection_001",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "mathematics",
+          "content": "Document collection"
+        },
+        {
+          "name": "entrance/mathematics/algebra/collection_002",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "mathematics",
+          "content": "Document collection"
+        },
+        {
+          "name": "entrance/physics",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "physics",
+          "content": "Physical sciences index"
+        },
+        {
+          "name": "entrance/physics/mechanics",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "physics",
+          "content": "Thematic gallery"
+        },
+        {
+          "name": "entrance/physics/mechanics/collection_001",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "physics",
+          "content": "Document collection"
+        },
+        {
+          "name": "entrance/physics/mechanics/collection_002",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "physics",
+          "content": "Document collection"
+        },
+        {
+          "name": "entrance/physics/fields",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "physics",
+          "content": "Thematic gallery"
+        },
+        {
+          "name": "entrance/physics/fields/collection_001",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "physics",
+          "content": "Document collection"
+        },
+        {
+          "name": "entrance/physics/fields/collection_002",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "physics",
+          "content": "Document collection"
+        },
+        {
+          "name": "entrance/philosophy",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "philosophy",
+          "content": "Philosophical index"
+        },
+        {
+          "name": "entrance/philosophy/logic",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "philosophy",
+          "content": "Thematic gallery"
+        },
+        {
+          "name": "entrance/philosophy/logic/collection_001",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "philosophy",
+          "content": "Document collection"
+        },
+        {
+          "name": "entrance/philosophy/logic/collection_002",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "philosophy",
+          "content": "Document collection"
+        },
+        {
+          "name": "entrance/philosophy/epistemology",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "philosophy",
+          "content": "Thematic gallery"
+        },
+        {
+          "name": "entrance/philosophy/epistemology/collection_001",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "philosophy",
+          "content": "Document collection"
+        },
+        {
+          "name": "entrance/philosophy/epistemology/collection_002",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "philosophy",
+          "content": "Document collection"
+        }
+      ],
+      "edges": [
+        {
+          "source": "entrance",
+          "destination": "entrance/mathematics",
+          "length": 6.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "classification"
+        },
+        {
+          "source": "entrance/mathematics",
+          "destination": "entrance/mathematics/geometry",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/mathematics/geometry",
+          "destination": "entrance/mathematics/geometry/collection_001",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/mathematics/geometry",
+          "destination": "entrance/mathematics/geometry/collection_002",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/mathematics",
+          "destination": "entrance/mathematics/algebra",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/mathematics/algebra",
+          "destination": "entrance/mathematics/algebra/collection_001",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/mathematics/algebra",
+          "destination": "entrance/mathematics/algebra/collection_002",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance",
+          "destination": "entrance/physics",
+          "length": 6.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "classification"
+        },
+        {
+          "source": "entrance/physics",
+          "destination": "entrance/physics/mechanics",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/physics/mechanics",
+          "destination": "entrance/physics/mechanics/collection_001",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/physics/mechanics",
+          "destination": "entrance/physics/mechanics/collection_002",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/physics",
+          "destination": "entrance/physics/fields",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/physics/fields",
+          "destination": "entrance/physics/fields/collection_001",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/physics/fields",
+          "destination": "entrance/physics/fields/collection_002",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance",
+          "destination": "entrance/philosophy",
+          "length": 6.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "classification"
+        },
+        {
+          "source": "entrance/philosophy",
+          "destination": "entrance/philosophy/logic",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/philosophy/logic",
+          "destination": "entrance/philosophy/logic/collection_001",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/philosophy/logic",
+          "destination": "entrance/philosophy/logic/collection_002",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/philosophy",
+          "destination": "entrance/philosophy/epistemology",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/philosophy/epistemology",
+          "destination": "entrance/philosophy/epistemology/collection_001",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/philosophy/epistemology",
+          "destination": "entrance/philosophy/epistemology/collection_002",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        }
+      ]
+    },
+    "provenance": {
+      "entrance": {
+        "symbol": "library",
+        "parent": null,
+        "depth": 0,
+        "category": "library",
+        "truncated": false
+      },
+      "entrance/mathematics": {
+        "symbol": "mathematics",
+        "parent": "entrance",
+        "depth": 1,
+        "category": "mathematics",
+        "truncated": false
+      },
+      "entrance/mathematics/geometry": {
+        "symbol": "gallery",
+        "parent": "entrance/mathematics",
+        "depth": 2,
+        "category": "mathematics",
+        "truncated": false
+      },
+      "entrance/mathematics/geometry/collection_001": {
+        "symbol": "collection",
+        "parent": "entrance/mathematics/geometry",
+        "depth": 3,
+        "category": "mathematics",
+        "truncated": false
+      },
+      "entrance/mathematics/geometry/collection_002": {
+        "symbol": "collection",
+        "parent": "entrance/mathematics/geometry",
+        "depth": 3,
+        "category": "mathematics",
+        "truncated": false
+      },
+      "entrance/mathematics/algebra": {
+        "symbol": "gallery",
+        "parent": "entrance/mathematics",
+        "depth": 2,
+        "category": "mathematics",
+        "truncated": false
+      },
+      "entrance/mathematics/algebra/collection_001": {
+        "symbol": "collection",
+        "parent": "entrance/mathematics/algebra",
+        "depth": 3,
+        "category": "mathematics",
+        "truncated": false
+      },
+      "entrance/mathematics/algebra/collection_002": {
+        "symbol": "collection",
+        "parent": "entrance/mathematics/algebra",
+        "depth": 3,
+        "category": "mathematics",
+        "truncated": false
+      },
+      "entrance/physics": {
+        "symbol": "physics",
+        "parent": "entrance",
+        "depth": 1,
+        "category": "physics",
+        "truncated": false
+      },
+      "entrance/physics/mechanics": {
+        "symbol": "gallery",
+        "parent": "entrance/physics",
+        "depth": 2,
+        "category": "physics",
+        "truncated": false
+      },
+      "entrance/physics/mechanics/collection_001": {
+        "symbol": "collection",
+        "parent": "entrance/physics/mechanics",
+        "depth": 3,
+        "category": "physics",
+        "truncated": false
+      },
+      "entrance/physics/mechanics/collection_002": {
+        "symbol": "collection",
+        "parent": "entrance/physics/mechanics",
+        "depth": 3,
+        "category": "physics",
+        "truncated": false
+      },
+      "entrance/physics/fields": {
+        "symbol": "gallery",
+        "parent": "entrance/physics",
+        "depth": 2,
+        "category": "physics",
+        "truncated": false
+      },
+      "entrance/physics/fields/collection_001": {
+        "symbol": "collection",
+        "parent": "entrance/physics/fields",
+        "depth": 3,
+        "category": "physics",
+        "truncated": false
+      },
+      "entrance/physics/fields/collection_002": {
+        "symbol": "collection",
+        "parent": "entrance/physics/fields",
+        "depth": 3,
+        "category": "physics",
+        "truncated": false
+      },
+      "entrance/philosophy": {
+        "symbol": "philosophy",
+        "parent": "entrance",
+        "depth": 1,
+        "category": "philosophy",
+        "truncated": false
+      },
+      "entrance/philosophy/logic": {
+        "symbol": "gallery",
+        "parent": "entrance/philosophy",
+        "depth": 2,
+        "category": "philosophy",
+        "truncated": false
+      },
+      "entrance/philosophy/logic/collection_001": {
+        "symbol": "collection",
+        "parent": "entrance/philosophy/logic",
+        "depth": 3,
+        "category": "philosophy",
+        "truncated": false
+      },
+      "entrance/philosophy/logic/collection_002": {
+        "symbol": "collection",
+        "parent": "entrance/philosophy/logic",
+        "depth": 3,
+        "category": "philosophy",
+        "truncated": false
+      },
+      "entrance/philosophy/epistemology": {
+        "symbol": "gallery",
+        "parent": "entrance/philosophy",
+        "depth": 2,
+        "category": "philosophy",
+        "truncated": false
+      },
+      "entrance/philosophy/epistemology/collection_001": {
+        "symbol": "collection",
+        "parent": "entrance/philosophy/epistemology",
+        "depth": 3,
+        "category": "philosophy",
+        "truncated": false
+      },
+      "entrance/philosophy/epistemology/collection_002": {
+        "symbol": "collection",
+        "parent": "entrance/philosophy/epistemology",
+        "depth": 3,
+        "category": "philosophy",
+        "truncated": false
+      }
+    }
+  }
+}

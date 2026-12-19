@@ -94,3 +94,8 @@ consolidation:
 
 navigation:
 >timeout -k 1s 5s python3 experiments/spatial/navigation_catalogue.py
+
+.PHONY: grammars
+
+grammars:
+>timeout -k 1s 5s python3 experiments/spatial/grammar_catalogue.py

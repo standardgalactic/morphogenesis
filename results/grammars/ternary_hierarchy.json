@@ -1,0 +1,3462 @@
+{
+  "name": "ternary_hierarchy",
+  "prediction": {
+    "nodes": 121,
+    "edges": 120,
+    "depth_limit": 4,
+    "node_budget": 512,
+    "prediction_states": 5
+  },
+  "topology": {
+    "vertices": 121,
+    "edges": 120,
+    "components": 1,
+    "component_members": [
+      [
+        "entrance",
+        "entrance/branch_001",
+        "entrance/branch_001/branch_001",
+        "entrance/branch_001/branch_001/branch_001",
+        "entrance/branch_001/branch_001/branch_001/branch_001",
+        "entrance/branch_001/branch_001/branch_001/branch_002",
+        "entrance/branch_001/branch_001/branch_001/branch_003",
+        "entrance/branch_001/branch_001/branch_002",
+        "entrance/branch_001/branch_001/branch_002/branch_001",
+        "entrance/branch_001/branch_001/branch_002/branch_002",
+        "entrance/branch_001/branch_001/branch_002/branch_003",
+        "entrance/branch_001/branch_001/branch_003",
+        "entrance/branch_001/branch_001/branch_003/branch_001",
+        "entrance/branch_001/branch_001/branch_003/branch_002",
+        "entrance/branch_001/branch_001/branch_003/branch_003",
+        "entrance/branch_001/branch_002",
+        "entrance/branch_001/branch_002/branch_001",
+        "entrance/branch_001/branch_002/branch_001/branch_001",
+        "entrance/branch_001/branch_002/branch_001/branch_002",
+        "entrance/branch_001/branch_002/branch_001/branch_003",
+        "entrance/branch_001/branch_002/branch_002",
+        "entrance/branch_001/branch_002/branch_002/branch_001",
+        "entrance/branch_001/branch_002/branch_002/branch_002",
+        "entrance/branch_001/branch_002/branch_002/branch_003",
+        "entrance/branch_001/branch_002/branch_003",
+        "entrance/branch_001/branch_002/branch_003/branch_001",
+        "entrance/branch_001/branch_002/branch_003/branch_002",
+        "entrance/branch_001/branch_002/branch_003/branch_003",
+        "entrance/branch_001/branch_003",
+        "entrance/branch_001/branch_003/branch_001",
+        "entrance/branch_001/branch_003/branch_001/branch_001",
+        "entrance/branch_001/branch_003/branch_001/branch_002",
+        "entrance/branch_001/branch_003/branch_001/branch_003",
+        "entrance/branch_001/branch_003/branch_002",
+        "entrance/branch_001/branch_003/branch_002/branch_001",
+        "entrance/branch_001/branch_003/branch_002/branch_002",
+        "entrance/branch_001/branch_003/branch_002/branch_003",
+        "entrance/branch_001/branch_003/branch_003",
+        "entrance/branch_001/branch_003/branch_003/branch_001",
+        "entrance/branch_001/branch_003/branch_003/branch_002",
+        "entrance/branch_001/branch_003/branch_003/branch_003",
+        "entrance/branch_002",
+        "entrance/branch_002/branch_001",
+        "entrance/branch_002/branch_001/branch_001",
+        "entrance/branch_002/branch_001/branch_001/branch_001",
+        "entrance/branch_002/branch_001/branch_001/branch_002",
+        "entrance/branch_002/branch_001/branch_001/branch_003",
+        "entrance/branch_002/branch_001/branch_002",
+        "entrance/branch_002/branch_001/branch_002/branch_001",
+        "entrance/branch_002/branch_001/branch_002/branch_002",
+        "entrance/branch_002/branch_001/branch_002/branch_003",
+        "entrance/branch_002/branch_001/branch_003",
+        "entrance/branch_002/branch_001/branch_003/branch_001",
+        "entrance/branch_002/branch_001/branch_003/branch_002",
+        "entrance/branch_002/branch_001/branch_003/branch_003",
+        "entrance/branch_002/branch_002",
+        "entrance/branch_002/branch_002/branch_001",
+        "entrance/branch_002/branch_002/branch_001/branch_001",
+        "entrance/branch_002/branch_002/branch_001/branch_002",
+        "entrance/branch_002/branch_002/branch_001/branch_003",
+        "entrance/branch_002/branch_002/branch_002",
+        "entrance/branch_002/branch_002/branch_002/branch_001",
+        "entrance/branch_002/branch_002/branch_002/branch_002",
+        "entrance/branch_002/branch_002/branch_002/branch_003",
+        "entrance/branch_002/branch_002/branch_003",
+        "entrance/branch_002/branch_002/branch_003/branch_001",
+        "entrance/branch_002/branch_002/branch_003/branch_002",
+        "entrance/branch_002/branch_002/branch_003/branch_003",
+        "entrance/branch_002/branch_003",
+        "entrance/branch_002/branch_003/branch_001",
+        "entrance/branch_002/branch_003/branch_001/branch_001",
+        "entrance/branch_002/branch_003/branch_001/branch_002",
+        "entrance/branch_002/branch_003/branch_001/branch_003",
+        "entrance/branch_002/branch_003/branch_002",
+        "entrance/branch_002/branch_003/branch_002/branch_001",
+        "entrance/branch_002/branch_003/branch_002/branch_002",
+        "entrance/branch_002/branch_003/branch_002/branch_003",
+        "entrance/branch_002/branch_003/branch_003",
+        "entrance/branch_002/branch_003/branch_003/branch_001",
+        "entrance/branch_002/branch_003/branch_003/branch_002",
+        "entrance/branch_002/branch_003/branch_003/branch_003",
+        "entrance/branch_003",
+        "entrance/branch_003/branch_001",
+        "entrance/branch_003/branch_001/branch_001",
+        "entrance/branch_003/branch_001/branch_001/branch_001",
+        "entrance/branch_003/branch_001/branch_001/branch_002",
+        "entrance/branch_003/branch_001/branch_001/branch_003",
+        "entrance/branch_003/branch_001/branch_002",
+        "entrance/branch_003/branch_001/branch_002/branch_001",
+        "entrance/branch_003/branch_001/branch_002/branch_002",
+        "entrance/branch_003/branch_001/branch_002/branch_003",
+        "entrance/branch_003/branch_001/branch_003",
+        "entrance/branch_003/branch_001/branch_003/branch_001",
+        "entrance/branch_003/branch_001/branch_003/branch_002",
+        "entrance/branch_003/branch_001/branch_003/branch_003",
+        "entrance/branch_003/branch_002",
+        "entrance/branch_003/branch_002/branch_001",
+        "entrance/branch_003/branch_002/branch_001/branch_001",
+        "entrance/branch_003/branch_002/branch_001/branch_002",
+        "entrance/branch_003/branch_002/branch_001/branch_003",
+        "entrance/branch_003/branch_002/branch_002",
+        "entrance/branch_003/branch_002/branch_002/branch_001",
+        "entrance/branch_003/branch_002/branch_002/branch_002",
+        "entrance/branch_003/branch_002/branch_002/branch_003",
+        "entrance/branch_003/branch_002/branch_003",
+        "entrance/branch_003/branch_002/branch_003/branch_001",
+        "entrance/branch_003/branch_002/branch_003/branch_002",
+        "entrance/branch_003/branch_002/branch_003/branch_003",
+        "entrance/branch_003/branch_003",
+        "entrance/branch_003/branch_003/branch_001",
+        "entrance/branch_003/branch_003/branch_001/branch_001",
+        "entrance/branch_003/branch_003/branch_001/branch_002",
+        "entrance/branch_003/branch_003/branch_001/branch_003",
+        "entrance/branch_003/branch_003/branch_002",
+        "entrance/branch_003/branch_003/branch_002/branch_001",
+        "entrance/branch_003/branch_003/branch_002/branch_002",
+        "entrance/branch_003/branch_003/branch_002/branch_003",
+        "entrance/branch_003/branch_003/branch_003",
+        "entrance/branch_003/branch_003/branch_003/branch_001",
+        "entrance/branch_003/branch_003/branch_003/branch_002",
+        "entrance/branch_003/branch_003/branch_003/branch_003"
+      ]
+    ],
+    "connected": true,
+    "cycle_rank": 0,
+    "acyclic": true,
+    "tree": true,
+    "degrees": {
+      "entrance": 3,
+      "entrance/branch_001": 4,
+      "entrance/branch_001/branch_001": 4,
+      "entrance/branch_001/branch_001/branch_001": 4,
+      "entrance/branch_001/branch_001/branch_001/branch_001": 1,
+      "entrance/branch_001/branch_001/branch_001/branch_002": 1,
+      "entrance/branch_001/branch_001/branch_001/branch_003": 1,
+      "entrance/branch_001/branch_001/branch_002": 4,
+      "entrance/branch_001/branch_001/branch_002/branch_001": 1,
+      "entrance/branch_001/branch_001/branch_002/branch_002": 1,
+      "entrance/branch_001/branch_001/branch_002/branch_003": 1,
+      "entrance/branch_001/branch_001/branch_003": 4,
+      "entrance/branch_001/branch_001/branch_003/branch_001": 1,
+      "entrance/branch_001/branch_001/branch_003/branch_002": 1,
+      "entrance/branch_001/branch_001/branch_003/branch_003": 1,
+      "entrance/branch_001/branch_002": 4,
+      "entrance/branch_001/branch_002/branch_001": 4,
+      "entrance/branch_001/branch_002/branch_001/branch_001": 1,
+      "entrance/branch_001/branch_002/branch_001/branch_002": 1,
+      "entrance/branch_001/branch_002/branch_001/branch_003": 1,
+      "entrance/branch_001/branch_002/branch_002": 4,
+      "entrance/branch_001/branch_002/branch_002/branch_001": 1,
+      "entrance/branch_001/branch_002/branch_002/branch_002": 1,
+      "entrance/branch_001/branch_002/branch_002/branch_003": 1,
+      "entrance/branch_001/branch_002/branch_003": 4,
+      "entrance/branch_001/branch_002/branch_003/branch_001": 1,
+      "entrance/branch_001/branch_002/branch_003/branch_002": 1,
+      "entrance/branch_001/branch_002/branch_003/branch_003": 1,
+      "entrance/branch_001/branch_003": 4,
+      "entrance/branch_001/branch_003/branch_001": 4,
+      "entrance/branch_001/branch_003/branch_001/branch_001": 1,
+      "entrance/branch_001/branch_003/branch_001/branch_002": 1,
+      "entrance/branch_001/branch_003/branch_001/branch_003": 1,
+      "entrance/branch_001/branch_003/branch_002": 4,
+      "entrance/branch_001/branch_003/branch_002/branch_001": 1,
+      "entrance/branch_001/branch_003/branch_002/branch_002": 1,
+      "entrance/branch_001/branch_003/branch_002/branch_003": 1,
+      "entrance/branch_001/branch_003/branch_003": 4,
+      "entrance/branch_001/branch_003/branch_003/branch_001": 1,
+      "entrance/branch_001/branch_003/branch_003/branch_002": 1,
+      "entrance/branch_001/branch_003/branch_003/branch_003": 1,
+      "entrance/branch_002": 4,
+      "entrance/branch_002/branch_001": 4,
+      "entrance/branch_002/branch_001/branch_001": 4,
+      "entrance/branch_002/branch_001/branch_001/branch_001": 1,
+      "entrance/branch_002/branch_001/branch_001/branch_002": 1,
+      "entrance/branch_002/branch_001/branch_001/branch_003": 1,
+      "entrance/branch_002/branch_001/branch_002": 4,
+      "entrance/branch_002/branch_001/branch_002/branch_001": 1,
+      "entrance/branch_002/branch_001/branch_002/branch_002": 1,
+      "entrance/branch_002/branch_001/branch_002/branch_003": 1,
+      "entrance/branch_002/branch_001/branch_003": 4,
+      "entrance/branch_002/branch_001/branch_003/branch_001": 1,
+      "entrance/branch_002/branch_001/branch_003/branch_002": 1,
+      "entrance/branch_002/branch_001/branch_003/branch_003": 1,
+      "entrance/branch_002/branch_002": 4,
+      "entrance/branch_002/branch_002/branch_001": 4,
+      "entrance/branch_002/branch_002/branch_001/branch_001": 1,
+      "entrance/branch_002/branch_002/branch_001/branch_002": 1,
+      "entrance/branch_002/branch_002/branch_001/branch_003": 1,
+      "entrance/branch_002/branch_002/branch_002": 4,
+      "entrance/branch_002/branch_002/branch_002/branch_001": 1,
+      "entrance/branch_002/branch_002/branch_002/branch_002": 1,
+      "entrance/branch_002/branch_002/branch_002/branch_003": 1,
+      "entrance/branch_002/branch_002/branch_003": 4,
+      "entrance/branch_002/branch_002/branch_003/branch_001": 1,
+      "entrance/branch_002/branch_002/branch_003/branch_002": 1,
+      "entrance/branch_002/branch_002/branch_003/branch_003": 1,
+      "entrance/branch_002/branch_003": 4,
+      "entrance/branch_002/branch_003/branch_001": 4,
+      "entrance/branch_002/branch_003/branch_001/branch_001": 1,
+      "entrance/branch_002/branch_003/branch_001/branch_002": 1,
+      "entrance/branch_002/branch_003/branch_001/branch_003": 1,
+      "entrance/branch_002/branch_003/branch_002": 4,
+      "entrance/branch_002/branch_003/branch_002/branch_001": 1,
+      "entrance/branch_002/branch_003/branch_002/branch_002": 1,
+      "entrance/branch_002/branch_003/branch_002/branch_003": 1,
+      "entrance/branch_002/branch_003/branch_003": 4,
+      "entrance/branch_002/branch_003/branch_003/branch_001": 1,
+      "entrance/branch_002/branch_003/branch_003/branch_002": 1,
+      "entrance/branch_002/branch_003/branch_003/branch_003": 1,
+      "entrance/branch_003": 4,
+      "entrance/branch_003/branch_001": 4,
+      "entrance/branch_003/branch_001/branch_001": 4,
+      "entrance/branch_003/branch_001/branch_001/branch_001": 1,
+      "entrance/branch_003/branch_001/branch_001/branch_002": 1,
+      "entrance/branch_003/branch_001/branch_001/branch_003": 1,
+      "entrance/branch_003/branch_001/branch_002": 4,
+      "entrance/branch_003/branch_001/branch_002/branch_001": 1,
+      "entrance/branch_003/branch_001/branch_002/branch_002": 1,
+      "entrance/branch_003/branch_001/branch_002/branch_003": 1,
+      "entrance/branch_003/branch_001/branch_003": 4,
+      "entrance/branch_003/branch_001/branch_003/branch_001": 1,
+      "entrance/branch_003/branch_001/branch_003/branch_002": 1,
+      "entrance/branch_003/branch_001/branch_003/branch_003": 1,
+      "entrance/branch_003/branch_002": 4,
+      "entrance/branch_003/branch_002/branch_001": 4,
+      "entrance/branch_003/branch_002/branch_001/branch_001": 1,
+      "entrance/branch_003/branch_002/branch_001/branch_002": 1,
+      "entrance/branch_003/branch_002/branch_001/branch_003": 1,
+      "entrance/branch_003/branch_002/branch_002": 4,
+      "entrance/branch_003/branch_002/branch_002/branch_001": 1,
+      "entrance/branch_003/branch_002/branch_002/branch_002": 1,
+      "entrance/branch_003/branch_002/branch_002/branch_003": 1,
+      "entrance/branch_003/branch_002/branch_003": 4,
+      "entrance/branch_003/branch_002/branch_003/branch_001": 1,
+      "entrance/branch_003/branch_002/branch_003/branch_002": 1,
+      "entrance/branch_003/branch_002/branch_003/branch_003": 1,
+      "entrance/branch_003/branch_003": 4,
+      "entrance/branch_003/branch_003/branch_001": 4,
+      "entrance/branch_003/branch_003/branch_001/branch_001": 1,
+      "entrance/branch_003/branch_003/branch_001/branch_002": 1,
+      "entrance/branch_003/branch_003/branch_001/branch_003": 1,
+      "entrance/branch_003/branch_003/branch_002": 4,
+      "entrance/branch_003/branch_003/branch_002/branch_001": 1,
+      "entrance/branch_003/branch_003/branch_002/branch_002": 1,
+      "entrance/branch_003/branch_003/branch_002/branch_003": 1,
+      "entrance/branch_003/branch_003/branch_003": 4,
+      "entrance/branch_003/branch_003/branch_003/branch_001": 1,
+      "entrance/branch_003/branch_003/branch_003/branch_002": 1,
+      "entrance/branch_003/branch_003/branch_003/branch_003": 1
+    },
+    "maximum_degree": 4,
+    "leaves": [
+      "entrance/branch_001/branch_001/branch_001/branch_001",
+      "entrance/branch_001/branch_001/branch_001/branch_002",
+      "entrance/branch_001/branch_001/branch_001/branch_003",
+      "entrance/branch_001/branch_001/branch_002/branch_001",
+      "entrance/branch_001/branch_001/branch_002/branch_002",
+      "entrance/branch_001/branch_001/branch_002/branch_003",
+      "entrance/branch_001/branch_001/branch_003/branch_001",
+      "entrance/branch_001/branch_001/branch_003/branch_002",
+      "entrance/branch_001/branch_001/branch_003/branch_003",
+      "entrance/branch_001/branch_002/branch_001/branch_001",
+      "entrance/branch_001/branch_002/branch_001/branch_002",
+      "entrance/branch_001/branch_002/branch_001/branch_003",
+      "entrance/branch_001/branch_002/branch_002/branch_001",
+      "entrance/branch_001/branch_002/branch_002/branch_002",
+      "entrance/branch_001/branch_002/branch_002/branch_003",
+      "entrance/branch_001/branch_002/branch_003/branch_001",
+      "entrance/branch_001/branch_002/branch_003/branch_002",
+      "entrance/branch_001/branch_002/branch_003/branch_003",
+      "entrance/branch_001/branch_003/branch_001/branch_001",
+      "entrance/branch_001/branch_003/branch_001/branch_002",
+      "entrance/branch_001/branch_003/branch_001/branch_003",
+      "entrance/branch_001/branch_003/branch_002/branch_001",
+      "entrance/branch_001/branch_003/branch_002/branch_002",
+      "entrance/branch_001/branch_003/branch_002/branch_003",
+      "entrance/branch_001/branch_003/branch_003/branch_001",
+      "entrance/branch_001/branch_003/branch_003/branch_002",
+      "entrance/branch_001/branch_003/branch_003/branch_003",
+      "entrance/branch_002/branch_001/branch_001/branch_001",
+      "entrance/branch_002/branch_001/branch_001/branch_002",
+      "entrance/branch_002/branch_001/branch_001/branch_003",
+      "entrance/branch_002/branch_001/branch_002/branch_001",
+      "entrance/branch_002/branch_001/branch_002/branch_002",
+      "entrance/branch_002/branch_001/branch_002/branch_003",
+      "entrance/branch_002/branch_001/branch_003/branch_001",
+      "entrance/branch_002/branch_001/branch_003/branch_002",
+      "entrance/branch_002/branch_001/branch_003/branch_003",
+      "entrance/branch_002/branch_002/branch_001/branch_001",
+      "entrance/branch_002/branch_002/branch_001/branch_002",
+      "entrance/branch_002/branch_002/branch_001/branch_003",
+      "entrance/branch_002/branch_002/branch_002/branch_001",
+      "entrance/branch_002/branch_002/branch_002/branch_002",
+      "entrance/branch_002/branch_002/branch_002/branch_003",
+      "entrance/branch_002/branch_002/branch_003/branch_001",
+      "entrance/branch_002/branch_002/branch_003/branch_002",
+      "entrance/branch_002/branch_002/branch_003/branch_003",
+      "entrance/branch_002/branch_003/branch_001/branch_001",
+      "entrance/branch_002/branch_003/branch_001/branch_002",
+      "entrance/branch_002/branch_003/branch_001/branch_003",
+      "entrance/branch_002/branch_003/branch_002/branch_001",
+      "entrance/branch_002/branch_003/branch_002/branch_002",
+      "entrance/branch_002/branch_003/branch_002/branch_003",
+      "entrance/branch_002/branch_003/branch_003/branch_001",
+      "entrance/branch_002/branch_003/branch_003/branch_002",
+      "entrance/branch_002/branch_003/branch_003/branch_003",
+      "entrance/branch_003/branch_001/branch_001/branch_001",
+      "entrance/branch_003/branch_001/branch_001/branch_002",
+      "entrance/branch_003/branch_001/branch_001/branch_003",
+      "entrance/branch_003/branch_001/branch_002/branch_001",
+      "entrance/branch_003/branch_001/branch_002/branch_002",
+      "entrance/branch_003/branch_001/branch_002/branch_003",
+      "entrance/branch_003/branch_001/branch_003/branch_001",
+      "entrance/branch_003/branch_001/branch_003/branch_002",
+      "entrance/branch_003/branch_001/branch_003/branch_003",
+      "entrance/branch_003/branch_002/branch_001/branch_001",
+      "entrance/branch_003/branch_002/branch_001/branch_002",
+      "entrance/branch_003/branch_002/branch_001/branch_003",
+      "entrance/branch_003/branch_002/branch_002/branch_001",
+      "entrance/branch_003/branch_002/branch_002/branch_002",
+      "entrance/branch_003/branch_002/branch_002/branch_003",
+      "entrance/branch_003/branch_002/branch_003/branch_001",
+      "entrance/branch_003/branch_002/branch_003/branch_002",
+      "entrance/branch_003/branch_002/branch_003/branch_003",
+      "entrance/branch_003/branch_003/branch_001/branch_001",
+      "entrance/branch_003/branch_003/branch_001/branch_002",
+      "entrance/branch_003/branch_003/branch_001/branch_003",
+      "entrance/branch_003/branch_003/branch_002/branch_001",
+      "entrance/branch_003/branch_003/branch_002/branch_002",
+      "entrance/branch_003/branch_003/branch_002/branch_003",
+      "entrance/branch_003/branch_003/branch_003/branch_001",
+      "entrance/branch_003/branch_003/branch_003/branch_002",
+      "entrance/branch_003/branch_003/branch_003/branch_003"
+    ],
+    "junctions": [
+      "entrance",
+      "entrance/branch_001",
+      "entrance/branch_001/branch_001",
+      "entrance/branch_001/branch_001/branch_001",
+      "entrance/branch_001/branch_001/branch_002",
+      "entrance/branch_001/branch_001/branch_003",
+      "entrance/branch_001/branch_002",
+      "entrance/branch_001/branch_002/branch_001",
+      "entrance/branch_001/branch_002/branch_002",
+      "entrance/branch_001/branch_002/branch_003",
+      "entrance/branch_001/branch_003",
+      "entrance/branch_001/branch_003/branch_001",
+      "entrance/branch_001/branch_003/branch_002",
+      "entrance/branch_001/branch_003/branch_003",
+      "entrance/branch_002",
+      "entrance/branch_002/branch_001",
+      "entrance/branch_002/branch_001/branch_001",
+      "entrance/branch_002/branch_001/branch_002",
+      "entrance/branch_002/branch_001/branch_003",
+      "entrance/branch_002/branch_002",
+      "entrance/branch_002/branch_002/branch_001",
+      "entrance/branch_002/branch_002/branch_002",
+      "entrance/branch_002/branch_002/branch_003",
+      "entrance/branch_002/branch_003",
+      "entrance/branch_002/branch_003/branch_001",
+      "entrance/branch_002/branch_003/branch_002",
+      "entrance/branch_002/branch_003/branch_003",
+      "entrance/branch_003",
+      "entrance/branch_003/branch_001",
+      "entrance/branch_003/branch_001/branch_001",
+      "entrance/branch_003/branch_001/branch_002",
+      "entrance/branch_003/branch_001/branch_003",
+      "entrance/branch_003/branch_002",
+      "entrance/branch_003/branch_002/branch_001",
+      "entrance/branch_003/branch_002/branch_002",
+      "entrance/branch_003/branch_002/branch_003",
+      "entrance/branch_003/branch_003",
+      "entrance/branch_003/branch_003/branch_001",
+      "entrance/branch_003/branch_003/branch_002",
+      "entrance/branch_003/branch_003/branch_003"
+    ],
+    "isolated": []
+  },
+  "prediction_seconds": 1.1159994755871594e-05,
+  "expansion_seconds": 0.0006547500088345259,
+  "analysis_seconds": 8.783998782746494e-05,
+  "total_seconds": 0.0007537499914178625,
+  "expansion": {
+    "grammar": {
+      "root": "chamber",
+      "rules": [
+        {
+          "symbol": "chamber",
+          "template": {
+            "width": 6.0,
+            "depth": 6.0,
+            "height": 3.0,
+            "thickness": 0.2,
+            "category": "hierarchy",
+            "content": ""
+          },
+          "children": [
+            {
+              "label": "branch",
+              "symbol": "chamber",
+              "count": 3,
+              "attachment": {
+                "length": 4.0,
+                "width": 1.2,
+                "height": 2.2,
+                "thickness": 0.2,
+                "relationship": "containment"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "root": "entrance",
+    "prediction": {
+      "nodes": 121,
+      "edges": 120,
+      "depth_limit": 4,
+      "node_budget": 512,
+      "prediction_states": 5
+    },
+    "graph": {
+      "nodes": [
+        {
+          "name": "entrance",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_001",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_001/branch_001",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_001/branch_001/branch_001",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_001/branch_001/branch_001/branch_001",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_001/branch_001/branch_001/branch_002",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_001/branch_001/branch_001/branch_003",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_001/branch_001/branch_002",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_001/branch_001/branch_002/branch_001",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_001/branch_001/branch_002/branch_002",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_001/branch_001/branch_002/branch_003",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_001/branch_001/branch_003",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_001/branch_001/branch_003/branch_001",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_001/branch_001/branch_003/branch_002",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_001/branch_001/branch_003/branch_003",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_001/branch_002",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_001/branch_002/branch_001",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_001/branch_002/branch_001/branch_001",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_001/branch_002/branch_001/branch_002",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_001/branch_002/branch_001/branch_003",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_001/branch_002/branch_002",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_001/branch_002/branch_002/branch_001",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_001/branch_002/branch_002/branch_002",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_001/branch_002/branch_002/branch_003",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_001/branch_002/branch_003",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_001/branch_002/branch_003/branch_001",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_001/branch_002/branch_003/branch_002",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_001/branch_002/branch_003/branch_003",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_001/branch_003",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_001/branch_003/branch_001",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_001/branch_003/branch_001/branch_001",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_001/branch_003/branch_001/branch_002",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_001/branch_003/branch_001/branch_003",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_001/branch_003/branch_002",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_001/branch_003/branch_002/branch_001",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_001/branch_003/branch_002/branch_002",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_001/branch_003/branch_002/branch_003",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_001/branch_003/branch_003",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_001/branch_003/branch_003/branch_001",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_001/branch_003/branch_003/branch_002",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_001/branch_003/branch_003/branch_003",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_002",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_002/branch_001",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_002/branch_001/branch_001",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_002/branch_001/branch_001/branch_001",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_002/branch_001/branch_001/branch_002",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_002/branch_001/branch_001/branch_003",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_002/branch_001/branch_002",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_002/branch_001/branch_002/branch_001",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_002/branch_001/branch_002/branch_002",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_002/branch_001/branch_002/branch_003",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_002/branch_001/branch_003",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_002/branch_001/branch_003/branch_001",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_002/branch_001/branch_003/branch_002",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_002/branch_001/branch_003/branch_003",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_002/branch_002",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_002/branch_002/branch_001",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_002/branch_002/branch_001/branch_001",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_002/branch_002/branch_001/branch_002",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_002/branch_002/branch_001/branch_003",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_002/branch_002/branch_002",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_002/branch_002/branch_002/branch_001",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_002/branch_002/branch_002/branch_002",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_002/branch_002/branch_002/branch_003",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_002/branch_002/branch_003",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_002/branch_002/branch_003/branch_001",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_002/branch_002/branch_003/branch_002",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_002/branch_002/branch_003/branch_003",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_002/branch_003",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_002/branch_003/branch_001",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_002/branch_003/branch_001/branch_001",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_002/branch_003/branch_001/branch_002",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_002/branch_003/branch_001/branch_003",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_002/branch_003/branch_002",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_002/branch_003/branch_002/branch_001",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_002/branch_003/branch_002/branch_002",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_002/branch_003/branch_002/branch_003",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_002/branch_003/branch_003",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_002/branch_003/branch_003/branch_001",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_002/branch_003/branch_003/branch_002",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_002/branch_003/branch_003/branch_003",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_003",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_003/branch_001",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_003/branch_001/branch_001",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_003/branch_001/branch_001/branch_001",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_003/branch_001/branch_001/branch_002",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_003/branch_001/branch_001/branch_003",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_003/branch_001/branch_002",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_003/branch_001/branch_002/branch_001",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_003/branch_001/branch_002/branch_002",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_003/branch_001/branch_002/branch_003",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_003/branch_001/branch_003",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_003/branch_001/branch_003/branch_001",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_003/branch_001/branch_003/branch_002",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_003/branch_001/branch_003/branch_003",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_003/branch_002",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_003/branch_002/branch_001",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_003/branch_002/branch_001/branch_001",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_003/branch_002/branch_001/branch_002",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_003/branch_002/branch_001/branch_003",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_003/branch_002/branch_002",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_003/branch_002/branch_002/branch_001",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_003/branch_002/branch_002/branch_002",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_003/branch_002/branch_002/branch_003",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_003/branch_002/branch_003",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_003/branch_002/branch_003/branch_001",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_003/branch_002/branch_003/branch_002",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_003/branch_002/branch_003/branch_003",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_003/branch_003",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_003/branch_003/branch_001",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_003/branch_003/branch_001/branch_001",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_003/branch_003/branch_001/branch_002",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_003/branch_003/branch_001/branch_003",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_003/branch_003/branch_002",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_003/branch_003/branch_002/branch_001",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_003/branch_003/branch_002/branch_002",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_003/branch_003/branch_002/branch_003",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_003/branch_003/branch_003",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_003/branch_003/branch_003/branch_001",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_003/branch_003/branch_003/branch_002",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        },
+        {
+          "name": "entrance/branch_003/branch_003/branch_003/branch_003",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "hierarchy",
+          "content": ""
+        }
+      ],
+      "edges": [
+        {
+          "source": "entrance",
+          "destination": "entrance/branch_001",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_001",
+          "destination": "entrance/branch_001/branch_001",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_001/branch_001",
+          "destination": "entrance/branch_001/branch_001/branch_001",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_001/branch_001/branch_001",
+          "destination": "entrance/branch_001/branch_001/branch_001/branch_001",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_001/branch_001/branch_001",
+          "destination": "entrance/branch_001/branch_001/branch_001/branch_002",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_001/branch_001/branch_001",
+          "destination": "entrance/branch_001/branch_001/branch_001/branch_003",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_001/branch_001",
+          "destination": "entrance/branch_001/branch_001/branch_002",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_001/branch_001/branch_002",
+          "destination": "entrance/branch_001/branch_001/branch_002/branch_001",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_001/branch_001/branch_002",
+          "destination": "entrance/branch_001/branch_001/branch_002/branch_002",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_001/branch_001/branch_002",
+          "destination": "entrance/branch_001/branch_001/branch_002/branch_003",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_001/branch_001",
+          "destination": "entrance/branch_001/branch_001/branch_003",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_001/branch_001/branch_003",
+          "destination": "entrance/branch_001/branch_001/branch_003/branch_001",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_001/branch_001/branch_003",
+          "destination": "entrance/branch_001/branch_001/branch_003/branch_002",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_001/branch_001/branch_003",
+          "destination": "entrance/branch_001/branch_001/branch_003/branch_003",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_001",
+          "destination": "entrance/branch_001/branch_002",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_001/branch_002",
+          "destination": "entrance/branch_001/branch_002/branch_001",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_001/branch_002/branch_001",
+          "destination": "entrance/branch_001/branch_002/branch_001/branch_001",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_001/branch_002/branch_001",
+          "destination": "entrance/branch_001/branch_002/branch_001/branch_002",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_001/branch_002/branch_001",
+          "destination": "entrance/branch_001/branch_002/branch_001/branch_003",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_001/branch_002",
+          "destination": "entrance/branch_001/branch_002/branch_002",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_001/branch_002/branch_002",
+          "destination": "entrance/branch_001/branch_002/branch_002/branch_001",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_001/branch_002/branch_002",
+          "destination": "entrance/branch_001/branch_002/branch_002/branch_002",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_001/branch_002/branch_002",
+          "destination": "entrance/branch_001/branch_002/branch_002/branch_003",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_001/branch_002",
+          "destination": "entrance/branch_001/branch_002/branch_003",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_001/branch_002/branch_003",
+          "destination": "entrance/branch_001/branch_002/branch_003/branch_001",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_001/branch_002/branch_003",
+          "destination": "entrance/branch_001/branch_002/branch_003/branch_002",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_001/branch_002/branch_003",
+          "destination": "entrance/branch_001/branch_002/branch_003/branch_003",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_001",
+          "destination": "entrance/branch_001/branch_003",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_001/branch_003",
+          "destination": "entrance/branch_001/branch_003/branch_001",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_001/branch_003/branch_001",
+          "destination": "entrance/branch_001/branch_003/branch_001/branch_001",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_001/branch_003/branch_001",
+          "destination": "entrance/branch_001/branch_003/branch_001/branch_002",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_001/branch_003/branch_001",
+          "destination": "entrance/branch_001/branch_003/branch_001/branch_003",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_001/branch_003",
+          "destination": "entrance/branch_001/branch_003/branch_002",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_001/branch_003/branch_002",
+          "destination": "entrance/branch_001/branch_003/branch_002/branch_001",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_001/branch_003/branch_002",
+          "destination": "entrance/branch_001/branch_003/branch_002/branch_002",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_001/branch_003/branch_002",
+          "destination": "entrance/branch_001/branch_003/branch_002/branch_003",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_001/branch_003",
+          "destination": "entrance/branch_001/branch_003/branch_003",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_001/branch_003/branch_003",
+          "destination": "entrance/branch_001/branch_003/branch_003/branch_001",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_001/branch_003/branch_003",
+          "destination": "entrance/branch_001/branch_003/branch_003/branch_002",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_001/branch_003/branch_003",
+          "destination": "entrance/branch_001/branch_003/branch_003/branch_003",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance",
+          "destination": "entrance/branch_002",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_002",
+          "destination": "entrance/branch_002/branch_001",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_002/branch_001",
+          "destination": "entrance/branch_002/branch_001/branch_001",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_002/branch_001/branch_001",
+          "destination": "entrance/branch_002/branch_001/branch_001/branch_001",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_002/branch_001/branch_001",
+          "destination": "entrance/branch_002/branch_001/branch_001/branch_002",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_002/branch_001/branch_001",
+          "destination": "entrance/branch_002/branch_001/branch_001/branch_003",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_002/branch_001",
+          "destination": "entrance/branch_002/branch_001/branch_002",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_002/branch_001/branch_002",
+          "destination": "entrance/branch_002/branch_001/branch_002/branch_001",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_002/branch_001/branch_002",
+          "destination": "entrance/branch_002/branch_001/branch_002/branch_002",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_002/branch_001/branch_002",
+          "destination": "entrance/branch_002/branch_001/branch_002/branch_003",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_002/branch_001",
+          "destination": "entrance/branch_002/branch_001/branch_003",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_002/branch_001/branch_003",
+          "destination": "entrance/branch_002/branch_001/branch_003/branch_001",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_002/branch_001/branch_003",
+          "destination": "entrance/branch_002/branch_001/branch_003/branch_002",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_002/branch_001/branch_003",
+          "destination": "entrance/branch_002/branch_001/branch_003/branch_003",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_002",
+          "destination": "entrance/branch_002/branch_002",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_002/branch_002",
+          "destination": "entrance/branch_002/branch_002/branch_001",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_002/branch_002/branch_001",
+          "destination": "entrance/branch_002/branch_002/branch_001/branch_001",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_002/branch_002/branch_001",
+          "destination": "entrance/branch_002/branch_002/branch_001/branch_002",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_002/branch_002/branch_001",
+          "destination": "entrance/branch_002/branch_002/branch_001/branch_003",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_002/branch_002",
+          "destination": "entrance/branch_002/branch_002/branch_002",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_002/branch_002/branch_002",
+          "destination": "entrance/branch_002/branch_002/branch_002/branch_001",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_002/branch_002/branch_002",
+          "destination": "entrance/branch_002/branch_002/branch_002/branch_002",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_002/branch_002/branch_002",
+          "destination": "entrance/branch_002/branch_002/branch_002/branch_003",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_002/branch_002",
+          "destination": "entrance/branch_002/branch_002/branch_003",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_002/branch_002/branch_003",
+          "destination": "entrance/branch_002/branch_002/branch_003/branch_001",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_002/branch_002/branch_003",
+          "destination": "entrance/branch_002/branch_002/branch_003/branch_002",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_002/branch_002/branch_003",
+          "destination": "entrance/branch_002/branch_002/branch_003/branch_003",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_002",
+          "destination": "entrance/branch_002/branch_003",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_002/branch_003",
+          "destination": "entrance/branch_002/branch_003/branch_001",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_002/branch_003/branch_001",
+          "destination": "entrance/branch_002/branch_003/branch_001/branch_001",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_002/branch_003/branch_001",
+          "destination": "entrance/branch_002/branch_003/branch_001/branch_002",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_002/branch_003/branch_001",
+          "destination": "entrance/branch_002/branch_003/branch_001/branch_003",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_002/branch_003",
+          "destination": "entrance/branch_002/branch_003/branch_002",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_002/branch_003/branch_002",
+          "destination": "entrance/branch_002/branch_003/branch_002/branch_001",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_002/branch_003/branch_002",
+          "destination": "entrance/branch_002/branch_003/branch_002/branch_002",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_002/branch_003/branch_002",
+          "destination": "entrance/branch_002/branch_003/branch_002/branch_003",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_002/branch_003",
+          "destination": "entrance/branch_002/branch_003/branch_003",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_002/branch_003/branch_003",
+          "destination": "entrance/branch_002/branch_003/branch_003/branch_001",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_002/branch_003/branch_003",
+          "destination": "entrance/branch_002/branch_003/branch_003/branch_002",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_002/branch_003/branch_003",
+          "destination": "entrance/branch_002/branch_003/branch_003/branch_003",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance",
+          "destination": "entrance/branch_003",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_003",
+          "destination": "entrance/branch_003/branch_001",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_003/branch_001",
+          "destination": "entrance/branch_003/branch_001/branch_001",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_003/branch_001/branch_001",
+          "destination": "entrance/branch_003/branch_001/branch_001/branch_001",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_003/branch_001/branch_001",
+          "destination": "entrance/branch_003/branch_001/branch_001/branch_002",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_003/branch_001/branch_001",
+          "destination": "entrance/branch_003/branch_001/branch_001/branch_003",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_003/branch_001",
+          "destination": "entrance/branch_003/branch_001/branch_002",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_003/branch_001/branch_002",
+          "destination": "entrance/branch_003/branch_001/branch_002/branch_001",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_003/branch_001/branch_002",
+          "destination": "entrance/branch_003/branch_001/branch_002/branch_002",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_003/branch_001/branch_002",
+          "destination": "entrance/branch_003/branch_001/branch_002/branch_003",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_003/branch_001",
+          "destination": "entrance/branch_003/branch_001/branch_003",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_003/branch_001/branch_003",
+          "destination": "entrance/branch_003/branch_001/branch_003/branch_001",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_003/branch_001/branch_003",
+          "destination": "entrance/branch_003/branch_001/branch_003/branch_002",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_003/branch_001/branch_003",
+          "destination": "entrance/branch_003/branch_001/branch_003/branch_003",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_003",
+          "destination": "entrance/branch_003/branch_002",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_003/branch_002",
+          "destination": "entrance/branch_003/branch_002/branch_001",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_003/branch_002/branch_001",
+          "destination": "entrance/branch_003/branch_002/branch_001/branch_001",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_003/branch_002/branch_001",
+          "destination": "entrance/branch_003/branch_002/branch_001/branch_002",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_003/branch_002/branch_001",
+          "destination": "entrance/branch_003/branch_002/branch_001/branch_003",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_003/branch_002",
+          "destination": "entrance/branch_003/branch_002/branch_002",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_003/branch_002/branch_002",
+          "destination": "entrance/branch_003/branch_002/branch_002/branch_001",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_003/branch_002/branch_002",
+          "destination": "entrance/branch_003/branch_002/branch_002/branch_002",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_003/branch_002/branch_002",
+          "destination": "entrance/branch_003/branch_002/branch_002/branch_003",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_003/branch_002",
+          "destination": "entrance/branch_003/branch_002/branch_003",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_003/branch_002/branch_003",
+          "destination": "entrance/branch_003/branch_002/branch_003/branch_001",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_003/branch_002/branch_003",
+          "destination": "entrance/branch_003/branch_002/branch_003/branch_002",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_003/branch_002/branch_003",
+          "destination": "entrance/branch_003/branch_002/branch_003/branch_003",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_003",
+          "destination": "entrance/branch_003/branch_003",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_003/branch_003",
+          "destination": "entrance/branch_003/branch_003/branch_001",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_003/branch_003/branch_001",
+          "destination": "entrance/branch_003/branch_003/branch_001/branch_001",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_003/branch_003/branch_001",
+          "destination": "entrance/branch_003/branch_003/branch_001/branch_002",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_003/branch_003/branch_001",
+          "destination": "entrance/branch_003/branch_003/branch_001/branch_003",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_003/branch_003",
+          "destination": "entrance/branch_003/branch_003/branch_002",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_003/branch_003/branch_002",
+          "destination": "entrance/branch_003/branch_003/branch_002/branch_001",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_003/branch_003/branch_002",
+          "destination": "entrance/branch_003/branch_003/branch_002/branch_002",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_003/branch_003/branch_002",
+          "destination": "entrance/branch_003/branch_003/branch_002/branch_003",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_003/branch_003",
+          "destination": "entrance/branch_003/branch_003/branch_003",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_003/branch_003/branch_003",
+          "destination": "entrance/branch_003/branch_003/branch_003/branch_001",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_003/branch_003/branch_003",
+          "destination": "entrance/branch_003/branch_003/branch_003/branch_002",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/branch_003/branch_003/branch_003",
+          "destination": "entrance/branch_003/branch_003/branch_003/branch_003",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        }
+      ]
+    },
+    "provenance": {
+      "entrance": {
+        "symbol": "chamber",
+        "parent": null,
+        "depth": 0,
+        "category": "hierarchy",
+        "truncated": false
+      },
+      "entrance/branch_001": {
+        "symbol": "chamber",
+        "parent": "entrance",
+        "depth": 1,
+        "category": "hierarchy",
+        "truncated": false
+      },
+      "entrance/branch_001/branch_001": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_001",
+        "depth": 2,
+        "category": "hierarchy",
+        "truncated": false
+      },
+      "entrance/branch_001/branch_001/branch_001": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_001/branch_001",
+        "depth": 3,
+        "category": "hierarchy",
+        "truncated": false
+      },
+      "entrance/branch_001/branch_001/branch_001/branch_001": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_001/branch_001/branch_001",
+        "depth": 4,
+        "category": "hierarchy",
+        "truncated": true
+      },
+      "entrance/branch_001/branch_001/branch_001/branch_002": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_001/branch_001/branch_001",
+        "depth": 4,
+        "category": "hierarchy",
+        "truncated": true
+      },
+      "entrance/branch_001/branch_001/branch_001/branch_003": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_001/branch_001/branch_001",
+        "depth": 4,
+        "category": "hierarchy",
+        "truncated": true
+      },
+      "entrance/branch_001/branch_001/branch_002": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_001/branch_001",
+        "depth": 3,
+        "category": "hierarchy",
+        "truncated": false
+      },
+      "entrance/branch_001/branch_001/branch_002/branch_001": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_001/branch_001/branch_002",
+        "depth": 4,
+        "category": "hierarchy",
+        "truncated": true
+      },
+      "entrance/branch_001/branch_001/branch_002/branch_002": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_001/branch_001/branch_002",
+        "depth": 4,
+        "category": "hierarchy",
+        "truncated": true
+      },
+      "entrance/branch_001/branch_001/branch_002/branch_003": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_001/branch_001/branch_002",
+        "depth": 4,
+        "category": "hierarchy",
+        "truncated": true
+      },
+      "entrance/branch_001/branch_001/branch_003": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_001/branch_001",
+        "depth": 3,
+        "category": "hierarchy",
+        "truncated": false
+      },
+      "entrance/branch_001/branch_001/branch_003/branch_001": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_001/branch_001/branch_003",
+        "depth": 4,
+        "category": "hierarchy",
+        "truncated": true
+      },
+      "entrance/branch_001/branch_001/branch_003/branch_002": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_001/branch_001/branch_003",
+        "depth": 4,
+        "category": "hierarchy",
+        "truncated": true
+      },
+      "entrance/branch_001/branch_001/branch_003/branch_003": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_001/branch_001/branch_003",
+        "depth": 4,
+        "category": "hierarchy",
+        "truncated": true
+      },
+      "entrance/branch_001/branch_002": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_001",
+        "depth": 2,
+        "category": "hierarchy",
+        "truncated": false
+      },
+      "entrance/branch_001/branch_002/branch_001": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_001/branch_002",
+        "depth": 3,
+        "category": "hierarchy",
+        "truncated": false
+      },
+      "entrance/branch_001/branch_002/branch_001/branch_001": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_001/branch_002/branch_001",
+        "depth": 4,
+        "category": "hierarchy",
+        "truncated": true
+      },
+      "entrance/branch_001/branch_002/branch_001/branch_002": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_001/branch_002/branch_001",
+        "depth": 4,
+        "category": "hierarchy",
+        "truncated": true
+      },
+      "entrance/branch_001/branch_002/branch_001/branch_003": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_001/branch_002/branch_001",
+        "depth": 4,
+        "category": "hierarchy",
+        "truncated": true
+      },
+      "entrance/branch_001/branch_002/branch_002": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_001/branch_002",
+        "depth": 3,
+        "category": "hierarchy",
+        "truncated": false
+      },
+      "entrance/branch_001/branch_002/branch_002/branch_001": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_001/branch_002/branch_002",
+        "depth": 4,
+        "category": "hierarchy",
+        "truncated": true
+      },
+      "entrance/branch_001/branch_002/branch_002/branch_002": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_001/branch_002/branch_002",
+        "depth": 4,
+        "category": "hierarchy",
+        "truncated": true
+      },
+      "entrance/branch_001/branch_002/branch_002/branch_003": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_001/branch_002/branch_002",
+        "depth": 4,
+        "category": "hierarchy",
+        "truncated": true
+      },
+      "entrance/branch_001/branch_002/branch_003": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_001/branch_002",
+        "depth": 3,
+        "category": "hierarchy",
+        "truncated": false
+      },
+      "entrance/branch_001/branch_002/branch_003/branch_001": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_001/branch_002/branch_003",
+        "depth": 4,
+        "category": "hierarchy",
+        "truncated": true
+      },
+      "entrance/branch_001/branch_002/branch_003/branch_002": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_001/branch_002/branch_003",
+        "depth": 4,
+        "category": "hierarchy",
+        "truncated": true
+      },
+      "entrance/branch_001/branch_002/branch_003/branch_003": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_001/branch_002/branch_003",
+        "depth": 4,
+        "category": "hierarchy",
+        "truncated": true
+      },
+      "entrance/branch_001/branch_003": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_001",
+        "depth": 2,
+        "category": "hierarchy",
+        "truncated": false
+      },
+      "entrance/branch_001/branch_003/branch_001": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_001/branch_003",
+        "depth": 3,
+        "category": "hierarchy",
+        "truncated": false
+      },
+      "entrance/branch_001/branch_003/branch_001/branch_001": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_001/branch_003/branch_001",
+        "depth": 4,
+        "category": "hierarchy",
+        "truncated": true
+      },
+      "entrance/branch_001/branch_003/branch_001/branch_002": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_001/branch_003/branch_001",
+        "depth": 4,
+        "category": "hierarchy",
+        "truncated": true
+      },
+      "entrance/branch_001/branch_003/branch_001/branch_003": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_001/branch_003/branch_001",
+        "depth": 4,
+        "category": "hierarchy",
+        "truncated": true
+      },
+      "entrance/branch_001/branch_003/branch_002": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_001/branch_003",
+        "depth": 3,
+        "category": "hierarchy",
+        "truncated": false
+      },
+      "entrance/branch_001/branch_003/branch_002/branch_001": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_001/branch_003/branch_002",
+        "depth": 4,
+        "category": "hierarchy",
+        "truncated": true
+      },
+      "entrance/branch_001/branch_003/branch_002/branch_002": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_001/branch_003/branch_002",
+        "depth": 4,
+        "category": "hierarchy",
+        "truncated": true
+      },
+      "entrance/branch_001/branch_003/branch_002/branch_003": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_001/branch_003/branch_002",
+        "depth": 4,
+        "category": "hierarchy",
+        "truncated": true
+      },
+      "entrance/branch_001/branch_003/branch_003": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_001/branch_003",
+        "depth": 3,
+        "category": "hierarchy",
+        "truncated": false
+      },
+      "entrance/branch_001/branch_003/branch_003/branch_001": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_001/branch_003/branch_003",
+        "depth": 4,
+        "category": "hierarchy",
+        "truncated": true
+      },
+      "entrance/branch_001/branch_003/branch_003/branch_002": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_001/branch_003/branch_003",
+        "depth": 4,
+        "category": "hierarchy",
+        "truncated": true
+      },
+      "entrance/branch_001/branch_003/branch_003/branch_003": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_001/branch_003/branch_003",
+        "depth": 4,
+        "category": "hierarchy",
+        "truncated": true
+      },
+      "entrance/branch_002": {
+        "symbol": "chamber",
+        "parent": "entrance",
+        "depth": 1,
+        "category": "hierarchy",
+        "truncated": false
+      },
+      "entrance/branch_002/branch_001": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_002",
+        "depth": 2,
+        "category": "hierarchy",
+        "truncated": false
+      },
+      "entrance/branch_002/branch_001/branch_001": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_002/branch_001",
+        "depth": 3,
+        "category": "hierarchy",
+        "truncated": false
+      },
+      "entrance/branch_002/branch_001/branch_001/branch_001": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_002/branch_001/branch_001",
+        "depth": 4,
+        "category": "hierarchy",
+        "truncated": true
+      },
+      "entrance/branch_002/branch_001/branch_001/branch_002": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_002/branch_001/branch_001",
+        "depth": 4,
+        "category": "hierarchy",
+        "truncated": true
+      },
+      "entrance/branch_002/branch_001/branch_001/branch_003": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_002/branch_001/branch_001",
+        "depth": 4,
+        "category": "hierarchy",
+        "truncated": true
+      },
+      "entrance/branch_002/branch_001/branch_002": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_002/branch_001",
+        "depth": 3,
+        "category": "hierarchy",
+        "truncated": false
+      },
+      "entrance/branch_002/branch_001/branch_002/branch_001": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_002/branch_001/branch_002",
+        "depth": 4,
+        "category": "hierarchy",
+        "truncated": true
+      },
+      "entrance/branch_002/branch_001/branch_002/branch_002": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_002/branch_001/branch_002",
+        "depth": 4,
+        "category": "hierarchy",
+        "truncated": true
+      },
+      "entrance/branch_002/branch_001/branch_002/branch_003": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_002/branch_001/branch_002",
+        "depth": 4,
+        "category": "hierarchy",
+        "truncated": true
+      },
+      "entrance/branch_002/branch_001/branch_003": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_002/branch_001",
+        "depth": 3,
+        "category": "hierarchy",
+        "truncated": false
+      },
+      "entrance/branch_002/branch_001/branch_003/branch_001": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_002/branch_001/branch_003",
+        "depth": 4,
+        "category": "hierarchy",
+        "truncated": true
+      },
+      "entrance/branch_002/branch_001/branch_003/branch_002": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_002/branch_001/branch_003",
+        "depth": 4,
+        "category": "hierarchy",
+        "truncated": true
+      },
+      "entrance/branch_002/branch_001/branch_003/branch_003": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_002/branch_001/branch_003",
+        "depth": 4,
+        "category": "hierarchy",
+        "truncated": true
+      },
+      "entrance/branch_002/branch_002": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_002",
+        "depth": 2,
+        "category": "hierarchy",
+        "truncated": false
+      },
+      "entrance/branch_002/branch_002/branch_001": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_002/branch_002",
+        "depth": 3,
+        "category": "hierarchy",
+        "truncated": false
+      },
+      "entrance/branch_002/branch_002/branch_001/branch_001": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_002/branch_002/branch_001",
+        "depth": 4,
+        "category": "hierarchy",
+        "truncated": true
+      },
+      "entrance/branch_002/branch_002/branch_001/branch_002": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_002/branch_002/branch_001",
+        "depth": 4,
+        "category": "hierarchy",
+        "truncated": true
+      },
+      "entrance/branch_002/branch_002/branch_001/branch_003": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_002/branch_002/branch_001",
+        "depth": 4,
+        "category": "hierarchy",
+        "truncated": true
+      },
+      "entrance/branch_002/branch_002/branch_002": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_002/branch_002",
+        "depth": 3,
+        "category": "hierarchy",
+        "truncated": false
+      },
+      "entrance/branch_002/branch_002/branch_002/branch_001": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_002/branch_002/branch_002",
+        "depth": 4,
+        "category": "hierarchy",
+        "truncated": true
+      },
+      "entrance/branch_002/branch_002/branch_002/branch_002": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_002/branch_002/branch_002",
+        "depth": 4,
+        "category": "hierarchy",
+        "truncated": true
+      },
+      "entrance/branch_002/branch_002/branch_002/branch_003": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_002/branch_002/branch_002",
+        "depth": 4,
+        "category": "hierarchy",
+        "truncated": true
+      },
+      "entrance/branch_002/branch_002/branch_003": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_002/branch_002",
+        "depth": 3,
+        "category": "hierarchy",
+        "truncated": false
+      },
+      "entrance/branch_002/branch_002/branch_003/branch_001": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_002/branch_002/branch_003",
+        "depth": 4,
+        "category": "hierarchy",
+        "truncated": true
+      },
+      "entrance/branch_002/branch_002/branch_003/branch_002": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_002/branch_002/branch_003",
+        "depth": 4,
+        "category": "hierarchy",
+        "truncated": true
+      },
+      "entrance/branch_002/branch_002/branch_003/branch_003": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_002/branch_002/branch_003",
+        "depth": 4,
+        "category": "hierarchy",
+        "truncated": true
+      },
+      "entrance/branch_002/branch_003": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_002",
+        "depth": 2,
+        "category": "hierarchy",
+        "truncated": false
+      },
+      "entrance/branch_002/branch_003/branch_001": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_002/branch_003",
+        "depth": 3,
+        "category": "hierarchy",
+        "truncated": false
+      },
+      "entrance/branch_002/branch_003/branch_001/branch_001": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_002/branch_003/branch_001",
+        "depth": 4,
+        "category": "hierarchy",
+        "truncated": true
+      },
+      "entrance/branch_002/branch_003/branch_001/branch_002": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_002/branch_003/branch_001",
+        "depth": 4,
+        "category": "hierarchy",
+        "truncated": true
+      },
+      "entrance/branch_002/branch_003/branch_001/branch_003": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_002/branch_003/branch_001",
+        "depth": 4,
+        "category": "hierarchy",
+        "truncated": true
+      },
+      "entrance/branch_002/branch_003/branch_002": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_002/branch_003",
+        "depth": 3,
+        "category": "hierarchy",
+        "truncated": false
+      },
+      "entrance/branch_002/branch_003/branch_002/branch_001": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_002/branch_003/branch_002",
+        "depth": 4,
+        "category": "hierarchy",
+        "truncated": true
+      },
+      "entrance/branch_002/branch_003/branch_002/branch_002": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_002/branch_003/branch_002",
+        "depth": 4,
+        "category": "hierarchy",
+        "truncated": true
+      },
+      "entrance/branch_002/branch_003/branch_002/branch_003": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_002/branch_003/branch_002",
+        "depth": 4,
+        "category": "hierarchy",
+        "truncated": true
+      },
+      "entrance/branch_002/branch_003/branch_003": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_002/branch_003",
+        "depth": 3,
+        "category": "hierarchy",
+        "truncated": false
+      },
+      "entrance/branch_002/branch_003/branch_003/branch_001": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_002/branch_003/branch_003",
+        "depth": 4,
+        "category": "hierarchy",
+        "truncated": true
+      },
+      "entrance/branch_002/branch_003/branch_003/branch_002": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_002/branch_003/branch_003",
+        "depth": 4,
+        "category": "hierarchy",
+        "truncated": true
+      },
+      "entrance/branch_002/branch_003/branch_003/branch_003": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_002/branch_003/branch_003",
+        "depth": 4,
+        "category": "hierarchy",
+        "truncated": true
+      },
+      "entrance/branch_003": {
+        "symbol": "chamber",
+        "parent": "entrance",
+        "depth": 1,
+        "category": "hierarchy",
+        "truncated": false
+      },
+      "entrance/branch_003/branch_001": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_003",
+        "depth": 2,
+        "category": "hierarchy",
+        "truncated": false
+      },
+      "entrance/branch_003/branch_001/branch_001": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_003/branch_001",
+        "depth": 3,
+        "category": "hierarchy",
+        "truncated": false
+      },
+      "entrance/branch_003/branch_001/branch_001/branch_001": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_003/branch_001/branch_001",
+        "depth": 4,
+        "category": "hierarchy",
+        "truncated": true
+      },
+      "entrance/branch_003/branch_001/branch_001/branch_002": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_003/branch_001/branch_001",
+        "depth": 4,
+        "category": "hierarchy",
+        "truncated": true
+      },
+      "entrance/branch_003/branch_001/branch_001/branch_003": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_003/branch_001/branch_001",
+        "depth": 4,
+        "category": "hierarchy",
+        "truncated": true
+      },
+      "entrance/branch_003/branch_001/branch_002": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_003/branch_001",
+        "depth": 3,
+        "category": "hierarchy",
+        "truncated": false
+      },
+      "entrance/branch_003/branch_001/branch_002/branch_001": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_003/branch_001/branch_002",
+        "depth": 4,
+        "category": "hierarchy",
+        "truncated": true
+      },
+      "entrance/branch_003/branch_001/branch_002/branch_002": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_003/branch_001/branch_002",
+        "depth": 4,
+        "category": "hierarchy",
+        "truncated": true
+      },
+      "entrance/branch_003/branch_001/branch_002/branch_003": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_003/branch_001/branch_002",
+        "depth": 4,
+        "category": "hierarchy",
+        "truncated": true
+      },
+      "entrance/branch_003/branch_001/branch_003": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_003/branch_001",
+        "depth": 3,
+        "category": "hierarchy",
+        "truncated": false
+      },
+      "entrance/branch_003/branch_001/branch_003/branch_001": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_003/branch_001/branch_003",
+        "depth": 4,
+        "category": "hierarchy",
+        "truncated": true
+      },
+      "entrance/branch_003/branch_001/branch_003/branch_002": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_003/branch_001/branch_003",
+        "depth": 4,
+        "category": "hierarchy",
+        "truncated": true
+      },
+      "entrance/branch_003/branch_001/branch_003/branch_003": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_003/branch_001/branch_003",
+        "depth": 4,
+        "category": "hierarchy",
+        "truncated": true
+      },
+      "entrance/branch_003/branch_002": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_003",
+        "depth": 2,
+        "category": "hierarchy",
+        "truncated": false
+      },
+      "entrance/branch_003/branch_002/branch_001": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_003/branch_002",
+        "depth": 3,
+        "category": "hierarchy",
+        "truncated": false
+      },
+      "entrance/branch_003/branch_002/branch_001/branch_001": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_003/branch_002/branch_001",
+        "depth": 4,
+        "category": "hierarchy",
+        "truncated": true
+      },
+      "entrance/branch_003/branch_002/branch_001/branch_002": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_003/branch_002/branch_001",
+        "depth": 4,
+        "category": "hierarchy",
+        "truncated": true
+      },
+      "entrance/branch_003/branch_002/branch_001/branch_003": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_003/branch_002/branch_001",
+        "depth": 4,
+        "category": "hierarchy",
+        "truncated": true
+      },
+      "entrance/branch_003/branch_002/branch_002": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_003/branch_002",
+        "depth": 3,
+        "category": "hierarchy",
+        "truncated": false
+      },
+      "entrance/branch_003/branch_002/branch_002/branch_001": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_003/branch_002/branch_002",
+        "depth": 4,
+        "category": "hierarchy",
+        "truncated": true
+      },
+      "entrance/branch_003/branch_002/branch_002/branch_002": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_003/branch_002/branch_002",
+        "depth": 4,
+        "category": "hierarchy",
+        "truncated": true
+      },
+      "entrance/branch_003/branch_002/branch_002/branch_003": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_003/branch_002/branch_002",
+        "depth": 4,
+        "category": "hierarchy",
+        "truncated": true
+      },
+      "entrance/branch_003/branch_002/branch_003": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_003/branch_002",
+        "depth": 3,
+        "category": "hierarchy",
+        "truncated": false
+      },
+      "entrance/branch_003/branch_002/branch_003/branch_001": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_003/branch_002/branch_003",
+        "depth": 4,
+        "category": "hierarchy",
+        "truncated": true
+      },
+      "entrance/branch_003/branch_002/branch_003/branch_002": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_003/branch_002/branch_003",
+        "depth": 4,
+        "category": "hierarchy",
+        "truncated": true
+      },
+      "entrance/branch_003/branch_002/branch_003/branch_003": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_003/branch_002/branch_003",
+        "depth": 4,
+        "category": "hierarchy",
+        "truncated": true
+      },
+      "entrance/branch_003/branch_003": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_003",
+        "depth": 2,
+        "category": "hierarchy",
+        "truncated": false
+      },
+      "entrance/branch_003/branch_003/branch_001": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_003/branch_003",
+        "depth": 3,
+        "category": "hierarchy",
+        "truncated": false
+      },
+      "entrance/branch_003/branch_003/branch_001/branch_001": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_003/branch_003/branch_001",
+        "depth": 4,
+        "category": "hierarchy",
+        "truncated": true
+      },
+      "entrance/branch_003/branch_003/branch_001/branch_002": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_003/branch_003/branch_001",
+        "depth": 4,
+        "category": "hierarchy",
+        "truncated": true
+      },
+      "entrance/branch_003/branch_003/branch_001/branch_003": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_003/branch_003/branch_001",
+        "depth": 4,
+        "category": "hierarchy",
+        "truncated": true
+      },
+      "entrance/branch_003/branch_003/branch_002": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_003/branch_003",
+        "depth": 3,
+        "category": "hierarchy",
+        "truncated": false
+      },
+      "entrance/branch_003/branch_003/branch_002/branch_001": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_003/branch_003/branch_002",
+        "depth": 4,
+        "category": "hierarchy",
+        "truncated": true
+      },
+      "entrance/branch_003/branch_003/branch_002/branch_002": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_003/branch_003/branch_002",
+        "depth": 4,
+        "category": "hierarchy",
+        "truncated": true
+      },
+      "entrance/branch_003/branch_003/branch_002/branch_003": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_003/branch_003/branch_002",
+        "depth": 4,
+        "category": "hierarchy",
+        "truncated": true
+      },
+      "entrance/branch_003/branch_003/branch_003": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_003/branch_003",
+        "depth": 3,
+        "category": "hierarchy",
+        "truncated": false
+      },
+      "entrance/branch_003/branch_003/branch_003/branch_001": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_003/branch_003/branch_003",
+        "depth": 4,
+        "category": "hierarchy",
+        "truncated": true
+      },
+      "entrance/branch_003/branch_003/branch_003/branch_002": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_003/branch_003/branch_003",
+        "depth": 4,
+        "category": "hierarchy",
+        "truncated": true
+      },
+      "entrance/branch_003/branch_003/branch_003/branch_003": {
+        "symbol": "chamber",
+        "parent": "entrance/branch_003/branch_003/branch_003",
+        "depth": 4,
+        "category": "hierarchy",
+        "truncated": true
+      }
+    }
+  }
+}

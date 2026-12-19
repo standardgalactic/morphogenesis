@@ -1,0 +1,318 @@
+{
+  "name": "recursive_sequence",
+  "prediction": {
+    "nodes": 9,
+    "edges": 8,
+    "depth_limit": 8,
+    "node_budget": 512,
+    "prediction_states": 9
+  },
+  "topology": {
+    "vertices": 9,
+    "edges": 8,
+    "components": 1,
+    "component_members": [
+      [
+        "entrance",
+        "entrance/next",
+        "entrance/next/next",
+        "entrance/next/next/next",
+        "entrance/next/next/next/next",
+        "entrance/next/next/next/next/next",
+        "entrance/next/next/next/next/next/next",
+        "entrance/next/next/next/next/next/next/next",
+        "entrance/next/next/next/next/next/next/next/next"
+      ]
+    ],
+    "connected": true,
+    "cycle_rank": 0,
+    "acyclic": true,
+    "tree": true,
+    "degrees": {
+      "entrance": 1,
+      "entrance/next": 2,
+      "entrance/next/next": 2,
+      "entrance/next/next/next": 2,
+      "entrance/next/next/next/next": 2,
+      "entrance/next/next/next/next/next": 2,
+      "entrance/next/next/next/next/next/next": 2,
+      "entrance/next/next/next/next/next/next/next": 2,
+      "entrance/next/next/next/next/next/next/next/next": 1
+    },
+    "maximum_degree": 2,
+    "leaves": [
+      "entrance",
+      "entrance/next/next/next/next/next/next/next/next"
+    ],
+    "junctions": [],
+    "isolated": []
+  },
+  "prediction_seconds": 1.4940000255592167e-05,
+  "expansion_seconds": 8.612999226897955e-05,
+  "analysis_seconds": 2.1330008166842163e-05,
+  "total_seconds": 0.00012240000069141388,
+  "expansion": {
+    "grammar": {
+      "root": "chamber",
+      "rules": [
+        {
+          "symbol": "chamber",
+          "template": {
+            "width": 6.0,
+            "depth": 6.0,
+            "height": 3.0,
+            "thickness": 0.2,
+            "category": "sequence",
+            "content": ""
+          },
+          "children": [
+            {
+              "label": "next",
+              "symbol": "chamber",
+              "count": 1,
+              "attachment": {
+                "length": 4.0,
+                "width": 1.2,
+                "height": 2.2,
+                "thickness": 0.2,
+                "relationship": "containment"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "root": "entrance",
+    "prediction": {
+      "nodes": 9,
+      "edges": 8,
+      "depth_limit": 8,
+      "node_budget": 512,
+      "prediction_states": 9
+    },
+    "graph": {
+      "nodes": [
+        {
+          "name": "entrance",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "sequence",
+          "content": ""
+        },
+        {
+          "name": "entrance/next",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "sequence",
+          "content": ""
+        },
+        {
+          "name": "entrance/next/next",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "sequence",
+          "content": ""
+        },
+        {
+          "name": "entrance/next/next/next",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "sequence",
+          "content": ""
+        },
+        {
+          "name": "entrance/next/next/next/next",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "sequence",
+          "content": ""
+        },
+        {
+          "name": "entrance/next/next/next/next/next",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "sequence",
+          "content": ""
+        },
+        {
+          "name": "entrance/next/next/next/next/next/next",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "sequence",
+          "content": ""
+        },
+        {
+          "name": "entrance/next/next/next/next/next/next/next",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "sequence",
+          "content": ""
+        },
+        {
+          "name": "entrance/next/next/next/next/next/next/next/next",
+          "width": 6.0,
+          "depth": 6.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "sequence",
+          "content": ""
+        }
+      ],
+      "edges": [
+        {
+          "source": "entrance",
+          "destination": "entrance/next",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/next",
+          "destination": "entrance/next/next",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/next/next",
+          "destination": "entrance/next/next/next",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/next/next/next",
+          "destination": "entrance/next/next/next/next",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/next/next/next/next",
+          "destination": "entrance/next/next/next/next/next",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/next/next/next/next/next",
+          "destination": "entrance/next/next/next/next/next/next",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/next/next/next/next/next/next",
+          "destination": "entrance/next/next/next/next/next/next/next",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        },
+        {
+          "source": "entrance/next/next/next/next/next/next/next",
+          "destination": "entrance/next/next/next/next/next/next/next/next",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "containment"
+        }
+      ]
+    },
+    "provenance": {
+      "entrance": {
+        "symbol": "chamber",
+        "parent": null,
+        "depth": 0,
+        "category": "sequence",
+        "truncated": false
+      },
+      "entrance/next": {
+        "symbol": "chamber",
+        "parent": "entrance",
+        "depth": 1,
+        "category": "sequence",
+        "truncated": false
+      },
+      "entrance/next/next": {
+        "symbol": "chamber",
+        "parent": "entrance/next",
+        "depth": 2,
+        "category": "sequence",
+        "truncated": false
+      },
+      "entrance/next/next/next": {
+        "symbol": "chamber",
+        "parent": "entrance/next/next",
+        "depth": 3,
+        "category": "sequence",
+        "truncated": false
+      },
+      "entrance/next/next/next/next": {
+        "symbol": "chamber",
+        "parent": "entrance/next/next/next",
+        "depth": 4,
+        "category": "sequence",
+        "truncated": false
+      },
+      "entrance/next/next/next/next/next": {
+        "symbol": "chamber",
+        "parent": "entrance/next/next/next/next",
+        "depth": 5,
+        "category": "sequence",
+        "truncated": false
+      },
+      "entrance/next/next/next/next/next/next": {
+        "symbol": "chamber",
+        "parent": "entrance/next/next/next/next/next",
+        "depth": 6,
+        "category": "sequence",
+        "truncated": false
+      },
+      "entrance/next/next/next/next/next/next/next": {
+        "symbol": "chamber",
+        "parent": "entrance/next/next/next/next/next/next",
+        "depth": 7,
+        "category": "sequence",
+        "truncated": false
+      },
+      "entrance/next/next/next/next/next/next/next/next": {
+        "symbol": "chamber",
+        "parent": "entrance/next/next/next/next/next/next/next",
+        "depth": 8,
+        "category": "sequence",
+        "truncated": true
+      }
+    }
+  }
+}
