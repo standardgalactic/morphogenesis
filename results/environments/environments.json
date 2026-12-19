@@ -1,0 +1,74 @@
+[
+  {
+    "vertices": 688,
+    "edges": 1032,
+    "faces": 516,
+    "euler_characteristic": 172,
+    "connected_components": 86,
+    "boundary_edges": 0,
+    "boundary_components": 0,
+    "nonmanifold_edges": 0,
+    "nonmanifold_vertices": 0,
+    "manifold": true,
+    "closed": true,
+    "orientable": true,
+    "genus": null,
+    "crosscaps": null,
+    "name": "linear_gallery",
+    "seconds": 0.4551162299976568,
+    "blend_bytes": 888888,
+    "glb_bytes": 56612,
+    "assets": {
+      "blend": "assets/environments/linear_gallery.blend",
+      "glb": "assets/environments/linear_gallery.glb"
+    }
+  },
+  {
+    "vertices": 656,
+    "edges": 984,
+    "faces": 492,
+    "euler_characteristic": 164,
+    "connected_components": 82,
+    "boundary_edges": 0,
+    "boundary_components": 0,
+    "nonmanifold_edges": 0,
+    "nonmanifold_vertices": 0,
+    "manifold": true,
+    "closed": true,
+    "orientable": true,
+    "genus": null,
+    "crosscaps": null,
+    "name": "radial_library",
+    "seconds": 0.027003240000340156,
+    "blend_bytes": 886616,
+    "glb_bytes": 54024,
+    "assets": {
+      "blend": "assets/environments/radial_library.blend",
+      "glb": "assets/environments/radial_library.glb"
+    }
+  },
+  {
+    "vertices": 800,
+    "edges": 1200,
+    "faces": 600,
+    "euler_characteristic": 200,
+    "connected_components": 100,
+    "boundary_edges": 0,
+    "boundary_components": 0,
+    "nonmanifold_edges": 0,
+    "nonmanifold_vertices": 0,
+    "manifold": true,
+    "closed": true,
+    "orientable": true,
+    "genus": null,
+    "crosscaps": null,
+    "name": "branching_archive",
+    "seconds": 0.0175842000026023,
+    "blend_bytes": 896840,
+    "glb_bytes": 65664,
+    "assets": {
+      "blend": "assets/environments/branching_archive.blend",
+      "glb": "assets/environments/branching_archive.glb"
+    }
+  }
+]

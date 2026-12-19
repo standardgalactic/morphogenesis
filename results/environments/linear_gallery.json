@@ -1,0 +1,127 @@
+{
+  "rooms": [
+    {
+      "name": "entrance",
+      "width": 5,
+      "depth": 5,
+      "height": 3.0,
+      "thickness": 0.2,
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "yaw": 0.0
+    },
+    {
+      "name": "gallery_1",
+      "width": 6,
+      "depth": 8,
+      "height": 3.0,
+      "thickness": 0.2,
+      "translation": [
+        0.0,
+        6.9,
+        0.0
+      ],
+      "yaw": 0.0
+    },
+    {
+      "name": "gallery_2",
+      "width": 6,
+      "depth": 8,
+      "height": 3.0,
+      "thickness": 0.2,
+      "translation": [
+        0.0,
+        15.3,
+        0.0
+      ],
+      "yaw": 0.0
+    },
+    {
+      "name": "gallery_3",
+      "width": 6,
+      "depth": 8,
+      "height": 3.0,
+      "thickness": 0.2,
+      "translation": [
+        0.0,
+        23.7,
+        0.0
+      ],
+      "yaw": 0.0
+    },
+    {
+      "name": "gallery_4",
+      "width": 6,
+      "depth": 8,
+      "height": 3.0,
+      "thickness": 0.2,
+      "translation": [
+        0.0,
+        32.1,
+        0.0
+      ],
+      "yaw": 0.0
+    }
+  ],
+  "connections": [
+    [
+      [
+        "entrance",
+        "north"
+      ],
+      [
+        "gallery_1",
+        "south"
+      ]
+    ],
+    [
+      [
+        "gallery_1",
+        "north"
+      ],
+      [
+        "gallery_2",
+        "south"
+      ]
+    ],
+    [
+      [
+        "gallery_2",
+        "north"
+      ],
+      [
+        "gallery_3",
+        "south"
+      ]
+    ],
+    [
+      [
+        "gallery_3",
+        "north"
+      ],
+      [
+        "gallery_4",
+        "south"
+      ]
+    ]
+  ],
+  "topology": {
+    "vertices": 688,
+    "edges": 1032,
+    "faces": 516,
+    "euler_characteristic": 172,
+    "connected_components": 86,
+    "boundary_edges": 0,
+    "boundary_components": 0,
+    "nonmanifold_edges": 0,
+    "nonmanifold_vertices": 0,
+    "manifold": true,
+    "closed": true,
+    "orientable": true,
+    "genus": null,
+    "crosscaps": null
+  }
+}
