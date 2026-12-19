@@ -1,0 +1,163 @@
+{
+  "name": "linear_index",
+  "graph": {
+    "nodes": [
+      {
+        "name": "entrance",
+        "width": 6.0,
+        "depth": 6.0,
+        "height": 3.0,
+        "thickness": 0.2,
+        "category": "chronological",
+        "content": ""
+      },
+      {
+        "name": "foundations",
+        "width": 6.0,
+        "depth": 6.0,
+        "height": 3.0,
+        "thickness": 0.2,
+        "category": "chronological",
+        "content": ""
+      },
+      {
+        "name": "development",
+        "width": 6.0,
+        "depth": 6.0,
+        "height": 3.0,
+        "thickness": 0.2,
+        "category": "chronological",
+        "content": ""
+      },
+      {
+        "name": "applications",
+        "width": 6.0,
+        "depth": 6.0,
+        "height": 3.0,
+        "thickness": 0.2,
+        "category": "chronological",
+        "content": ""
+      },
+      {
+        "name": "conclusions",
+        "width": 6.0,
+        "depth": 6.0,
+        "height": 3.0,
+        "thickness": 0.2,
+        "category": "chronological",
+        "content": ""
+      }
+    ],
+    "edges": [
+      {
+        "source": "entrance",
+        "destination": "foundations",
+        "length": 4.0,
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "relationship": "sequence"
+      },
+      {
+        "source": "foundations",
+        "destination": "development",
+        "length": 4.0,
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "relationship": "sequence"
+      },
+      {
+        "source": "development",
+        "destination": "applications",
+        "length": 4.0,
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "relationship": "sequence"
+      },
+      {
+        "source": "applications",
+        "destination": "conclusions",
+        "length": 4.0,
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "relationship": "sequence"
+      }
+    ]
+  },
+  "analysis": {
+    "vertices": 5,
+    "edges": 4,
+    "components": 1,
+    "component_members": [
+      [
+        "applications",
+        "conclusions",
+        "development",
+        "entrance",
+        "foundations"
+      ]
+    ],
+    "connected": true,
+    "cycle_rank": 0,
+    "acyclic": true,
+    "tree": true,
+    "degrees": {
+      "applications": 2,
+      "conclusions": 1,
+      "development": 2,
+      "entrance": 1,
+      "foundations": 2
+    },
+    "maximum_degree": 2,
+    "leaves": [
+      "conclusions",
+      "entrance"
+    ],
+    "junctions": [],
+    "isolated": []
+  },
+  "construction_plan": {
+    "root": "entrance",
+    "steps": [
+      {
+        "source": "entrance",
+        "destination": "foundations",
+        "length": 4.0,
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "relationship": "sequence"
+      },
+      {
+        "source": "foundations",
+        "destination": "development",
+        "length": 4.0,
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "relationship": "sequence"
+      },
+      {
+        "source": "development",
+        "destination": "applications",
+        "length": 4.0,
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "relationship": "sequence"
+      },
+      {
+        "source": "applications",
+        "destination": "conclusions",
+        "length": 4.0,
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "relationship": "sequence"
+      }
+    ]
+  }
+}

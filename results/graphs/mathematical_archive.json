@@ -1,0 +1,284 @@
+{
+  "name": "mathematical_archive",
+  "graph": {
+    "nodes": [
+      {
+        "name": "abstract_algebra",
+        "width": 6.0,
+        "depth": 6.0,
+        "height": 3.0,
+        "thickness": 0.2,
+        "category": "mathematics",
+        "content": ""
+      },
+      {
+        "name": "algebra",
+        "width": 6.0,
+        "depth": 6.0,
+        "height": 3.0,
+        "thickness": 0.2,
+        "category": "mathematics",
+        "content": ""
+      },
+      {
+        "name": "curvature",
+        "width": 6.0,
+        "depth": 6.0,
+        "height": 3.0,
+        "thickness": 0.2,
+        "category": "mathematics",
+        "content": ""
+      },
+      {
+        "name": "differential_geometry",
+        "width": 6.0,
+        "depth": 6.0,
+        "height": 3.0,
+        "thickness": 0.2,
+        "category": "mathematics",
+        "content": ""
+      },
+      {
+        "name": "entrance",
+        "width": 6.0,
+        "depth": 6.0,
+        "height": 3.0,
+        "thickness": 0.2,
+        "category": "mathematics",
+        "content": ""
+      },
+      {
+        "name": "geometry",
+        "width": 6.0,
+        "depth": 6.0,
+        "height": 3.0,
+        "thickness": 0.2,
+        "category": "mathematics",
+        "content": ""
+      },
+      {
+        "name": "linear_algebra",
+        "width": 6.0,
+        "depth": 6.0,
+        "height": 3.0,
+        "thickness": 0.2,
+        "category": "mathematics",
+        "content": ""
+      },
+      {
+        "name": "manifolds",
+        "width": 6.0,
+        "depth": 6.0,
+        "height": 3.0,
+        "thickness": 0.2,
+        "category": "mathematics",
+        "content": ""
+      },
+      {
+        "name": "topology",
+        "width": 6.0,
+        "depth": 6.0,
+        "height": 3.0,
+        "thickness": 0.2,
+        "category": "mathematics",
+        "content": ""
+      }
+    ],
+    "edges": [
+      {
+        "source": "entrance",
+        "destination": "geometry",
+        "length": 4.0,
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "relationship": "classification"
+      },
+      {
+        "source": "entrance",
+        "destination": "algebra",
+        "length": 4.0,
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "relationship": "classification"
+      },
+      {
+        "source": "geometry",
+        "destination": "topology",
+        "length": 4.0,
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "relationship": "classification"
+      },
+      {
+        "source": "geometry",
+        "destination": "differential_geometry",
+        "length": 4.0,
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "relationship": "classification"
+      },
+      {
+        "source": "algebra",
+        "destination": "linear_algebra",
+        "length": 4.0,
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "relationship": "classification"
+      },
+      {
+        "source": "algebra",
+        "destination": "abstract_algebra",
+        "length": 4.0,
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "relationship": "classification"
+      },
+      {
+        "source": "topology",
+        "destination": "manifolds",
+        "length": 4.0,
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "relationship": "classification"
+      },
+      {
+        "source": "differential_geometry",
+        "destination": "curvature",
+        "length": 4.0,
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "relationship": "classification"
+      }
+    ]
+  },
+  "analysis": {
+    "vertices": 9,
+    "edges": 8,
+    "components": 1,
+    "component_members": [
+      [
+        "abstract_algebra",
+        "algebra",
+        "curvature",
+        "differential_geometry",
+        "entrance",
+        "geometry",
+        "linear_algebra",
+        "manifolds",
+        "topology"
+      ]
+    ],
+    "connected": true,
+    "cycle_rank": 0,
+    "acyclic": true,
+    "tree": true,
+    "degrees": {
+      "abstract_algebra": 1,
+      "algebra": 3,
+      "curvature": 1,
+      "differential_geometry": 2,
+      "entrance": 2,
+      "geometry": 3,
+      "linear_algebra": 1,
+      "manifolds": 1,
+      "topology": 2
+    },
+    "maximum_degree": 3,
+    "leaves": [
+      "abstract_algebra",
+      "curvature",
+      "linear_algebra",
+      "manifolds"
+    ],
+    "junctions": [
+      "algebra",
+      "geometry"
+    ],
+    "isolated": []
+  },
+  "construction_plan": {
+    "root": "entrance",
+    "steps": [
+      {
+        "source": "entrance",
+        "destination": "algebra",
+        "length": 4.0,
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "relationship": "classification"
+      },
+      {
+        "source": "entrance",
+        "destination": "geometry",
+        "length": 4.0,
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "relationship": "classification"
+      },
+      {
+        "source": "algebra",
+        "destination": "abstract_algebra",
+        "length": 4.0,
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "relationship": "classification"
+      },
+      {
+        "source": "algebra",
+        "destination": "linear_algebra",
+        "length": 4.0,
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "relationship": "classification"
+      },
+      {
+        "source": "geometry",
+        "destination": "differential_geometry",
+        "length": 4.0,
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "relationship": "classification"
+      },
+      {
+        "source": "geometry",
+        "destination": "topology",
+        "length": 4.0,
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "relationship": "classification"
+      },
+      {
+        "source": "differential_geometry",
+        "destination": "curvature",
+        "length": 4.0,
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "relationship": "classification"
+      },
+      {
+        "source": "topology",
+        "destination": "manifolds",
+        "length": 4.0,
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "relationship": "classification"
+      }
+    ]
+  }
+}

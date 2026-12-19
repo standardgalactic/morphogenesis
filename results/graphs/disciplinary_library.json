@@ -1,0 +1,167 @@
+{
+  "name": "disciplinary_library",
+  "graph": {
+    "nodes": [
+      {
+        "name": "entrance",
+        "width": 10,
+        "depth": 10,
+        "height": 3.0,
+        "thickness": 0.2,
+        "category": "index",
+        "content": ""
+      },
+      {
+        "name": "mathematics",
+        "width": 6.0,
+        "depth": 6.0,
+        "height": 3.0,
+        "thickness": 0.2,
+        "category": "discipline",
+        "content": ""
+      },
+      {
+        "name": "physics",
+        "width": 6.0,
+        "depth": 6.0,
+        "height": 3.0,
+        "thickness": 0.2,
+        "category": "discipline",
+        "content": ""
+      },
+      {
+        "name": "philosophy",
+        "width": 6.0,
+        "depth": 6.0,
+        "height": 3.0,
+        "thickness": 0.2,
+        "category": "discipline",
+        "content": ""
+      },
+      {
+        "name": "computation",
+        "width": 6.0,
+        "depth": 6.0,
+        "height": 3.0,
+        "thickness": 0.2,
+        "category": "discipline",
+        "content": ""
+      }
+    ],
+    "edges": [
+      {
+        "source": "entrance",
+        "destination": "mathematics",
+        "length": 5,
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "relationship": "classification"
+      },
+      {
+        "source": "entrance",
+        "destination": "physics",
+        "length": 5,
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "relationship": "classification"
+      },
+      {
+        "source": "entrance",
+        "destination": "philosophy",
+        "length": 5,
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "relationship": "classification"
+      },
+      {
+        "source": "entrance",
+        "destination": "computation",
+        "length": 5,
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "relationship": "classification"
+      }
+    ]
+  },
+  "analysis": {
+    "vertices": 5,
+    "edges": 4,
+    "components": 1,
+    "component_members": [
+      [
+        "computation",
+        "entrance",
+        "mathematics",
+        "philosophy",
+        "physics"
+      ]
+    ],
+    "connected": true,
+    "cycle_rank": 0,
+    "acyclic": true,
+    "tree": true,
+    "degrees": {
+      "computation": 1,
+      "entrance": 4,
+      "mathematics": 1,
+      "philosophy": 1,
+      "physics": 1
+    },
+    "maximum_degree": 4,
+    "leaves": [
+      "computation",
+      "mathematics",
+      "philosophy",
+      "physics"
+    ],
+    "junctions": [
+      "entrance"
+    ],
+    "isolated": []
+  },
+  "construction_plan": {
+    "root": "entrance",
+    "steps": [
+      {
+        "source": "entrance",
+        "destination": "computation",
+        "length": 5,
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "relationship": "classification"
+      },
+      {
+        "source": "entrance",
+        "destination": "mathematics",
+        "length": 5,
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "relationship": "classification"
+      },
+      {
+        "source": "entrance",
+        "destination": "philosophy",
+        "length": 5,
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "relationship": "classification"
+      },
+      {
+        "source": "entrance",
+        "destination": "physics",
+        "length": 5,
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "relationship": "classification"
+      }
+    ]
+  }
+}

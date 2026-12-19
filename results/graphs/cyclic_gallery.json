@@ -1,0 +1,109 @@
+{
+  "name": "cyclic_gallery",
+  "graph": {
+    "nodes": [
+      {
+        "name": "entrance",
+        "width": 6.0,
+        "depth": 6.0,
+        "height": 3.0,
+        "thickness": 0.2,
+        "category": "",
+        "content": ""
+      },
+      {
+        "name": "gallery_a",
+        "width": 6.0,
+        "depth": 6.0,
+        "height": 3.0,
+        "thickness": 0.2,
+        "category": "",
+        "content": ""
+      },
+      {
+        "name": "gallery_b",
+        "width": 6.0,
+        "depth": 6.0,
+        "height": 3.0,
+        "thickness": 0.2,
+        "category": "",
+        "content": ""
+      },
+      {
+        "name": "gallery_c",
+        "width": 6.0,
+        "depth": 6.0,
+        "height": 3.0,
+        "thickness": 0.2,
+        "category": "",
+        "content": ""
+      }
+    ],
+    "edges": [
+      {
+        "source": "entrance",
+        "destination": "gallery_a",
+        "length": 4.0,
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "relationship": "circulation"
+      },
+      {
+        "source": "gallery_a",
+        "destination": "gallery_b",
+        "length": 4.0,
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "relationship": "circulation"
+      },
+      {
+        "source": "gallery_b",
+        "destination": "gallery_c",
+        "length": 4.0,
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "relationship": "circulation"
+      },
+      {
+        "source": "gallery_c",
+        "destination": "entrance",
+        "length": 4.0,
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "relationship": "circulation"
+      }
+    ]
+  },
+  "analysis": {
+    "vertices": 4,
+    "edges": 4,
+    "components": 1,
+    "component_members": [
+      [
+        "entrance",
+        "gallery_a",
+        "gallery_b",
+        "gallery_c"
+      ]
+    ],
+    "connected": true,
+    "cycle_rank": 1,
+    "acyclic": false,
+    "tree": false,
+    "degrees": {
+      "entrance": 2,
+      "gallery_a": 2,
+      "gallery_b": 2,
+      "gallery_c": 2
+    },
+    "maximum_degree": 2,
+    "leaves": [],
+    "junctions": [],
+    "isolated": []
+  },
+  "construction_plan": null
+}
