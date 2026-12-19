@@ -51,6 +51,10 @@ def build_wayfinding(realized):
     signs = []
     portals = []
     shelf_counts = {}
+    semantic_pairs = {
+        frozenset(link["rooms"])
+        for link in (getattr(realized, "connectivity", None) or {}).get("accepted", ())
+    }
 
     for binding in realized.compiled.semantics.bindings.bindings:
         if binding.role == "document":
@@ -100,6 +104,7 @@ def build_wayfinding(realized):
             y -= ny * (room.thickness + 0.008)
 
             title = titles[destination]
+            semantic = {"semantic": True} if frozenset((name, destination)) in semantic_pairs else {}
             free = room.height - (portal.sill + portal.height)
             height = min(0.26, free * 0.65)
             identifier = None
@@ -111,6 +116,7 @@ def build_wayfinding(realized):
                     (-nx, -ny, 0),
                     min(1.8, portal.width), height,
                     destination=destination,
+                    **semantic,
                 )
 
             portals.append({
@@ -119,6 +125,7 @@ def build_wayfinding(realized):
                 "portal": portal_name,
                 "position": (x, y, z + portal.height / 2),
                 "sign": identifier,
+                **semantic,
             })
 
     for name, room in sorted(realized.furnished_rooms.items()):

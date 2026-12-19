@@ -1,29 +1,93 @@
 "use strict";
 
 (() => {
-    function route(navigation, source, destination) {
-        const queue = [[source]];
-        const visited = new Set([source]);
+    const routeCache = new WeakMap();
 
-        for (let i = 0; i < queue.length; i++) {
-            const path = queue[i];
-            const end = path[path.length - 1];
+    function routePlan(navigation, source, destination, mode="hops") {
+        if (!navigation || !Array.isArray(navigation.edges)
+            || !source || !destination || !["hops", "distance"].includes(mode)) {
+            return null;
+        }
 
-            if (end === destination) return path;
+        // Exported navigation is immutable for the lifetime of a scene.
+        let cache = routeCache.get(navigation);
+        if (!cache) {
+            cache = new Map();
+            routeCache.set(navigation, cache);
+        }
+        const key = JSON.stringify([source, destination, mode]);
+        if (cache.has(key)) return cache.get(key);
 
-            for (const edge of navigation.edges) {
-                const next =
-                    edge.source === end ? edge.destination :
-                    edge.destination === end ? edge.source : null;
+        const adjacency = new Map();
+        for (const edge of navigation.edges) {
+            const distance = Number.isFinite(edge.distance) && edge.distance > 0
+                ? edge.distance : Infinity;
+            if (mode === "distance" && !Number.isFinite(distance)) continue;
 
-                if (next && !visited.has(next)) {
-                    visited.add(next);
-                    queue.push([...path, next]);
-                }
+            for (const [a,b] of [[edge.source,edge.destination],[edge.destination,edge.source]]) {
+                if (!adjacency.has(a)) adjacency.set(a,[]);
+                adjacency.get(a).push({destination:b, distance, corridor:edge.corridor ?? null});
             }
         }
 
-        return null;
+        function compare(a, b) {
+            const av = mode === "distance" ? [a.distance,a.hops] : [a.hops,a.distance];
+            const bv = mode === "distance" ? [b.distance,b.hops] : [b.hops,b.distance];
+            for (let i=0; i<av.length; i++) {
+                if (av[i] < bv[i]) return -1;
+                if (av[i] > bv[i]) return 1;
+            }
+            // Stable tie break independent of edge insertion order.
+            const ak = JSON.stringify([a.path, a.corridors]);
+            const bk = JSON.stringify([b.path, b.corridors]);
+            return ak < bk ? -1 : ak > bk ? 1 : 0;
+        }
+
+        const initial = {path:[source], corridors:[], distance:0, hops:0};
+        const best = new Map([[source,initial]]);
+        const queue = [initial];
+        let result = null;
+
+        while (queue.length) {
+            queue.sort(compare);
+            const state = queue.shift();
+            const end = state.path.at(-1);
+
+            if (best.get(end) !== state) continue;
+
+            if (end === destination) {
+                result = Object.freeze({
+                    path:Object.freeze(state.path),
+                    corridors:Object.freeze(state.corridors),
+                    hops:state.hops,
+                    distance:Number.isFinite(state.distance) ? state.distance : null
+                });
+                break;
+            }
+
+            for (const edge of adjacency.get(end) || []) {
+                const candidate = {
+                    path:[...state.path,edge.destination],
+                    corridors:[...state.corridors,edge.corridor],
+                    distance:state.distance + edge.distance,
+                    hops:state.hops+1
+                };
+
+                const earlier = best.get(edge.destination);
+                if (earlier && compare(candidate,earlier) >= 0) continue;
+
+                best.set(edge.destination,candidate);
+                queue.push(candidate);
+            }
+        }
+
+        if (cache.size >= 512) cache.clear();
+        cache.set(key,result);
+        return result;
+    }
+
+    function route(navigation, source, destination, mode="hops") {
+        return routePlan(navigation, source, destination, mode)?.path || null;
     }
 
     function nextWaypoint(points, position) {
@@ -55,7 +119,7 @@
         return ends.find(end => end.distance > progress + 0.1) || ends.at(-1) || null;
     }
 
-    function target(scene, doc, currentRoom, lastRoom, corridor, position) {
+    function target(scene, doc, currentRoom, lastRoom, corridor, position, mode="hops") {
         if (!doc || !scene.wayfinding) return null;
 
         const {signs, portals} = scene.wayfinding;
@@ -84,7 +148,7 @@
             };
         }
 
-        const path = route(scene.navigation, lastRoom, doc.room);
+        const path = route(scene.navigation, lastRoom, doc.room, mode);
 
         if (!path) return null;
 
@@ -116,7 +180,7 @@
         // A bent corridor must guide the occupant around its corner, not
         // directly through the wall toward the destination doorway.
         if (corridor && position) {
-            const passage = scene.corridors.find(c => c.name === corridor);
+            const passage = (scene.corridors || []).find(c => c.name === corridor);
             const edge = scene.navigation.edges.find(e => e.corridor === corridor);
             if (passage?.path && edge && [edge.source, edge.destination].includes(from)) {
                 const points = from === edge.destination
@@ -134,11 +198,12 @@
         const label = corridor
             ? (scene.rooms.find(r => r.name === from)?.title || from)
             : (sign?.label || to);
+        const semanticLabel = sign?.semantic ? " · Semantic connection" : "";
 
         return {
             position: portal.position,
             sign: portal.sign,
-            label
+            label: label + semanticLabel
         };
     }
 
@@ -190,7 +255,7 @@
             ctx.fillStyle = "#23382d";
             ctx.fillRect(x, y, w, h);
 
-            ctx.strokeStyle = "#90b39b";
+            ctx.strokeStyle = sign.semantic ? "#e8c16e" : "#90b39b";
             ctx.lineWidth = 2;
             ctx.strokeRect(x + 3, y + 3, w - 6, h - 6);
 
@@ -202,7 +267,7 @@
             ctx.fillText(
                 (sign.context || sign.label).slice(0, 60),
                 x + w / 2,
-                y + (sign.kind === "shelf" ? 23 : 32),
+                y + (sign.kind === "shelf" || sign.semantic ? 23 : 32),
                 w - 16
             );
 
@@ -213,6 +278,12 @@
                     `${sign.label} · ${sign.count} docs`,
                     x + w / 2, y + 47
                 );
+            }
+
+            if (sign.semantic) {
+                ctx.fillStyle = "#e8c16e";
+                ctx.font = "14px monospace";
+                ctx.fillText("SEMANTIC CONNECTION", x + w / 2, y + 47, w-16);
             }
 
             const u0 = (x + 0.5) / atlas.width;
@@ -391,6 +462,7 @@
 
     globalThis.MorphWayfinding = {
         route,
+        routePlan,
         nextWaypoint,
         target,
         guidance,

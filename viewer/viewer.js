@@ -287,11 +287,14 @@
         scene.documents.map(d => [d.identifier, d])
     );
 
-    const route = (source, destination) =>
-        wayfinding.route(scene.navigation, source, destination);
+    const routeMode = () => $("route-mode").value === "hops" ? "hops" : "distance";
+    const semanticCorridors = new Set(
+        (scene.semantic_connectivity?.accepted || []).map(link => link.corridor)
+    );
 
     function refreshRoute() {
         const doc = documents.get(selected);
+        $("route-metrics").textContent = "";
 
         if (!doc) {
             $("route").textContent = "No destination selected.";
@@ -304,16 +307,24 @@
             return;
         }
 
-        const path = route(lastRoom, doc.room);
+        const plan = wayfinding.routePlan(scene.navigation, lastRoom, doc.room, routeMode());
 
-        if (!path) {
+        if (!plan) {
             $("route").textContent = "No admissible room-level route.";
             return;
         }
 
         $("route").textContent =
             (currentRoom ? "" : "From last room: ") +
-            path.map(roomTitle).join(" → ");
+            plan.path.map(roomTitle).join(" → ");
+
+        const count = plan.corridors.filter(name => semanticCorridors.has(name)).length;
+        const estimate = plan.distance === null
+            ? "Distance unavailable"
+            : `~${plan.distance.toFixed(1)} m (room-center estimate)`;
+        $("route-metrics").textContent =
+            `${plan.hops} passage${plan.hops === 1 ? "" : "s"} · ${estimate}` +
+            (count ? ` · ${count} semantic connection${count === 1 ? "" : "s"}` : "");
     }
 
     function refreshDirectory() {
@@ -495,6 +506,7 @@
 
     $("search").addEventListener("input", refreshDirectory);
     $("scope").addEventListener("change", refreshDirectory);
+    $("route-mode").addEventListener("change", refreshRoute);
     $("documents").addEventListener("change", showDocument);
     $("inspect-selected").addEventListener("click", () => {
         openInspection(documents.get(selected) || null);
@@ -604,7 +616,7 @@
         );
 
         const target = wayfinding.target(
-            scene, documents.get(selected), currentRoom, lastRoom, passage?.name, [x, y]
+            scene, documents.get(selected), currentRoom, lastRoom, passage?.name, [x, y], routeMode()
         );
 
         $("guidance").textContent = wayfinding.guidance(target, x, y, yaw);

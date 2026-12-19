@@ -102,11 +102,13 @@ globalThis.MORPHOGENESIS_SCENE = {
         {...documents.get("b"), furnishing:"shelf", categories:[], tags:[]}
     ],
     navigation: {edges:[
-        {source:"entrance",destination:"alpha"},
-        {source:"entrance",destination:"beta"}
+        {source:"entrance",destination:"alpha",distance:12.4,corridor:"a"},
+        {source:"entrance",destination:"beta",distance:30.0,corridor:"b"},
+        {source:"alpha",destination:"beta",distance:4.0,corridor:"c"}
     ]},
     wayfinding:{signs:[]},
     discovery:scene.discovery,
+    semantic_connectivity:{accepted:[{corridor:"b"}]},
     spawn:{position:[0,0], yaw:0, eye_height:1.65},
     statistics:{rooms:3,documents:2}
 };
@@ -146,7 +148,12 @@ listNode.listeners.change();
 element("directory-related-list").children[0].listeners.click();
 assert.equal(listNode.value, "b");
 assert.match(element("details").textContent, /Room: Beta/);
+assert.match(element("route").textContent, /Entrance → Alpha → Beta/);
+assert.match(element("route-metrics").textContent, /2 passages · ~16.4 m/);
+element("route-mode").value = "hops";
+element("route-mode").listeners.change();
 assert.match(element("route").textContent, /Entrance → Beta/);
+assert.match(element("route-metrics").textContent, /1 passage · ~30.0 m .*1 semantic connection/);
 
 element("view").listeners.keydown({key:"Enter",preventDefault(){}});
 assert.equal(element("book-inspector").open,true);

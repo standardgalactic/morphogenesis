@@ -193,7 +193,12 @@ small { color: #91a59a; line-height: 1.5; }
         </section>
 
         <h2>Navigation</h2>
+        <select id="route-mode" aria-label="Route preference">
+            <option value="distance">Shortest estimated walk</option>
+            <option value="hops">Fewest room transitions</option>
+        </select>
         <p id="route"></p>
+        <small id="route-metrics" aria-live="polite"></small>
 
         <button id="reset">Return to entrance</button>
 
