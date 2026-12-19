@@ -56,3 +56,16 @@ landscape:
 
 willmore-convergence:
 > python3 experiments/geometry/willmore_convergence.py
+
+.PHONY: sphere-flow
+
+sphere-flow:
+> python3 experiments/geometry/sphere_flow.py
+
+.PHONY: construction-test architecture
+
+construction-test:
+> timeout 10s python3 -m unittest discover -s tests -p 'test_construction.py' -v
+
+architecture:
+> timeout 30s ./scripts/blender-run experiments/architecture/catalogue.py
