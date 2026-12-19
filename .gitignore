@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Blender backups
+*.blend1
+*.blend2
+*.blend@
+
+# Generated artifacts
+/assets/*
+/renders/*
+/manifests/*
+
+!/assets/.gitkeep
+!/renders/.gitkeep
+!/manifests/.gitkeep
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+*~
+.cache/
+build/
+dist/

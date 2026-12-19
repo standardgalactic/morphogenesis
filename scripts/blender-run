@@ -1,0 +1,23 @@
+#!/usr/bin/env bash
+
+set -euo pipefail
+
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+BLENDER="${BLENDER:-blender}"
+
+if [[ $# -lt 1 ]]; then
+    echo "Usage: $0 SCRIPT [ARGUMENTS...]" >&2
+    exit 1
+fi
+
+SCRIPT="$(realpath "$1")"
+shift
+
+cd "$ROOT"
+
+exec "$BLENDER" \
+    --background \
+    --factory-startup \
+    --python-exit-code 1 \
+    --python "$SCRIPT" \
+    -- "$@"
