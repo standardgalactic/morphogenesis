@@ -121,6 +121,7 @@ select { padding: 8px; }
 button { cursor: pointer; }
 
 button:hover { background: #34473b; }
+button:disabled { opacity: 0.5; cursor: default; }
 
 .related-document {
     text-align: left;
@@ -157,7 +158,7 @@ small { color: #91a59a; line-height: 1.5; }
         <div class="crosshair"></div>
         <div id="looked-at" hidden>
             <div id="looked-title"></div>
-            <small>Enter to inspect</small>
+            <small>Click or Enter to inspect</small>
         </div>
         <div class="hud">
             <div id="location">Entrance</div>
@@ -184,6 +185,7 @@ small { color: #91a59a; line-height: 1.5; }
         <h2>Selected document</h2>
         <p id="details">Select a document from the directory.</p>
         <p id="source"></p>
+        <button id="inspect-selected" disabled>Read abstract</button>
 
         <section id="directory-related" hidden>
             <h2>Related works</h2>
@@ -197,8 +199,8 @@ small { color: #91a59a; line-height: 1.5; }
 
         <p><small>
         W A S D to walk. Arrow keys to look around.
-        Click the viewport for mouse control.
-        Enter inspects the book in your crosshair.
+        Click a book to inspect it. Click empty space for mouse control.
+        While looking around, click or press Enter to inspect the book in your crosshair.
         Escape releases the mouse.
         </small></p>
 

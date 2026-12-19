@@ -87,6 +87,23 @@
         return bounds;
     }
 
+    // Invert the perspective projection used by viewer.js.
+    // Screen coordinates are normalized to [-1, 1], with positive Y up.
+    function screenRay(yaw, pitch, ndcX, ndcY, aspect) {
+        if (![yaw, pitch, ndcX, ndcY, aspect].every(Number.isFinite)
+            || aspect <= 0) return null;
+
+        const sy = Math.sin(yaw), cy = Math.cos(yaw);
+        const sp = Math.sin(pitch), cp = Math.cos(pitch);
+        const forward = [sy*cp, cy*cp, sp];
+        const right = [cy, -sy, 0];
+        const up = [-sy*sp, -cy*sp, cp];
+        const sx = ndcX * aspect / 1.45;
+        const syScreen = ndcY / 1.45;
+
+        return forward.map((v, i) => v + sx*right[i] + syScreen*up[i]);
+    }
+
     function createPicker(scene) {
         const chunks = [];
 
@@ -170,6 +187,7 @@
     globalThis.MorphInspection = {
         rayBox,
         rayTriangle,
+        screenRay,
         createPicker
     };
 })();

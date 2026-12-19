@@ -194,19 +194,25 @@
 
     let lastInspection = -Infinity;
 
-    function inspectTarget() {
-        const cp = Math.cos(pitch);
+    function inspectTarget(direction = inspection.screenRay(yaw, pitch, 0, 0, 1)) {
+        if (!direction) return null;
 
-        const hit = pickBook(
-            [x,y,scene.spawn.eye_height],
-            [
-                Math.sin(yaw)*cp,
-                Math.cos(yaw)*cp,
-                Math.sin(pitch)
-            ]
-        );
-
+        const hit = pickBook([x, y, scene.spawn.eye_height], direction);
         return hit ? documents.get(hit.identifier) : null;
+    }
+
+    function inspectClick(event) {
+        if (document.pointerLockElement === canvas) return inspectTarget();
+
+        const rect = canvas.getBoundingClientRect();
+        if (!rect.width || !rect.height) return null;
+
+        const ndcX = 2 * (event.clientX - rect.left) / rect.width - 1;
+        const ndcY = 1 - 2 * (event.clientY - rect.top) / rect.height;
+
+        // Match the aspect ratio and projection used by the current frame.
+        const aspect = canvas.width / canvas.height;
+        return inspectTarget(inspection.screenRay(yaw, pitch, ndcX, ndcY, aspect));
     }
 
     function refreshInspection(now) {
@@ -220,10 +226,8 @@
         $("looked-title").textContent = doc?.title || "";
     }
 
-    function openInspection() {
-        const doc = inspectTarget();
-
-        if (!doc) return;
+    function openInspection(doc = inspectTarget()) {
+        if (!doc || dialog.open) return;
 
         keys.clear();
 
@@ -397,6 +401,7 @@
     function selectDocument(identifier) {
         selected = identifier;
         const doc = documents.get(selected);
+        $("inspect-selected").disabled = !doc;
 
         if (!doc) {
             $("details").textContent = "Select a document from the directory.";
@@ -491,6 +496,9 @@
     $("search").addEventListener("input", refreshDirectory);
     $("scope").addEventListener("change", refreshDirectory);
     $("documents").addEventListener("change", showDocument);
+    $("inspect-selected").addEventListener("click", () => {
+        openInspection(documents.get(selected) || null);
+    });
 
     $("reset").addEventListener("click", () => {
         [x, y] = scene.spawn.position;
@@ -530,8 +538,20 @@
     window.addEventListener("blur", () => keys.clear());
     canvas.addEventListener("blur", () => keys.clear());
 
-    canvas.addEventListener("click", () => {
+    canvas.addEventListener("click", event => {
+        if (dialog.open) return;
+
         canvas.focus();
+        const doc = inspectClick(event);
+
+        if (doc) {
+            openInspection(doc);
+            return;
+        }
+
+        // Clicking empty space captures the mouse. Clicking a book never does.
+        if (document.pointerLockElement === canvas) return;
+
         try {
             canvas.requestPointerLock?.()?.catch?.(() => {});
         } catch {}

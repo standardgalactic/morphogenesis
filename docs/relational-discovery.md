@@ -19,8 +19,10 @@ analysis; when both ordering and discovery are enabled, the scores are
 computed independently for those two operations. The existing default
 viewer generation is otherwise unchanged.
 
-Select a document in the directory or examine a physical book with
-Enter. The Related works section appears if there are matching documents.
+Select a document in the directory and click Read abstract, or click a
+physical book in the viewport. With mouse capture active, click or press
+Enter to examine the book under the crosshair. Clicking empty space
+captures the mouse. The Related works section appears if there are matching documents.
 Clicking an entry selects it as the navigation destination, closes the
 inspection dialog if open, and activates the existing room route,
 wayfinding cues and book highlight. Directory filters reset to make
