@@ -1,0 +1,217 @@
+{
+  "name": "reading_room",
+  "statistics": {
+    "furnishings": 9,
+    "room_volume": 192.0,
+    "occupied_volume": 8.52,
+    "free_volume": 183.48,
+    "volume_occupation_ratio": 0.044375,
+    "floor_area": 64.0,
+    "floor_occupied": 4.96,
+    "floor_free": 59.04,
+    "floor_occupation_ratio": 0.0775
+  },
+  "vertices": 122,
+  "faces": 104,
+  "volume_residual": 5.329070518200751e-15,
+  "interior_analyses": [
+    {
+      "agent": "pedestrian",
+      "configuration_area": 53.29,
+      "free_area": 44.69,
+      "free_ratio": 0.8386188778382435,
+      "components": 1,
+      "component_areas": [
+        44.69
+      ],
+      "largest_component_ratio": 1.0,
+      "candidate_cells": 70,
+      "free_cells": 41,
+      "obstacles": 9,
+      "seconds": 0.00016011000843718648
+    },
+    {
+      "agent": "wide_occupant",
+      "configuration_area": 44.89,
+      "free_area": 33.769999999999996,
+      "free_ratio": 0.7522833593227889,
+      "components": 1,
+      "component_areas": [
+        33.769999999999996
+      ],
+      "largest_component_ratio": 1.0,
+      "candidate_cells": 60,
+      "free_cells": 40,
+      "obstacles": 9,
+      "seconds": 0.00013580999802798033
+    },
+    {
+      "agent": "compact_robot",
+      "configuration_area": 56.25,
+      "free_area": 48.33,
+      "free_ratio": 0.8592,
+      "components": 1,
+      "component_areas": [
+        48.33
+      ],
+      "largest_component_ratio": 1.0,
+      "candidate_cells": 72,
+      "free_cells": 42,
+      "obstacles": 9,
+      "seconds": 0.00014328000543173403
+    },
+    {
+      "agent": "tall_occupant",
+      "configuration_area": 53.29,
+      "free_area": 44.69,
+      "free_ratio": 0.8386188778382435,
+      "components": 1,
+      "component_areas": [
+        44.69
+      ],
+      "largest_component_ratio": 1.0,
+      "candidate_cells": 70,
+      "free_cells": 41,
+      "obstacles": 9,
+      "seconds": 0.00015192000137176365
+    }
+  ],
+  "placement_seconds": 0.0036710099957417697,
+  "mesh_seconds": 0.0003004200116265565,
+  "total_seconds": 0.004659660000470467,
+  "room": {
+    "room": "reading_room",
+    "portal_depth": 1.2,
+    "portal_margin": 0.15,
+    "statistics": {
+      "furnishings": 9,
+      "room_volume": 192.0,
+      "occupied_volume": 8.52,
+      "free_volume": 183.48,
+      "volume_occupation_ratio": 0.044375,
+      "floor_area": 64.0,
+      "floor_occupied": 4.96,
+      "floor_free": 59.04,
+      "floor_occupation_ratio": 0.0775
+    },
+    "furnishings": [
+      {
+        "name": "bookshelf_01",
+        "kind": "bookshelf",
+        "width": 1.2,
+        "depth": 0.4,
+        "height": 2.0,
+        "x": -3.3,
+        "y": -3.6999999999999997,
+        "z": 0.0,
+        "content": "Collection 1",
+        "volume": 0.96,
+        "footprint_area": 0.48
+      },
+      {
+        "name": "bookshelf_02",
+        "kind": "bookshelf",
+        "width": 1.2,
+        "depth": 0.4,
+        "height": 2.0,
+        "x": -1.7999999999999998,
+        "y": -3.6999999999999997,
+        "z": 0.0,
+        "content": "Collection 2",
+        "volume": 0.96,
+        "footprint_area": 0.48
+      },
+      {
+        "name": "bookshelf_03",
+        "kind": "bookshelf",
+        "width": 1.2,
+        "depth": 0.4,
+        "height": 2.0,
+        "x": 1.7000000000000002,
+        "y": -3.6999999999999997,
+        "z": 0.0,
+        "content": "Collection 3",
+        "volume": 0.96,
+        "footprint_area": 0.48
+      },
+      {
+        "name": "bookshelf_04",
+        "kind": "bookshelf",
+        "width": 1.2,
+        "depth": 0.4,
+        "height": 2.0,
+        "x": 3.2,
+        "y": -3.6999999999999997,
+        "z": 0.0,
+        "content": "Collection 4",
+        "volume": 0.96,
+        "footprint_area": 0.48
+      },
+      {
+        "name": "bookshelf_05",
+        "kind": "bookshelf",
+        "width": 1.2,
+        "depth": 0.4,
+        "height": 2.0,
+        "x": -3.3,
+        "y": -3.1999999999999997,
+        "z": 0.0,
+        "content": "Collection 5",
+        "volume": 0.96,
+        "footprint_area": 0.48
+      },
+      {
+        "name": "bookshelf_06",
+        "kind": "bookshelf",
+        "width": 1.2,
+        "depth": 0.4,
+        "height": 2.0,
+        "x": 3.3,
+        "y": -3.1999999999999997,
+        "z": 0.0,
+        "content": "Collection 6",
+        "volume": 0.96,
+        "footprint_area": 0.48
+      },
+      {
+        "name": "bookshelf_07",
+        "kind": "bookshelf",
+        "width": 1.2,
+        "depth": 0.4,
+        "height": 2.0,
+        "x": -3.3,
+        "y": -2.6999999999999997,
+        "z": 0.0,
+        "content": "Collection 7",
+        "volume": 0.96,
+        "footprint_area": 0.48
+      },
+      {
+        "name": "bookshelf_08",
+        "kind": "bookshelf",
+        "width": 1.2,
+        "depth": 0.4,
+        "height": 2.0,
+        "x": 3.3,
+        "y": -2.6999999999999997,
+        "z": 0.0,
+        "content": "Collection 8",
+        "volume": 0.96,
+        "footprint_area": 0.48
+      },
+      {
+        "name": "reading_table",
+        "kind": "table",
+        "width": 1.4,
+        "depth": 0.8,
+        "height": 0.75,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "content": "",
+        "volume": 0.8399999999999999,
+        "footprint_area": 1.1199999999999999
+      }
+    ]
+  }
+}

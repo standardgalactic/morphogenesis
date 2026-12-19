@@ -1,0 +1,99 @@
+{
+  "name": "empty_chamber",
+  "statistics": {
+    "furnishings": 0,
+    "room_volume": 108.0,
+    "occupied_volume": 0,
+    "free_volume": 108.0,
+    "volume_occupation_ratio": 0.0,
+    "floor_area": 36.0,
+    "floor_occupied": 0,
+    "floor_free": 36.0,
+    "floor_occupation_ratio": 0.0
+  },
+  "vertices": 0,
+  "faces": 0,
+  "volume_residual": 0.0,
+  "interior_analyses": [
+    {
+      "agent": "pedestrian",
+      "configuration_area": 28.09,
+      "free_area": 28.09,
+      "free_ratio": 1.0,
+      "components": 1,
+      "component_areas": [
+        28.09
+      ],
+      "largest_component_ratio": 1.0,
+      "candidate_cells": 1,
+      "free_cells": 1,
+      "obstacles": 0,
+      "seconds": 1.881000935100019e-05
+    },
+    {
+      "agent": "wide_occupant",
+      "configuration_area": 22.090000000000003,
+      "free_area": 22.090000000000003,
+      "free_ratio": 1.0,
+      "components": 1,
+      "component_areas": [
+        22.090000000000003
+      ],
+      "largest_component_ratio": 1.0,
+      "candidate_cells": 1,
+      "free_cells": 1,
+      "obstacles": 0,
+      "seconds": 1.575000351294875e-05
+    },
+    {
+      "agent": "compact_robot",
+      "configuration_area": 30.25,
+      "free_area": 30.25,
+      "free_ratio": 1.0,
+      "components": 1,
+      "component_areas": [
+        30.25
+      ],
+      "largest_component_ratio": 1.0,
+      "candidate_cells": 1,
+      "free_cells": 1,
+      "obstacles": 0,
+      "seconds": 1.2420001439750195e-05
+    },
+    {
+      "agent": "tall_occupant",
+      "configuration_area": 28.09,
+      "free_area": 28.09,
+      "free_ratio": 1.0,
+      "components": 1,
+      "component_areas": [
+        28.09
+      ],
+      "largest_component_ratio": 1.0,
+      "candidate_cells": 1,
+      "free_cells": 1,
+      "obstacles": 0,
+      "seconds": 6.839996785856783e-06
+    }
+  ],
+  "placement_seconds": 4.48200007667765e-05,
+  "mesh_seconds": 6.570000550709665e-06,
+  "total_seconds": 0.0001962000096682459,
+  "room": {
+    "room": "empty_chamber",
+    "portal_depth": 1.2,
+    "portal_margin": 0.15,
+    "statistics": {
+      "furnishings": 0,
+      "room_volume": 108.0,
+      "occupied_volume": 0,
+      "free_volume": 108.0,
+      "volume_occupation_ratio": 0.0,
+      "floor_area": 36.0,
+      "floor_occupied": 0,
+      "floor_free": 36.0,
+      "floor_occupation_ratio": 0.0
+    },
+    "furnishings": []
+  }
+}

@@ -1,0 +1,421 @@
+{
+  "environments": [
+    {
+      "name": "empty_chamber",
+      "statistics": {
+        "furnishings": 0,
+        "room_volume": 108.0,
+        "occupied_volume": 0,
+        "free_volume": 108.0,
+        "volume_occupation_ratio": 0.0,
+        "floor_area": 36.0,
+        "floor_occupied": 0,
+        "floor_free": 36.0,
+        "floor_occupation_ratio": 0.0
+      },
+      "vertices": 0,
+      "faces": 0,
+      "volume_residual": 0.0,
+      "interior_analyses": [
+        {
+          "agent": "pedestrian",
+          "configuration_area": 28.09,
+          "free_area": 28.09,
+          "free_ratio": 1.0,
+          "components": 1,
+          "component_areas": [
+            28.09
+          ],
+          "largest_component_ratio": 1.0,
+          "candidate_cells": 1,
+          "free_cells": 1,
+          "obstacles": 0,
+          "seconds": 1.881000935100019e-05
+        },
+        {
+          "agent": "wide_occupant",
+          "configuration_area": 22.090000000000003,
+          "free_area": 22.090000000000003,
+          "free_ratio": 1.0,
+          "components": 1,
+          "component_areas": [
+            22.090000000000003
+          ],
+          "largest_component_ratio": 1.0,
+          "candidate_cells": 1,
+          "free_cells": 1,
+          "obstacles": 0,
+          "seconds": 1.575000351294875e-05
+        },
+        {
+          "agent": "compact_robot",
+          "configuration_area": 30.25,
+          "free_area": 30.25,
+          "free_ratio": 1.0,
+          "components": 1,
+          "component_areas": [
+            30.25
+          ],
+          "largest_component_ratio": 1.0,
+          "candidate_cells": 1,
+          "free_cells": 1,
+          "obstacles": 0,
+          "seconds": 1.2420001439750195e-05
+        },
+        {
+          "agent": "tall_occupant",
+          "configuration_area": 28.09,
+          "free_area": 28.09,
+          "free_ratio": 1.0,
+          "components": 1,
+          "component_areas": [
+            28.09
+          ],
+          "largest_component_ratio": 1.0,
+          "candidate_cells": 1,
+          "free_cells": 1,
+          "obstacles": 0,
+          "seconds": 6.839996785856783e-06
+        }
+      ],
+      "placement_seconds": 4.48200007667765e-05,
+      "mesh_seconds": 6.570000550709665e-06,
+      "total_seconds": 0.0001962000096682459
+    },
+    {
+      "name": "reading_room",
+      "statistics": {
+        "furnishings": 9,
+        "room_volume": 192.0,
+        "occupied_volume": 8.52,
+        "free_volume": 183.48,
+        "volume_occupation_ratio": 0.044375,
+        "floor_area": 64.0,
+        "floor_occupied": 4.96,
+        "floor_free": 59.04,
+        "floor_occupation_ratio": 0.0775
+      },
+      "vertices": 122,
+      "faces": 104,
+      "volume_residual": 5.329070518200751e-15,
+      "interior_analyses": [
+        {
+          "agent": "pedestrian",
+          "configuration_area": 53.29,
+          "free_area": 44.69,
+          "free_ratio": 0.8386188778382435,
+          "components": 1,
+          "component_areas": [
+            44.69
+          ],
+          "largest_component_ratio": 1.0,
+          "candidate_cells": 70,
+          "free_cells": 41,
+          "obstacles": 9,
+          "seconds": 0.00016011000843718648
+        },
+        {
+          "agent": "wide_occupant",
+          "configuration_area": 44.89,
+          "free_area": 33.769999999999996,
+          "free_ratio": 0.7522833593227889,
+          "components": 1,
+          "component_areas": [
+            33.769999999999996
+          ],
+          "largest_component_ratio": 1.0,
+          "candidate_cells": 60,
+          "free_cells": 40,
+          "obstacles": 9,
+          "seconds": 0.00013580999802798033
+        },
+        {
+          "agent": "compact_robot",
+          "configuration_area": 56.25,
+          "free_area": 48.33,
+          "free_ratio": 0.8592,
+          "components": 1,
+          "component_areas": [
+            48.33
+          ],
+          "largest_component_ratio": 1.0,
+          "candidate_cells": 72,
+          "free_cells": 42,
+          "obstacles": 9,
+          "seconds": 0.00014328000543173403
+        },
+        {
+          "agent": "tall_occupant",
+          "configuration_area": 53.29,
+          "free_area": 44.69,
+          "free_ratio": 0.8386188778382435,
+          "components": 1,
+          "component_areas": [
+            44.69
+          ],
+          "largest_component_ratio": 1.0,
+          "candidate_cells": 70,
+          "free_cells": 41,
+          "obstacles": 9,
+          "seconds": 0.00015192000137176365
+        }
+      ],
+      "placement_seconds": 0.0036710099957417697,
+      "mesh_seconds": 0.0003004200116265565,
+      "total_seconds": 0.004659660000470467
+    },
+    {
+      "name": "exhibition_gallery",
+      "statistics": {
+        "furnishings": 9,
+        "room_volume": 240.0,
+        "occupied_volume": 4.104,
+        "free_volume": 235.896,
+        "volume_occupation_ratio": 0.0171,
+        "floor_area": 80.0,
+        "floor_occupied": 2.76,
+        "floor_free": 77.24,
+        "floor_occupation_ratio": 0.034499999999999996
+      },
+      "vertices": 140,
+      "faces": 122,
+      "volume_residual": 1.7763568394002505e-15,
+      "interior_analyses": [
+        {
+          "agent": "pedestrian",
+          "configuration_area": 67.89,
+          "free_area": 60.120000000000005,
+          "free_ratio": 0.8855501546619532,
+          "components": 1,
+          "component_areas": [
+            60.120000000000005
+          ],
+          "largest_component_ratio": 1.0,
+          "candidate_cells": 68,
+          "free_cells": 45,
+          "obstacles": 9,
+          "seconds": 0.00016830000095069408
+        },
+        {
+          "agent": "wide_occupant",
+          "configuration_area": 58.29,
+          "free_area": 44.849999999999994,
+          "free_ratio": 0.7694287184765826,
+          "components": 1,
+          "component_areas": [
+            44.849999999999994
+          ],
+          "largest_component_ratio": 1.0,
+          "candidate_cells": 64,
+          "free_cells": 38,
+          "obstacles": 9,
+          "seconds": 0.00013904999650549144
+        },
+        {
+          "agent": "compact_robot",
+          "configuration_area": 71.25,
+          "free_area": 64.92,
+          "free_ratio": 0.9111578947368422,
+          "components": 1,
+          "component_areas": [
+            64.92
+          ],
+          "largest_component_ratio": 1.0,
+          "candidate_cells": 72,
+          "free_cells": 48,
+          "obstacles": 9,
+          "seconds": 0.00020816999312955886
+        },
+        {
+          "agent": "tall_occupant",
+          "configuration_area": 67.89,
+          "free_area": 60.120000000000005,
+          "free_ratio": 0.8855501546619532,
+          "components": 1,
+          "component_areas": [
+            60.120000000000005
+          ],
+          "largest_component_ratio": 1.0,
+          "candidate_cells": 68,
+          "free_cells": 45,
+          "obstacles": 9,
+          "seconds": 0.00014903998817317188
+        }
+      ],
+      "placement_seconds": 0.002234430008684285,
+      "mesh_seconds": 0.000334979995386675,
+      "total_seconds": 0.0033457500103395432
+    },
+    {
+      "name": "partitioned_chamber",
+      "statistics": {
+        "furnishings": 1,
+        "room_volume": 108.0,
+        "occupied_volume": 2.6400000000000006,
+        "free_volume": 105.36,
+        "volume_occupation_ratio": 0.02444444444444445,
+        "floor_area": 36.0,
+        "floor_occupied": 1.2000000000000002,
+        "floor_free": 34.8,
+        "floor_occupation_ratio": 0.03333333333333334
+      },
+      "vertices": 8,
+      "faces": 6,
+      "volume_residual": 0.0,
+      "interior_analyses": [
+        {
+          "agent": "pedestrian",
+          "configuration_area": 28.09,
+          "free_area": 23.32,
+          "free_ratio": 0.8301886792452831,
+          "components": 2,
+          "component_areas": [
+            11.66,
+            11.66
+          ],
+          "largest_component_ratio": 0.5,
+          "candidate_cells": 3,
+          "free_cells": 2,
+          "obstacles": 1,
+          "seconds": 2.4299995857290924e-05
+        },
+        {
+          "agent": "wide_occupant",
+          "configuration_area": 22.090000000000003,
+          "free_area": 15.040000000000001,
+          "free_ratio": 0.6808510638297872,
+          "components": 2,
+          "component_areas": [
+            7.5200000000000005,
+            7.5200000000000005
+          ],
+          "largest_component_ratio": 0.5,
+          "candidate_cells": 3,
+          "free_cells": 2,
+          "obstacles": 1,
+          "seconds": 2.177999704144895e-05
+        },
+        {
+          "agent": "compact_robot",
+          "configuration_area": 30.25,
+          "free_area": 26.4,
+          "free_ratio": 0.8727272727272727,
+          "components": 2,
+          "component_areas": [
+            13.2,
+            13.2
+          ],
+          "largest_component_ratio": 0.5,
+          "candidate_cells": 3,
+          "free_cells": 2,
+          "obstacles": 1,
+          "seconds": 1.5210011042654514e-05
+        },
+        {
+          "agent": "tall_occupant",
+          "configuration_area": 28.09,
+          "free_area": 23.32,
+          "free_ratio": 0.8301886792452831,
+          "components": 2,
+          "component_areas": [
+            11.66,
+            11.66
+          ],
+          "largest_component_ratio": 0.5,
+          "candidate_cells": 3,
+          "free_cells": 2,
+          "obstacles": 1,
+          "seconds": 1.3860000763088465e-05
+        }
+      ],
+      "placement_seconds": 2.6639987481758e-05,
+      "mesh_seconds": 3.8700003642588854e-05,
+      "total_seconds": 0.00020763000065926462
+    },
+    {
+      "name": "bottleneck_chamber",
+      "statistics": {
+        "furnishings": 2,
+        "room_volume": 108.0,
+        "occupied_volume": 2.2,
+        "free_volume": 105.8,
+        "volume_occupation_ratio": 0.020370370370370372,
+        "floor_area": 36.0,
+        "floor_occupied": 1.0,
+        "floor_free": 35.0,
+        "floor_occupation_ratio": 0.027777777777777776
+      },
+      "vertices": 16,
+      "faces": 12,
+      "volume_residual": 4.440892098500626e-16,
+      "interior_analyses": [
+        {
+          "agent": "pedestrian",
+          "configuration_area": 28.09,
+          "free_area": 23.59,
+          "free_ratio": 0.8398006407974368,
+          "components": 1,
+          "component_areas": [
+            23.59
+          ],
+          "largest_component_ratio": 1.0,
+          "candidate_cells": 9,
+          "free_cells": 7,
+          "obstacles": 2,
+          "seconds": 3.2759999157860875e-05
+        },
+        {
+          "agent": "wide_occupant",
+          "configuration_area": 22.090000000000003,
+          "free_area": 15.040000000000003,
+          "free_ratio": 0.6808510638297872,
+          "components": 2,
+          "component_areas": [
+            7.520000000000001,
+            7.520000000000001
+          ],
+          "largest_component_ratio": 0.5,
+          "candidate_cells": 9,
+          "free_cells": 6,
+          "obstacles": 2,
+          "seconds": 2.6909998268820345e-05
+        },
+        {
+          "agent": "compact_robot",
+          "configuration_area": 30.25,
+          "free_area": 26.75,
+          "free_ratio": 0.8842975206611571,
+          "components": 1,
+          "component_areas": [
+            26.75
+          ],
+          "largest_component_ratio": 1.0,
+          "candidate_cells": 9,
+          "free_cells": 7,
+          "obstacles": 2,
+          "seconds": 3.231001028325409e-05
+        },
+        {
+          "agent": "tall_occupant",
+          "configuration_area": 28.09,
+          "free_area": 23.59,
+          "free_ratio": 0.8398006407974368,
+          "components": 1,
+          "component_areas": [
+            23.59
+          ],
+          "largest_component_ratio": 1.0,
+          "candidate_cells": 9,
+          "free_cells": 7,
+          "obstacles": 2,
+          "seconds": 3.1410003430210054e-05
+        }
+      ],
+      "placement_seconds": 5.508000322151929e-05,
+      "mesh_seconds": 7.839000318199396e-05,
+      "total_seconds": 0.00034983000659849495
+    }
+  ],
+  "total_analyses": 20,
+  "total_seconds": 0.010558530004345812
+}

@@ -1,0 +1,217 @@
+{
+  "name": "exhibition_gallery",
+  "statistics": {
+    "furnishings": 9,
+    "room_volume": 240.0,
+    "occupied_volume": 4.104,
+    "free_volume": 235.896,
+    "volume_occupation_ratio": 0.0171,
+    "floor_area": 80.0,
+    "floor_occupied": 2.76,
+    "floor_free": 77.24,
+    "floor_occupation_ratio": 0.034499999999999996
+  },
+  "vertices": 140,
+  "faces": 122,
+  "volume_residual": 1.7763568394002505e-15,
+  "interior_analyses": [
+    {
+      "agent": "pedestrian",
+      "configuration_area": 67.89,
+      "free_area": 60.120000000000005,
+      "free_ratio": 0.8855501546619532,
+      "components": 1,
+      "component_areas": [
+        60.120000000000005
+      ],
+      "largest_component_ratio": 1.0,
+      "candidate_cells": 68,
+      "free_cells": 45,
+      "obstacles": 9,
+      "seconds": 0.00016830000095069408
+    },
+    {
+      "agent": "wide_occupant",
+      "configuration_area": 58.29,
+      "free_area": 44.849999999999994,
+      "free_ratio": 0.7694287184765826,
+      "components": 1,
+      "component_areas": [
+        44.849999999999994
+      ],
+      "largest_component_ratio": 1.0,
+      "candidate_cells": 64,
+      "free_cells": 38,
+      "obstacles": 9,
+      "seconds": 0.00013904999650549144
+    },
+    {
+      "agent": "compact_robot",
+      "configuration_area": 71.25,
+      "free_area": 64.92,
+      "free_ratio": 0.9111578947368422,
+      "components": 1,
+      "component_areas": [
+        64.92
+      ],
+      "largest_component_ratio": 1.0,
+      "candidate_cells": 72,
+      "free_cells": 48,
+      "obstacles": 9,
+      "seconds": 0.00020816999312955886
+    },
+    {
+      "agent": "tall_occupant",
+      "configuration_area": 67.89,
+      "free_area": 60.120000000000005,
+      "free_ratio": 0.8855501546619532,
+      "components": 1,
+      "component_areas": [
+        60.120000000000005
+      ],
+      "largest_component_ratio": 1.0,
+      "candidate_cells": 68,
+      "free_cells": 45,
+      "obstacles": 9,
+      "seconds": 0.00014903998817317188
+    }
+  ],
+  "placement_seconds": 0.002234430008684285,
+  "mesh_seconds": 0.000334979995386675,
+  "total_seconds": 0.0033457500103395432,
+  "room": {
+    "room": "exhibition_gallery",
+    "portal_depth": 1.2,
+    "portal_margin": 0.15,
+    "statistics": {
+      "furnishings": 9,
+      "room_volume": 240.0,
+      "occupied_volume": 4.104,
+      "free_volume": 235.896,
+      "volume_occupation_ratio": 0.0171,
+      "floor_area": 80.0,
+      "floor_occupied": 2.76,
+      "floor_free": 77.24,
+      "floor_occupation_ratio": 0.034499999999999996
+    },
+    "furnishings": [
+      {
+        "name": "panel_01",
+        "kind": "display_panel",
+        "width": 1.4,
+        "depth": 0.2,
+        "height": 1.8,
+        "x": -4.2,
+        "y": -3.8,
+        "z": 0.0,
+        "content": "Exhibit 1",
+        "volume": 0.504,
+        "footprint_area": 0.27999999999999997
+      },
+      {
+        "name": "panel_02",
+        "kind": "display_panel",
+        "width": 1.4,
+        "depth": 0.2,
+        "height": 1.8,
+        "x": -2.7,
+        "y": -3.8,
+        "z": 0.0,
+        "content": "Exhibit 2",
+        "volume": 0.504,
+        "footprint_area": 0.27999999999999997
+      },
+      {
+        "name": "panel_03",
+        "kind": "display_panel",
+        "width": 1.4,
+        "depth": 0.2,
+        "height": 1.8,
+        "x": -1.2000000000000002,
+        "y": -3.8,
+        "z": 0.0,
+        "content": "Exhibit 3",
+        "volume": 0.504,
+        "footprint_area": 0.27999999999999997
+      },
+      {
+        "name": "panel_04",
+        "kind": "display_panel",
+        "width": 1.4,
+        "depth": 0.2,
+        "height": 1.8,
+        "x": 0.2999999999999998,
+        "y": -3.8,
+        "z": 0.0,
+        "content": "Exhibit 4",
+        "volume": 0.504,
+        "footprint_area": 0.27999999999999997
+      },
+      {
+        "name": "panel_05",
+        "kind": "display_panel",
+        "width": 1.4,
+        "depth": 0.2,
+        "height": 1.8,
+        "x": 1.7999999999999998,
+        "y": -3.8,
+        "z": 0.0,
+        "content": "Exhibit 5",
+        "volume": 0.504,
+        "footprint_area": 0.27999999999999997
+      },
+      {
+        "name": "panel_06",
+        "kind": "display_panel",
+        "width": 1.4,
+        "depth": 0.2,
+        "height": 1.8,
+        "x": 3.3,
+        "y": -3.8,
+        "z": 0.0,
+        "content": "Exhibit 6",
+        "volume": 0.504,
+        "footprint_area": 0.27999999999999997
+      },
+      {
+        "name": "pedestal_01",
+        "kind": "pedestal",
+        "width": 0.6,
+        "depth": 0.6,
+        "height": 1.0,
+        "x": -2.0,
+        "y": 0.0,
+        "z": 0.0,
+        "content": "",
+        "volume": 0.36,
+        "footprint_area": 0.36
+      },
+      {
+        "name": "pedestal_02",
+        "kind": "pedestal",
+        "width": 0.6,
+        "depth": 0.6,
+        "height": 1.0,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "content": "",
+        "volume": 0.36,
+        "footprint_area": 0.36
+      },
+      {
+        "name": "pedestal_03",
+        "kind": "pedestal",
+        "width": 0.6,
+        "depth": 0.6,
+        "height": 1.0,
+        "x": 2.0,
+        "y": 0.0,
+        "z": 0.0,
+        "content": "",
+        "volume": 0.36,
+        "footprint_area": 0.36
+      }
+    ]
+  }
+}
