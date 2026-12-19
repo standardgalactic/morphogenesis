@@ -1,0 +1,944 @@
+[
+  {
+    "environment": "rectangular_gallery",
+    "agent": {
+      "name": "pedestrian",
+      "radius": 0.3,
+      "height": 1.8,
+      "max_step": 0.2,
+      "margin": 0.05,
+      "required_width": 0.7,
+      "required_height": 1.85
+    },
+    "analysis": {
+      "agent": "pedestrian",
+      "entrance": "entrance",
+      "total_rooms": 4,
+      "admissible_rooms": 4,
+      "admissible_connections": 4,
+      "rejected_connections": 0,
+      "components": 1,
+      "component_members": [
+        [
+          "entrance",
+          "northeast",
+          "northwest",
+          "southeast"
+        ]
+      ],
+      "cycle_rank": 1,
+      "reachable_rooms": [
+        "entrance",
+        "northeast",
+        "northwest",
+        "southeast"
+      ],
+      "reachable_count": 4,
+      "accessibility_ratio": 1.0,
+      "inaccessible_rooms": [],
+      "articulation_points": [],
+      "bridges": [],
+      "degrees": {
+        "entrance": 2,
+        "northeast": 2,
+        "northwest": 2,
+        "southeast": 2
+      },
+      "dead_ends": [],
+      "isolated_rooms": [],
+      "bottlenecks": [
+        {
+          "source": "entrance",
+          "destination": "northwest",
+          "width_slack": 0.5,
+          "height_slack": 0.3500000000000001
+        },
+        {
+          "source": "northeast",
+          "destination": "southeast",
+          "width_slack": 0.5,
+          "height_slack": 0.3500000000000001
+        },
+        {
+          "source": "northwest",
+          "destination": "northeast",
+          "width_slack": 0.5,
+          "height_slack": 0.3500000000000001
+        },
+        {
+          "source": "southeast",
+          "destination": "entrance",
+          "width_slack": 0.5,
+          "height_slack": 0.3500000000000001
+        }
+      ]
+    },
+    "primary_path": {
+      "rooms": [
+        "entrance",
+        "northwest",
+        "northeast"
+      ],
+      "distance": 20.8,
+      "connections": 2,
+      "minimum_width": 1.2,
+      "minimum_height": 2.2,
+      "maximum_step": 0.0
+    },
+    "alternative_path": {
+      "rooms": [
+        "entrance",
+        "southeast",
+        "northeast"
+      ],
+      "distance": 20.800000000000004,
+      "connections": 2,
+      "minimum_width": 1.2,
+      "minimum_height": 2.2,
+      "maximum_step": 0.0
+    },
+    "graph_seconds": 8.625899499747902e-05,
+    "analysis_seconds": 7.508000999223441e-05,
+    "path_seconds": 5.005300045013428e-05,
+    "total_seconds": 0.0002113920054398477,
+    "graph": {
+      "agent": {
+        "name": "pedestrian",
+        "radius": 0.3,
+        "height": 1.8,
+        "max_step": 0.2,
+        "margin": 0.05,
+        "required_width": 0.7,
+        "required_height": 1.85
+      },
+      "nodes": {
+        "entrance": {
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "clearance": {
+            "admissible": true,
+            "width": 6.0,
+            "height": 3.0,
+            "step": 0.0,
+            "width_slack": 5.3,
+            "height_slack": 1.15,
+            "step_slack": 0.2,
+            "reasons": []
+          }
+        },
+        "northeast": {
+          "position": [
+            10.4,
+            10.4,
+            0.0
+          ],
+          "clearance": {
+            "admissible": true,
+            "width": 6.0,
+            "height": 3.0,
+            "step": 0.0,
+            "width_slack": 5.3,
+            "height_slack": 1.15,
+            "step_slack": 0.2,
+            "reasons": []
+          }
+        },
+        "northwest": {
+          "position": [
+            0.0,
+            10.4,
+            0.0
+          ],
+          "clearance": {
+            "admissible": true,
+            "width": 6.0,
+            "height": 3.0,
+            "step": 0.0,
+            "width_slack": 5.3,
+            "height_slack": 1.15,
+            "step_slack": 0.2,
+            "reasons": []
+          }
+        },
+        "southeast": {
+          "position": [
+            10.400000000000002,
+            0.0,
+            0.0
+          ],
+          "clearance": {
+            "admissible": true,
+            "width": 6.0,
+            "height": 3.0,
+            "step": 0.0,
+            "width_slack": 5.3,
+            "height_slack": 1.15,
+            "step_slack": 0.2,
+            "reasons": []
+          }
+        }
+      },
+      "edges": [
+        {
+          "source": "entrance",
+          "destination": "northwest",
+          "distance": 10.4,
+          "corridor": "entrance__northwest",
+          "clearance": {
+            "admissible": true,
+            "width": 1.2,
+            "height": 2.2,
+            "step": 0.0,
+            "width_slack": 0.5,
+            "height_slack": 0.3500000000000001,
+            "step_slack": 0.2,
+            "reasons": []
+          }
+        },
+        {
+          "source": "northwest",
+          "destination": "northeast",
+          "distance": 10.4,
+          "corridor": "northwest__northeast",
+          "clearance": {
+            "admissible": true,
+            "width": 1.2,
+            "height": 2.2,
+            "step": 0.0,
+            "width_slack": 0.5,
+            "height_slack": 0.3500000000000001,
+            "step_slack": 0.2,
+            "reasons": []
+          }
+        },
+        {
+          "source": "northeast",
+          "destination": "southeast",
+          "distance": 10.4,
+          "corridor": "northeast__southeast",
+          "clearance": {
+            "admissible": true,
+            "width": 1.2,
+            "height": 2.2,
+            "step": 0.0,
+            "width_slack": 0.5,
+            "height_slack": 0.3500000000000001,
+            "step_slack": 0.2,
+            "reasons": []
+          }
+        },
+        {
+          "source": "southeast",
+          "destination": "entrance",
+          "distance": 10.400000000000002,
+          "corridor": "gallery_closure",
+          "clearance": {
+            "admissible": true,
+            "width": 1.2,
+            "height": 2.2,
+            "step": 0.0,
+            "width_slack": 0.5,
+            "height_slack": 0.3500000000000001,
+            "step_slack": 0.2,
+            "reasons": []
+          }
+        }
+      ],
+      "rejected": []
+    }
+  },
+  {
+    "environment": "rectangular_gallery",
+    "agent": {
+      "name": "wide_occupant",
+      "radius": 0.6,
+      "height": 1.5,
+      "max_step": 0.02,
+      "margin": 0.05,
+      "required_width": 1.3,
+      "required_height": 1.55
+    },
+    "analysis": {
+      "agent": "wide_occupant",
+      "entrance": "entrance",
+      "total_rooms": 4,
+      "admissible_rooms": 4,
+      "admissible_connections": 0,
+      "rejected_connections": 4,
+      "components": 4,
+      "component_members": [
+        [
+          "entrance"
+        ],
+        [
+          "northeast"
+        ],
+        [
+          "northwest"
+        ],
+        [
+          "southeast"
+        ]
+      ],
+      "cycle_rank": 0,
+      "reachable_rooms": [
+        "entrance"
+      ],
+      "reachable_count": 1,
+      "accessibility_ratio": 0.25,
+      "inaccessible_rooms": [
+        "northeast",
+        "northwest",
+        "southeast"
+      ],
+      "articulation_points": [],
+      "bridges": [],
+      "degrees": {
+        "entrance": 0,
+        "northeast": 0,
+        "northwest": 0,
+        "southeast": 0
+      },
+      "dead_ends": [],
+      "isolated_rooms": [
+        "entrance",
+        "northeast",
+        "northwest",
+        "southeast"
+      ],
+      "bottlenecks": []
+    },
+    "primary_path": null,
+    "alternative_path": null,
+    "graph_seconds": 5.964800948277116e-05,
+    "analysis_seconds": 3.116000152658671e-05,
+    "path_seconds": 3.9570004446431994e-06,
+    "total_seconds": 9.476501145400107e-05,
+    "graph": {
+      "agent": {
+        "name": "wide_occupant",
+        "radius": 0.6,
+        "height": 1.5,
+        "max_step": 0.02,
+        "margin": 0.05,
+        "required_width": 1.3,
+        "required_height": 1.55
+      },
+      "nodes": {
+        "entrance": {
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "clearance": {
+            "admissible": true,
+            "width": 6.0,
+            "height": 3.0,
+            "step": 0.0,
+            "width_slack": 4.7,
+            "height_slack": 1.45,
+            "step_slack": 0.02,
+            "reasons": []
+          }
+        },
+        "northeast": {
+          "position": [
+            10.4,
+            10.4,
+            0.0
+          ],
+          "clearance": {
+            "admissible": true,
+            "width": 6.0,
+            "height": 3.0,
+            "step": 0.0,
+            "width_slack": 4.7,
+            "height_slack": 1.45,
+            "step_slack": 0.02,
+            "reasons": []
+          }
+        },
+        "northwest": {
+          "position": [
+            0.0,
+            10.4,
+            0.0
+          ],
+          "clearance": {
+            "admissible": true,
+            "width": 6.0,
+            "height": 3.0,
+            "step": 0.0,
+            "width_slack": 4.7,
+            "height_slack": 1.45,
+            "step_slack": 0.02,
+            "reasons": []
+          }
+        },
+        "southeast": {
+          "position": [
+            10.400000000000002,
+            0.0,
+            0.0
+          ],
+          "clearance": {
+            "admissible": true,
+            "width": 6.0,
+            "height": 3.0,
+            "step": 0.0,
+            "width_slack": 4.7,
+            "height_slack": 1.45,
+            "step_slack": 0.02,
+            "reasons": []
+          }
+        }
+      },
+      "edges": [],
+      "rejected": [
+        {
+          "source": "entrance",
+          "destination": "northwest",
+          "corridor": "entrance__northwest",
+          "clearance": {
+            "admissible": false,
+            "width": 1.2,
+            "height": 2.2,
+            "step": 0.0,
+            "width_slack": -0.10000000000000009,
+            "height_slack": 0.6500000000000001,
+            "step_slack": 0.02,
+            "reasons": [
+              "insufficient_width"
+            ]
+          }
+        },
+        {
+          "source": "northwest",
+          "destination": "northeast",
+          "corridor": "northwest__northeast",
+          "clearance": {
+            "admissible": false,
+            "width": 1.2,
+            "height": 2.2,
+            "step": 0.0,
+            "width_slack": -0.10000000000000009,
+            "height_slack": 0.6500000000000001,
+            "step_slack": 0.02,
+            "reasons": [
+              "insufficient_width"
+            ]
+          }
+        },
+        {
+          "source": "northeast",
+          "destination": "southeast",
+          "corridor": "northeast__southeast",
+          "clearance": {
+            "admissible": false,
+            "width": 1.2,
+            "height": 2.2,
+            "step": 0.0,
+            "width_slack": -0.10000000000000009,
+            "height_slack": 0.6500000000000001,
+            "step_slack": 0.02,
+            "reasons": [
+              "insufficient_width"
+            ]
+          }
+        },
+        {
+          "source": "southeast",
+          "destination": "entrance",
+          "corridor": "gallery_closure",
+          "clearance": {
+            "admissible": false,
+            "width": 1.2,
+            "height": 2.2,
+            "step": 0.0,
+            "width_slack": -0.10000000000000009,
+            "height_slack": 0.6500000000000001,
+            "step_slack": 0.02,
+            "reasons": [
+              "insufficient_width"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  {
+    "environment": "rectangular_gallery",
+    "agent": {
+      "name": "compact_robot",
+      "radius": 0.2,
+      "height": 0.5,
+      "max_step": 0.05,
+      "margin": 0.05,
+      "required_width": 0.5,
+      "required_height": 0.55
+    },
+    "analysis": {
+      "agent": "compact_robot",
+      "entrance": "entrance",
+      "total_rooms": 4,
+      "admissible_rooms": 4,
+      "admissible_connections": 4,
+      "rejected_connections": 0,
+      "components": 1,
+      "component_members": [
+        [
+          "entrance",
+          "northeast",
+          "northwest",
+          "southeast"
+        ]
+      ],
+      "cycle_rank": 1,
+      "reachable_rooms": [
+        "entrance",
+        "northeast",
+        "northwest",
+        "southeast"
+      ],
+      "reachable_count": 4,
+      "accessibility_ratio": 1.0,
+      "inaccessible_rooms": [],
+      "articulation_points": [],
+      "bridges": [],
+      "degrees": {
+        "entrance": 2,
+        "northeast": 2,
+        "northwest": 2,
+        "southeast": 2
+      },
+      "dead_ends": [],
+      "isolated_rooms": [],
+      "bottlenecks": [
+        {
+          "source": "entrance",
+          "destination": "northwest",
+          "width_slack": 0.7,
+          "height_slack": 1.6500000000000001
+        },
+        {
+          "source": "northeast",
+          "destination": "southeast",
+          "width_slack": 0.7,
+          "height_slack": 1.6500000000000001
+        },
+        {
+          "source": "northwest",
+          "destination": "northeast",
+          "width_slack": 0.7,
+          "height_slack": 1.6500000000000001
+        },
+        {
+          "source": "southeast",
+          "destination": "entrance",
+          "width_slack": 0.7,
+          "height_slack": 1.6500000000000001
+        }
+      ]
+    },
+    "primary_path": {
+      "rooms": [
+        "entrance",
+        "northwest",
+        "northeast"
+      ],
+      "distance": 20.8,
+      "connections": 2,
+      "minimum_width": 1.2,
+      "minimum_height": 2.2,
+      "maximum_step": 0.0
+    },
+    "alternative_path": {
+      "rooms": [
+        "entrance",
+        "southeast",
+        "northeast"
+      ],
+      "distance": 20.800000000000004,
+      "connections": 2,
+      "minimum_width": 1.2,
+      "minimum_height": 2.2,
+      "maximum_step": 0.0
+    },
+    "graph_seconds": 6.518900045193732e-05,
+    "analysis_seconds": 5.559300188906491e-05,
+    "path_seconds": 4.4514003093354404e-05,
+    "total_seconds": 0.00016529600543435663,
+    "graph": {
+      "agent": {
+        "name": "compact_robot",
+        "radius": 0.2,
+        "height": 0.5,
+        "max_step": 0.05,
+        "margin": 0.05,
+        "required_width": 0.5,
+        "required_height": 0.55
+      },
+      "nodes": {
+        "entrance": {
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "clearance": {
+            "admissible": true,
+            "width": 6.0,
+            "height": 3.0,
+            "step": 0.0,
+            "width_slack": 5.5,
+            "height_slack": 2.45,
+            "step_slack": 0.05,
+            "reasons": []
+          }
+        },
+        "northeast": {
+          "position": [
+            10.4,
+            10.4,
+            0.0
+          ],
+          "clearance": {
+            "admissible": true,
+            "width": 6.0,
+            "height": 3.0,
+            "step": 0.0,
+            "width_slack": 5.5,
+            "height_slack": 2.45,
+            "step_slack": 0.05,
+            "reasons": []
+          }
+        },
+        "northwest": {
+          "position": [
+            0.0,
+            10.4,
+            0.0
+          ],
+          "clearance": {
+            "admissible": true,
+            "width": 6.0,
+            "height": 3.0,
+            "step": 0.0,
+            "width_slack": 5.5,
+            "height_slack": 2.45,
+            "step_slack": 0.05,
+            "reasons": []
+          }
+        },
+        "southeast": {
+          "position": [
+            10.400000000000002,
+            0.0,
+            0.0
+          ],
+          "clearance": {
+            "admissible": true,
+            "width": 6.0,
+            "height": 3.0,
+            "step": 0.0,
+            "width_slack": 5.5,
+            "height_slack": 2.45,
+            "step_slack": 0.05,
+            "reasons": []
+          }
+        }
+      },
+      "edges": [
+        {
+          "source": "entrance",
+          "destination": "northwest",
+          "distance": 10.4,
+          "corridor": "entrance__northwest",
+          "clearance": {
+            "admissible": true,
+            "width": 1.2,
+            "height": 2.2,
+            "step": 0.0,
+            "width_slack": 0.7,
+            "height_slack": 1.6500000000000001,
+            "step_slack": 0.05,
+            "reasons": []
+          }
+        },
+        {
+          "source": "northwest",
+          "destination": "northeast",
+          "distance": 10.4,
+          "corridor": "northwest__northeast",
+          "clearance": {
+            "admissible": true,
+            "width": 1.2,
+            "height": 2.2,
+            "step": 0.0,
+            "width_slack": 0.7,
+            "height_slack": 1.6500000000000001,
+            "step_slack": 0.05,
+            "reasons": []
+          }
+        },
+        {
+          "source": "northeast",
+          "destination": "southeast",
+          "distance": 10.4,
+          "corridor": "northeast__southeast",
+          "clearance": {
+            "admissible": true,
+            "width": 1.2,
+            "height": 2.2,
+            "step": 0.0,
+            "width_slack": 0.7,
+            "height_slack": 1.6500000000000001,
+            "step_slack": 0.05,
+            "reasons": []
+          }
+        },
+        {
+          "source": "southeast",
+          "destination": "entrance",
+          "distance": 10.400000000000002,
+          "corridor": "gallery_closure",
+          "clearance": {
+            "admissible": true,
+            "width": 1.2,
+            "height": 2.2,
+            "step": 0.0,
+            "width_slack": 0.7,
+            "height_slack": 1.6500000000000001,
+            "step_slack": 0.05,
+            "reasons": []
+          }
+        }
+      ],
+      "rejected": []
+    }
+  },
+  {
+    "environment": "rectangular_gallery",
+    "agent": {
+      "name": "tall_occupant",
+      "radius": 0.3,
+      "height": 2.3,
+      "max_step": 0.2,
+      "margin": 0.05,
+      "required_width": 0.7,
+      "required_height": 2.3499999999999996
+    },
+    "analysis": {
+      "agent": "tall_occupant",
+      "entrance": "entrance",
+      "total_rooms": 4,
+      "admissible_rooms": 4,
+      "admissible_connections": 0,
+      "rejected_connections": 4,
+      "components": 4,
+      "component_members": [
+        [
+          "entrance"
+        ],
+        [
+          "northeast"
+        ],
+        [
+          "northwest"
+        ],
+        [
+          "southeast"
+        ]
+      ],
+      "cycle_rank": 0,
+      "reachable_rooms": [
+        "entrance"
+      ],
+      "reachable_count": 1,
+      "accessibility_ratio": 0.25,
+      "inaccessible_rooms": [
+        "northeast",
+        "northwest",
+        "southeast"
+      ],
+      "articulation_points": [],
+      "bridges": [],
+      "degrees": {
+        "entrance": 0,
+        "northeast": 0,
+        "northwest": 0,
+        "southeast": 0
+      },
+      "dead_ends": [],
+      "isolated_rooms": [
+        "entrance",
+        "northeast",
+        "northwest",
+        "southeast"
+      ],
+      "bottlenecks": []
+    },
+    "primary_path": null,
+    "alternative_path": null,
+    "graph_seconds": 5.955000233370811e-05,
+    "analysis_seconds": 2.987399057019502e-05,
+    "path_seconds": 3.75900708604604e-06,
+    "total_seconds": 9.318299998994917e-05,
+    "graph": {
+      "agent": {
+        "name": "tall_occupant",
+        "radius": 0.3,
+        "height": 2.3,
+        "max_step": 0.2,
+        "margin": 0.05,
+        "required_width": 0.7,
+        "required_height": 2.3499999999999996
+      },
+      "nodes": {
+        "entrance": {
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "clearance": {
+            "admissible": true,
+            "width": 6.0,
+            "height": 3.0,
+            "step": 0.0,
+            "width_slack": 5.3,
+            "height_slack": 0.6500000000000004,
+            "step_slack": 0.2,
+            "reasons": []
+          }
+        },
+        "northeast": {
+          "position": [
+            10.4,
+            10.4,
+            0.0
+          ],
+          "clearance": {
+            "admissible": true,
+            "width": 6.0,
+            "height": 3.0,
+            "step": 0.0,
+            "width_slack": 5.3,
+            "height_slack": 0.6500000000000004,
+            "step_slack": 0.2,
+            "reasons": []
+          }
+        },
+        "northwest": {
+          "position": [
+            0.0,
+            10.4,
+            0.0
+          ],
+          "clearance": {
+            "admissible": true,
+            "width": 6.0,
+            "height": 3.0,
+            "step": 0.0,
+            "width_slack": 5.3,
+            "height_slack": 0.6500000000000004,
+            "step_slack": 0.2,
+            "reasons": []
+          }
+        },
+        "southeast": {
+          "position": [
+            10.400000000000002,
+            0.0,
+            0.0
+          ],
+          "clearance": {
+            "admissible": true,
+            "width": 6.0,
+            "height": 3.0,
+            "step": 0.0,
+            "width_slack": 5.3,
+            "height_slack": 0.6500000000000004,
+            "step_slack": 0.2,
+            "reasons": []
+          }
+        }
+      },
+      "edges": [],
+      "rejected": [
+        {
+          "source": "entrance",
+          "destination": "northwest",
+          "corridor": "entrance__northwest",
+          "clearance": {
+            "admissible": false,
+            "width": 1.2,
+            "height": 2.2,
+            "step": 0.0,
+            "width_slack": 0.5,
+            "height_slack": -0.14999999999999947,
+            "step_slack": 0.2,
+            "reasons": [
+              "insufficient_height"
+            ]
+          }
+        },
+        {
+          "source": "northwest",
+          "destination": "northeast",
+          "corridor": "northwest__northeast",
+          "clearance": {
+            "admissible": false,
+            "width": 1.2,
+            "height": 2.2,
+            "step": 0.0,
+            "width_slack": 0.5,
+            "height_slack": -0.14999999999999947,
+            "step_slack": 0.2,
+            "reasons": [
+              "insufficient_height"
+            ]
+          }
+        },
+        {
+          "source": "northeast",
+          "destination": "southeast",
+          "corridor": "northeast__southeast",
+          "clearance": {
+            "admissible": false,
+            "width": 1.2,
+            "height": 2.2,
+            "step": 0.0,
+            "width_slack": 0.5,
+            "height_slack": -0.14999999999999947,
+            "step_slack": 0.2,
+            "reasons": [
+              "insufficient_height"
+            ]
+          }
+        },
+        {
+          "source": "southeast",
+          "destination": "entrance",
+          "corridor": "gallery_closure",
+          "clearance": {
+            "admissible": false,
+            "width": 1.2,
+            "height": 2.2,
+            "step": 0.0,
+            "width_slack": 0.5,
+            "height_slack": -0.14999999999999947,
+            "step_slack": 0.2,
+            "reasons": [
+              "insufficient_height"
+            ]
+          }
+        }
+      ]
+    }
+  }
+]

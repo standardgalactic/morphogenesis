@@ -1,0 +1,1754 @@
+[
+  {
+    "environment": "mathematical_archive",
+    "agent": {
+      "name": "pedestrian",
+      "radius": 0.3,
+      "height": 1.8,
+      "max_step": 0.2,
+      "margin": 0.05,
+      "required_width": 0.7,
+      "required_height": 1.85
+    },
+    "analysis": {
+      "agent": "pedestrian",
+      "entrance": "entrance",
+      "total_rooms": 9,
+      "admissible_rooms": 9,
+      "admissible_connections": 8,
+      "rejected_connections": 0,
+      "components": 1,
+      "component_members": [
+        [
+          "abstract_algebra",
+          "algebra",
+          "curvature",
+          "differential_geometry",
+          "entrance",
+          "geometry",
+          "linear_algebra",
+          "manifolds",
+          "topology"
+        ]
+      ],
+      "cycle_rank": 0,
+      "reachable_rooms": [
+        "abstract_algebra",
+        "algebra",
+        "curvature",
+        "differential_geometry",
+        "entrance",
+        "geometry",
+        "linear_algebra",
+        "manifolds",
+        "topology"
+      ],
+      "reachable_count": 9,
+      "accessibility_ratio": 1.0,
+      "inaccessible_rooms": [],
+      "articulation_points": [
+        "algebra",
+        "differential_geometry",
+        "entrance",
+        "geometry",
+        "topology"
+      ],
+      "bridges": [
+        [
+          "abstract_algebra",
+          "algebra"
+        ],
+        [
+          "algebra",
+          "entrance"
+        ],
+        [
+          "algebra",
+          "linear_algebra"
+        ],
+        [
+          "curvature",
+          "differential_geometry"
+        ],
+        [
+          "differential_geometry",
+          "geometry"
+        ],
+        [
+          "entrance",
+          "geometry"
+        ],
+        [
+          "geometry",
+          "topology"
+        ],
+        [
+          "manifolds",
+          "topology"
+        ]
+      ],
+      "degrees": {
+        "abstract_algebra": 1,
+        "algebra": 3,
+        "curvature": 1,
+        "differential_geometry": 2,
+        "entrance": 2,
+        "geometry": 3,
+        "linear_algebra": 1,
+        "manifolds": 1,
+        "topology": 2
+      },
+      "dead_ends": [
+        "abstract_algebra",
+        "curvature",
+        "linear_algebra",
+        "manifolds"
+      ],
+      "isolated_rooms": [],
+      "bottlenecks": [
+        {
+          "source": "algebra",
+          "destination": "abstract_algebra",
+          "width_slack": 0.5,
+          "height_slack": 0.3500000000000001
+        },
+        {
+          "source": "algebra",
+          "destination": "linear_algebra",
+          "width_slack": 0.5,
+          "height_slack": 0.3500000000000001
+        },
+        {
+          "source": "differential_geometry",
+          "destination": "curvature",
+          "width_slack": 0.5,
+          "height_slack": 0.3500000000000001
+        },
+        {
+          "source": "entrance",
+          "destination": "algebra",
+          "width_slack": 0.5,
+          "height_slack": 0.3500000000000001
+        },
+        {
+          "source": "entrance",
+          "destination": "geometry",
+          "width_slack": 0.5,
+          "height_slack": 0.3500000000000001
+        },
+        {
+          "source": "geometry",
+          "destination": "differential_geometry",
+          "width_slack": 0.5,
+          "height_slack": 0.3500000000000001
+        },
+        {
+          "source": "geometry",
+          "destination": "topology",
+          "width_slack": 0.5,
+          "height_slack": 0.3500000000000001
+        },
+        {
+          "source": "topology",
+          "destination": "manifolds",
+          "width_slack": 0.5,
+          "height_slack": 0.3500000000000001
+        }
+      ]
+    },
+    "primary_path": {
+      "rooms": [
+        "entrance",
+        "geometry",
+        "differential_geometry",
+        "curvature"
+      ],
+      "distance": 31.2,
+      "connections": 3,
+      "minimum_width": 1.2,
+      "minimum_height": 2.2,
+      "maximum_step": 0.0
+    },
+    "alternative_path": null,
+    "graph_seconds": 0.00011712200648617,
+    "analysis_seconds": 0.00018329899467062205,
+    "path_seconds": 7.419000030495226e-05,
+    "total_seconds": 0.0003746110014617443,
+    "graph": {
+      "agent": {
+        "name": "pedestrian",
+        "radius": 0.3,
+        "height": 1.8,
+        "max_step": 0.2,
+        "margin": 0.05,
+        "required_width": 0.7,
+        "required_height": 1.85
+      },
+      "nodes": {
+        "abstract_algebra": {
+          "position": [
+            0.0,
+            20.8,
+            0.0
+          ],
+          "clearance": {
+            "admissible": true,
+            "width": 6.0,
+            "height": 3.0,
+            "step": 0.0,
+            "width_slack": 5.3,
+            "height_slack": 1.15,
+            "step_slack": 0.2,
+            "reasons": []
+          }
+        },
+        "algebra": {
+          "position": [
+            0.0,
+            10.4,
+            0.0
+          ],
+          "clearance": {
+            "admissible": true,
+            "width": 6.0,
+            "height": 3.0,
+            "step": 0.0,
+            "width_slack": 5.3,
+            "height_slack": 1.15,
+            "step_slack": 0.2,
+            "reasons": []
+          }
+        },
+        "curvature": {
+          "position": [
+            -2.9391523179536475e-15,
+            -31.2,
+            0.0
+          ],
+          "clearance": {
+            "admissible": true,
+            "width": 6.0,
+            "height": 3.0,
+            "step": 0.0,
+            "width_slack": 5.3,
+            "height_slack": 1.15,
+            "step_slack": 0.2,
+            "reasons": []
+          }
+        },
+        "differential_geometry": {
+          "position": [
+            -1.6655196468404002e-15,
+            -20.8,
+            0.0
+          ],
+          "clearance": {
+            "admissible": true,
+            "width": 6.0,
+            "height": 3.0,
+            "step": 0.0,
+            "width_slack": 5.3,
+            "height_slack": 1.15,
+            "step_slack": 0.2,
+            "reasons": []
+          }
+        },
+        "entrance": {
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "clearance": {
+            "admissible": true,
+            "width": 6.0,
+            "height": 3.0,
+            "step": 0.0,
+            "width_slack": 5.3,
+            "height_slack": 1.15,
+            "step_slack": 0.2,
+            "reasons": []
+          }
+        },
+        "geometry": {
+          "position": [
+            -3.9188697572715305e-16,
+            -10.4,
+            0.0
+          ],
+          "clearance": {
+            "admissible": true,
+            "width": 6.0,
+            "height": 3.0,
+            "step": 0.0,
+            "width_slack": 5.3,
+            "height_slack": 1.15,
+            "step_slack": 0.2,
+            "reasons": []
+          }
+        },
+        "linear_algebra": {
+          "position": [
+            10.4,
+            10.4,
+            0.0
+          ],
+          "clearance": {
+            "admissible": true,
+            "width": 6.0,
+            "height": 3.0,
+            "step": 0.0,
+            "width_slack": 5.3,
+            "height_slack": 1.15,
+            "step_slack": 0.2,
+            "reasons": []
+          }
+        },
+        "manifolds": {
+          "position": [
+            -20.8,
+            -10.399999999999993,
+            0.0
+          ],
+          "clearance": {
+            "admissible": true,
+            "width": 6.0,
+            "height": 3.0,
+            "step": 0.0,
+            "width_slack": 5.3,
+            "height_slack": 1.15,
+            "step_slack": 0.2,
+            "reasons": []
+          }
+        },
+        "topology": {
+          "position": [
+            -10.400000000000002,
+            -10.399999999999999,
+            0.0
+          ],
+          "clearance": {
+            "admissible": true,
+            "width": 6.0,
+            "height": 3.0,
+            "step": 0.0,
+            "width_slack": 5.3,
+            "height_slack": 1.15,
+            "step_slack": 0.2,
+            "reasons": []
+          }
+        }
+      },
+      "edges": [
+        {
+          "source": "entrance",
+          "destination": "algebra",
+          "distance": 10.4,
+          "corridor": "corridor_0001",
+          "clearance": {
+            "admissible": true,
+            "width": 1.2,
+            "height": 2.2,
+            "step": 0.0,
+            "width_slack": 0.5,
+            "height_slack": 0.3500000000000001,
+            "step_slack": 0.2,
+            "reasons": []
+          }
+        },
+        {
+          "source": "entrance",
+          "destination": "geometry",
+          "distance": 10.4,
+          "corridor": "corridor_0002",
+          "clearance": {
+            "admissible": true,
+            "width": 1.2,
+            "height": 2.2,
+            "step": 0.0,
+            "width_slack": 0.5,
+            "height_slack": 0.3500000000000001,
+            "step_slack": 0.2,
+            "reasons": []
+          }
+        },
+        {
+          "source": "algebra",
+          "destination": "abstract_algebra",
+          "distance": 10.4,
+          "corridor": "corridor_0003",
+          "clearance": {
+            "admissible": true,
+            "width": 1.2,
+            "height": 2.2,
+            "step": 0.0,
+            "width_slack": 0.5,
+            "height_slack": 0.3500000000000001,
+            "step_slack": 0.2,
+            "reasons": []
+          }
+        },
+        {
+          "source": "algebra",
+          "destination": "linear_algebra",
+          "distance": 10.4,
+          "corridor": "corridor_0004",
+          "clearance": {
+            "admissible": true,
+            "width": 1.2,
+            "height": 2.2,
+            "step": 0.0,
+            "width_slack": 0.5,
+            "height_slack": 0.3500000000000001,
+            "step_slack": 0.2,
+            "reasons": []
+          }
+        },
+        {
+          "source": "geometry",
+          "destination": "differential_geometry",
+          "distance": 10.4,
+          "corridor": "corridor_0005",
+          "clearance": {
+            "admissible": true,
+            "width": 1.2,
+            "height": 2.2,
+            "step": 0.0,
+            "width_slack": 0.5,
+            "height_slack": 0.3500000000000001,
+            "step_slack": 0.2,
+            "reasons": []
+          }
+        },
+        {
+          "source": "geometry",
+          "destination": "topology",
+          "distance": 10.4,
+          "corridor": "corridor_0006",
+          "clearance": {
+            "admissible": true,
+            "width": 1.2,
+            "height": 2.2,
+            "step": 0.0,
+            "width_slack": 0.5,
+            "height_slack": 0.3500000000000001,
+            "step_slack": 0.2,
+            "reasons": []
+          }
+        },
+        {
+          "source": "differential_geometry",
+          "destination": "curvature",
+          "distance": 10.399999999999999,
+          "corridor": "corridor_0007",
+          "clearance": {
+            "admissible": true,
+            "width": 1.2,
+            "height": 2.2,
+            "step": 0.0,
+            "width_slack": 0.5,
+            "height_slack": 0.3500000000000001,
+            "step_slack": 0.2,
+            "reasons": []
+          }
+        },
+        {
+          "source": "topology",
+          "destination": "manifolds",
+          "distance": 10.399999999999999,
+          "corridor": "corridor_0008",
+          "clearance": {
+            "admissible": true,
+            "width": 1.2,
+            "height": 2.2,
+            "step": 0.0,
+            "width_slack": 0.5,
+            "height_slack": 0.3500000000000001,
+            "step_slack": 0.2,
+            "reasons": []
+          }
+        }
+      ],
+      "rejected": []
+    }
+  },
+  {
+    "environment": "mathematical_archive",
+    "agent": {
+      "name": "wide_occupant",
+      "radius": 0.6,
+      "height": 1.5,
+      "max_step": 0.02,
+      "margin": 0.05,
+      "required_width": 1.3,
+      "required_height": 1.55
+    },
+    "analysis": {
+      "agent": "wide_occupant",
+      "entrance": "entrance",
+      "total_rooms": 9,
+      "admissible_rooms": 9,
+      "admissible_connections": 0,
+      "rejected_connections": 8,
+      "components": 9,
+      "component_members": [
+        [
+          "abstract_algebra"
+        ],
+        [
+          "algebra"
+        ],
+        [
+          "curvature"
+        ],
+        [
+          "differential_geometry"
+        ],
+        [
+          "entrance"
+        ],
+        [
+          "geometry"
+        ],
+        [
+          "linear_algebra"
+        ],
+        [
+          "manifolds"
+        ],
+        [
+          "topology"
+        ]
+      ],
+      "cycle_rank": 0,
+      "reachable_rooms": [
+        "entrance"
+      ],
+      "reachable_count": 1,
+      "accessibility_ratio": 0.1111111111111111,
+      "inaccessible_rooms": [
+        "abstract_algebra",
+        "algebra",
+        "curvature",
+        "differential_geometry",
+        "geometry",
+        "linear_algebra",
+        "manifolds",
+        "topology"
+      ],
+      "articulation_points": [],
+      "bridges": [],
+      "degrees": {
+        "abstract_algebra": 0,
+        "algebra": 0,
+        "curvature": 0,
+        "differential_geometry": 0,
+        "entrance": 0,
+        "geometry": 0,
+        "linear_algebra": 0,
+        "manifolds": 0,
+        "topology": 0
+      },
+      "dead_ends": [],
+      "isolated_rooms": [
+        "abstract_algebra",
+        "algebra",
+        "curvature",
+        "differential_geometry",
+        "entrance",
+        "geometry",
+        "linear_algebra",
+        "manifolds",
+        "topology"
+      ],
+      "bottlenecks": []
+    },
+    "primary_path": null,
+    "alternative_path": null,
+    "graph_seconds": 0.00010267899779137224,
+    "analysis_seconds": 9.714000043459237e-05,
+    "path_seconds": 4.351997631601989e-06,
+    "total_seconds": 0.0002041709958575666,
+    "graph": {
+      "agent": {
+        "name": "wide_occupant",
+        "radius": 0.6,
+        "height": 1.5,
+        "max_step": 0.02,
+        "margin": 0.05,
+        "required_width": 1.3,
+        "required_height": 1.55
+      },
+      "nodes": {
+        "abstract_algebra": {
+          "position": [
+            0.0,
+            20.8,
+            0.0
+          ],
+          "clearance": {
+            "admissible": true,
+            "width": 6.0,
+            "height": 3.0,
+            "step": 0.0,
+            "width_slack": 4.7,
+            "height_slack": 1.45,
+            "step_slack": 0.02,
+            "reasons": []
+          }
+        },
+        "algebra": {
+          "position": [
+            0.0,
+            10.4,
+            0.0
+          ],
+          "clearance": {
+            "admissible": true,
+            "width": 6.0,
+            "height": 3.0,
+            "step": 0.0,
+            "width_slack": 4.7,
+            "height_slack": 1.45,
+            "step_slack": 0.02,
+            "reasons": []
+          }
+        },
+        "curvature": {
+          "position": [
+            -2.9391523179536475e-15,
+            -31.2,
+            0.0
+          ],
+          "clearance": {
+            "admissible": true,
+            "width": 6.0,
+            "height": 3.0,
+            "step": 0.0,
+            "width_slack": 4.7,
+            "height_slack": 1.45,
+            "step_slack": 0.02,
+            "reasons": []
+          }
+        },
+        "differential_geometry": {
+          "position": [
+            -1.6655196468404002e-15,
+            -20.8,
+            0.0
+          ],
+          "clearance": {
+            "admissible": true,
+            "width": 6.0,
+            "height": 3.0,
+            "step": 0.0,
+            "width_slack": 4.7,
+            "height_slack": 1.45,
+            "step_slack": 0.02,
+            "reasons": []
+          }
+        },
+        "entrance": {
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "clearance": {
+            "admissible": true,
+            "width": 6.0,
+            "height": 3.0,
+            "step": 0.0,
+            "width_slack": 4.7,
+            "height_slack": 1.45,
+            "step_slack": 0.02,
+            "reasons": []
+          }
+        },
+        "geometry": {
+          "position": [
+            -3.9188697572715305e-16,
+            -10.4,
+            0.0
+          ],
+          "clearance": {
+            "admissible": true,
+            "width": 6.0,
+            "height": 3.0,
+            "step": 0.0,
+            "width_slack": 4.7,
+            "height_slack": 1.45,
+            "step_slack": 0.02,
+            "reasons": []
+          }
+        },
+        "linear_algebra": {
+          "position": [
+            10.4,
+            10.4,
+            0.0
+          ],
+          "clearance": {
+            "admissible": true,
+            "width": 6.0,
+            "height": 3.0,
+            "step": 0.0,
+            "width_slack": 4.7,
+            "height_slack": 1.45,
+            "step_slack": 0.02,
+            "reasons": []
+          }
+        },
+        "manifolds": {
+          "position": [
+            -20.8,
+            -10.399999999999993,
+            0.0
+          ],
+          "clearance": {
+            "admissible": true,
+            "width": 6.0,
+            "height": 3.0,
+            "step": 0.0,
+            "width_slack": 4.7,
+            "height_slack": 1.45,
+            "step_slack": 0.02,
+            "reasons": []
+          }
+        },
+        "topology": {
+          "position": [
+            -10.400000000000002,
+            -10.399999999999999,
+            0.0
+          ],
+          "clearance": {
+            "admissible": true,
+            "width": 6.0,
+            "height": 3.0,
+            "step": 0.0,
+            "width_slack": 4.7,
+            "height_slack": 1.45,
+            "step_slack": 0.02,
+            "reasons": []
+          }
+        }
+      },
+      "edges": [],
+      "rejected": [
+        {
+          "source": "entrance",
+          "destination": "algebra",
+          "corridor": "corridor_0001",
+          "clearance": {
+            "admissible": false,
+            "width": 1.2,
+            "height": 2.2,
+            "step": 0.0,
+            "width_slack": -0.10000000000000009,
+            "height_slack": 0.6500000000000001,
+            "step_slack": 0.02,
+            "reasons": [
+              "insufficient_width"
+            ]
+          }
+        },
+        {
+          "source": "entrance",
+          "destination": "geometry",
+          "corridor": "corridor_0002",
+          "clearance": {
+            "admissible": false,
+            "width": 1.2,
+            "height": 2.2,
+            "step": 0.0,
+            "width_slack": -0.10000000000000009,
+            "height_slack": 0.6500000000000001,
+            "step_slack": 0.02,
+            "reasons": [
+              "insufficient_width"
+            ]
+          }
+        },
+        {
+          "source": "algebra",
+          "destination": "abstract_algebra",
+          "corridor": "corridor_0003",
+          "clearance": {
+            "admissible": false,
+            "width": 1.2,
+            "height": 2.2,
+            "step": 0.0,
+            "width_slack": -0.10000000000000009,
+            "height_slack": 0.6500000000000001,
+            "step_slack": 0.02,
+            "reasons": [
+              "insufficient_width"
+            ]
+          }
+        },
+        {
+          "source": "algebra",
+          "destination": "linear_algebra",
+          "corridor": "corridor_0004",
+          "clearance": {
+            "admissible": false,
+            "width": 1.2,
+            "height": 2.2,
+            "step": 0.0,
+            "width_slack": -0.10000000000000009,
+            "height_slack": 0.6500000000000001,
+            "step_slack": 0.02,
+            "reasons": [
+              "insufficient_width"
+            ]
+          }
+        },
+        {
+          "source": "geometry",
+          "destination": "differential_geometry",
+          "corridor": "corridor_0005",
+          "clearance": {
+            "admissible": false,
+            "width": 1.2,
+            "height": 2.2,
+            "step": 0.0,
+            "width_slack": -0.10000000000000009,
+            "height_slack": 0.6500000000000001,
+            "step_slack": 0.02,
+            "reasons": [
+              "insufficient_width"
+            ]
+          }
+        },
+        {
+          "source": "geometry",
+          "destination": "topology",
+          "corridor": "corridor_0006",
+          "clearance": {
+            "admissible": false,
+            "width": 1.2,
+            "height": 2.2,
+            "step": 0.0,
+            "width_slack": -0.10000000000000009,
+            "height_slack": 0.6500000000000001,
+            "step_slack": 0.02,
+            "reasons": [
+              "insufficient_width"
+            ]
+          }
+        },
+        {
+          "source": "differential_geometry",
+          "destination": "curvature",
+          "corridor": "corridor_0007",
+          "clearance": {
+            "admissible": false,
+            "width": 1.2,
+            "height": 2.2,
+            "step": 0.0,
+            "width_slack": -0.10000000000000009,
+            "height_slack": 0.6500000000000001,
+            "step_slack": 0.02,
+            "reasons": [
+              "insufficient_width"
+            ]
+          }
+        },
+        {
+          "source": "topology",
+          "destination": "manifolds",
+          "corridor": "corridor_0008",
+          "clearance": {
+            "admissible": false,
+            "width": 1.2,
+            "height": 2.2,
+            "step": 0.0,
+            "width_slack": -0.10000000000000009,
+            "height_slack": 0.6500000000000001,
+            "step_slack": 0.02,
+            "reasons": [
+              "insufficient_width"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  {
+    "environment": "mathematical_archive",
+    "agent": {
+      "name": "compact_robot",
+      "radius": 0.2,
+      "height": 0.5,
+      "max_step": 0.05,
+      "margin": 0.05,
+      "required_width": 0.5,
+      "required_height": 0.55
+    },
+    "analysis": {
+      "agent": "compact_robot",
+      "entrance": "entrance",
+      "total_rooms": 9,
+      "admissible_rooms": 9,
+      "admissible_connections": 8,
+      "rejected_connections": 0,
+      "components": 1,
+      "component_members": [
+        [
+          "abstract_algebra",
+          "algebra",
+          "curvature",
+          "differential_geometry",
+          "entrance",
+          "geometry",
+          "linear_algebra",
+          "manifolds",
+          "topology"
+        ]
+      ],
+      "cycle_rank": 0,
+      "reachable_rooms": [
+        "abstract_algebra",
+        "algebra",
+        "curvature",
+        "differential_geometry",
+        "entrance",
+        "geometry",
+        "linear_algebra",
+        "manifolds",
+        "topology"
+      ],
+      "reachable_count": 9,
+      "accessibility_ratio": 1.0,
+      "inaccessible_rooms": [],
+      "articulation_points": [
+        "algebra",
+        "differential_geometry",
+        "entrance",
+        "geometry",
+        "topology"
+      ],
+      "bridges": [
+        [
+          "abstract_algebra",
+          "algebra"
+        ],
+        [
+          "algebra",
+          "entrance"
+        ],
+        [
+          "algebra",
+          "linear_algebra"
+        ],
+        [
+          "curvature",
+          "differential_geometry"
+        ],
+        [
+          "differential_geometry",
+          "geometry"
+        ],
+        [
+          "entrance",
+          "geometry"
+        ],
+        [
+          "geometry",
+          "topology"
+        ],
+        [
+          "manifolds",
+          "topology"
+        ]
+      ],
+      "degrees": {
+        "abstract_algebra": 1,
+        "algebra": 3,
+        "curvature": 1,
+        "differential_geometry": 2,
+        "entrance": 2,
+        "geometry": 3,
+        "linear_algebra": 1,
+        "manifolds": 1,
+        "topology": 2
+      },
+      "dead_ends": [
+        "abstract_algebra",
+        "curvature",
+        "linear_algebra",
+        "manifolds"
+      ],
+      "isolated_rooms": [],
+      "bottlenecks": [
+        {
+          "source": "algebra",
+          "destination": "abstract_algebra",
+          "width_slack": 0.7,
+          "height_slack": 1.6500000000000001
+        },
+        {
+          "source": "algebra",
+          "destination": "linear_algebra",
+          "width_slack": 0.7,
+          "height_slack": 1.6500000000000001
+        },
+        {
+          "source": "differential_geometry",
+          "destination": "curvature",
+          "width_slack": 0.7,
+          "height_slack": 1.6500000000000001
+        },
+        {
+          "source": "entrance",
+          "destination": "algebra",
+          "width_slack": 0.7,
+          "height_slack": 1.6500000000000001
+        },
+        {
+          "source": "entrance",
+          "destination": "geometry",
+          "width_slack": 0.7,
+          "height_slack": 1.6500000000000001
+        },
+        {
+          "source": "geometry",
+          "destination": "differential_geometry",
+          "width_slack": 0.7,
+          "height_slack": 1.6500000000000001
+        },
+        {
+          "source": "geometry",
+          "destination": "topology",
+          "width_slack": 0.7,
+          "height_slack": 1.6500000000000001
+        },
+        {
+          "source": "topology",
+          "destination": "manifolds",
+          "width_slack": 0.7,
+          "height_slack": 1.6500000000000001
+        }
+      ]
+    },
+    "primary_path": {
+      "rooms": [
+        "entrance",
+        "geometry",
+        "differential_geometry",
+        "curvature"
+      ],
+      "distance": 31.2,
+      "connections": 3,
+      "minimum_width": 1.2,
+      "minimum_height": 2.2,
+      "maximum_step": 0.0
+    },
+    "alternative_path": null,
+    "graph_seconds": 0.00013977399794384837,
+    "analysis_seconds": 0.00017825400573201478,
+    "path_seconds": 7.211300544440746e-05,
+    "total_seconds": 0.0003901410091202706,
+    "graph": {
+      "agent": {
+        "name": "compact_robot",
+        "radius": 0.2,
+        "height": 0.5,
+        "max_step": 0.05,
+        "margin": 0.05,
+        "required_width": 0.5,
+        "required_height": 0.55
+      },
+      "nodes": {
+        "abstract_algebra": {
+          "position": [
+            0.0,
+            20.8,
+            0.0
+          ],
+          "clearance": {
+            "admissible": true,
+            "width": 6.0,
+            "height": 3.0,
+            "step": 0.0,
+            "width_slack": 5.5,
+            "height_slack": 2.45,
+            "step_slack": 0.05,
+            "reasons": []
+          }
+        },
+        "algebra": {
+          "position": [
+            0.0,
+            10.4,
+            0.0
+          ],
+          "clearance": {
+            "admissible": true,
+            "width": 6.0,
+            "height": 3.0,
+            "step": 0.0,
+            "width_slack": 5.5,
+            "height_slack": 2.45,
+            "step_slack": 0.05,
+            "reasons": []
+          }
+        },
+        "curvature": {
+          "position": [
+            -2.9391523179536475e-15,
+            -31.2,
+            0.0
+          ],
+          "clearance": {
+            "admissible": true,
+            "width": 6.0,
+            "height": 3.0,
+            "step": 0.0,
+            "width_slack": 5.5,
+            "height_slack": 2.45,
+            "step_slack": 0.05,
+            "reasons": []
+          }
+        },
+        "differential_geometry": {
+          "position": [
+            -1.6655196468404002e-15,
+            -20.8,
+            0.0
+          ],
+          "clearance": {
+            "admissible": true,
+            "width": 6.0,
+            "height": 3.0,
+            "step": 0.0,
+            "width_slack": 5.5,
+            "height_slack": 2.45,
+            "step_slack": 0.05,
+            "reasons": []
+          }
+        },
+        "entrance": {
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "clearance": {
+            "admissible": true,
+            "width": 6.0,
+            "height": 3.0,
+            "step": 0.0,
+            "width_slack": 5.5,
+            "height_slack": 2.45,
+            "step_slack": 0.05,
+            "reasons": []
+          }
+        },
+        "geometry": {
+          "position": [
+            -3.9188697572715305e-16,
+            -10.4,
+            0.0
+          ],
+          "clearance": {
+            "admissible": true,
+            "width": 6.0,
+            "height": 3.0,
+            "step": 0.0,
+            "width_slack": 5.5,
+            "height_slack": 2.45,
+            "step_slack": 0.05,
+            "reasons": []
+          }
+        },
+        "linear_algebra": {
+          "position": [
+            10.4,
+            10.4,
+            0.0
+          ],
+          "clearance": {
+            "admissible": true,
+            "width": 6.0,
+            "height": 3.0,
+            "step": 0.0,
+            "width_slack": 5.5,
+            "height_slack": 2.45,
+            "step_slack": 0.05,
+            "reasons": []
+          }
+        },
+        "manifolds": {
+          "position": [
+            -20.8,
+            -10.399999999999993,
+            0.0
+          ],
+          "clearance": {
+            "admissible": true,
+            "width": 6.0,
+            "height": 3.0,
+            "step": 0.0,
+            "width_slack": 5.5,
+            "height_slack": 2.45,
+            "step_slack": 0.05,
+            "reasons": []
+          }
+        },
+        "topology": {
+          "position": [
+            -10.400000000000002,
+            -10.399999999999999,
+            0.0
+          ],
+          "clearance": {
+            "admissible": true,
+            "width": 6.0,
+            "height": 3.0,
+            "step": 0.0,
+            "width_slack": 5.5,
+            "height_slack": 2.45,
+            "step_slack": 0.05,
+            "reasons": []
+          }
+        }
+      },
+      "edges": [
+        {
+          "source": "entrance",
+          "destination": "algebra",
+          "distance": 10.4,
+          "corridor": "corridor_0001",
+          "clearance": {
+            "admissible": true,
+            "width": 1.2,
+            "height": 2.2,
+            "step": 0.0,
+            "width_slack": 0.7,
+            "height_slack": 1.6500000000000001,
+            "step_slack": 0.05,
+            "reasons": []
+          }
+        },
+        {
+          "source": "entrance",
+          "destination": "geometry",
+          "distance": 10.4,
+          "corridor": "corridor_0002",
+          "clearance": {
+            "admissible": true,
+            "width": 1.2,
+            "height": 2.2,
+            "step": 0.0,
+            "width_slack": 0.7,
+            "height_slack": 1.6500000000000001,
+            "step_slack": 0.05,
+            "reasons": []
+          }
+        },
+        {
+          "source": "algebra",
+          "destination": "abstract_algebra",
+          "distance": 10.4,
+          "corridor": "corridor_0003",
+          "clearance": {
+            "admissible": true,
+            "width": 1.2,
+            "height": 2.2,
+            "step": 0.0,
+            "width_slack": 0.7,
+            "height_slack": 1.6500000000000001,
+            "step_slack": 0.05,
+            "reasons": []
+          }
+        },
+        {
+          "source": "algebra",
+          "destination": "linear_algebra",
+          "distance": 10.4,
+          "corridor": "corridor_0004",
+          "clearance": {
+            "admissible": true,
+            "width": 1.2,
+            "height": 2.2,
+            "step": 0.0,
+            "width_slack": 0.7,
+            "height_slack": 1.6500000000000001,
+            "step_slack": 0.05,
+            "reasons": []
+          }
+        },
+        {
+          "source": "geometry",
+          "destination": "differential_geometry",
+          "distance": 10.4,
+          "corridor": "corridor_0005",
+          "clearance": {
+            "admissible": true,
+            "width": 1.2,
+            "height": 2.2,
+            "step": 0.0,
+            "width_slack": 0.7,
+            "height_slack": 1.6500000000000001,
+            "step_slack": 0.05,
+            "reasons": []
+          }
+        },
+        {
+          "source": "geometry",
+          "destination": "topology",
+          "distance": 10.4,
+          "corridor": "corridor_0006",
+          "clearance": {
+            "admissible": true,
+            "width": 1.2,
+            "height": 2.2,
+            "step": 0.0,
+            "width_slack": 0.7,
+            "height_slack": 1.6500000000000001,
+            "step_slack": 0.05,
+            "reasons": []
+          }
+        },
+        {
+          "source": "differential_geometry",
+          "destination": "curvature",
+          "distance": 10.399999999999999,
+          "corridor": "corridor_0007",
+          "clearance": {
+            "admissible": true,
+            "width": 1.2,
+            "height": 2.2,
+            "step": 0.0,
+            "width_slack": 0.7,
+            "height_slack": 1.6500000000000001,
+            "step_slack": 0.05,
+            "reasons": []
+          }
+        },
+        {
+          "source": "topology",
+          "destination": "manifolds",
+          "distance": 10.399999999999999,
+          "corridor": "corridor_0008",
+          "clearance": {
+            "admissible": true,
+            "width": 1.2,
+            "height": 2.2,
+            "step": 0.0,
+            "width_slack": 0.7,
+            "height_slack": 1.6500000000000001,
+            "step_slack": 0.05,
+            "reasons": []
+          }
+        }
+      ],
+      "rejected": []
+    }
+  },
+  {
+    "environment": "mathematical_archive",
+    "agent": {
+      "name": "tall_occupant",
+      "radius": 0.3,
+      "height": 2.3,
+      "max_step": 0.2,
+      "margin": 0.05,
+      "required_width": 0.7,
+      "required_height": 2.3499999999999996
+    },
+    "analysis": {
+      "agent": "tall_occupant",
+      "entrance": "entrance",
+      "total_rooms": 9,
+      "admissible_rooms": 9,
+      "admissible_connections": 0,
+      "rejected_connections": 8,
+      "components": 9,
+      "component_members": [
+        [
+          "abstract_algebra"
+        ],
+        [
+          "algebra"
+        ],
+        [
+          "curvature"
+        ],
+        [
+          "differential_geometry"
+        ],
+        [
+          "entrance"
+        ],
+        [
+          "geometry"
+        ],
+        [
+          "linear_algebra"
+        ],
+        [
+          "manifolds"
+        ],
+        [
+          "topology"
+        ]
+      ],
+      "cycle_rank": 0,
+      "reachable_rooms": [
+        "entrance"
+      ],
+      "reachable_count": 1,
+      "accessibility_ratio": 0.1111111111111111,
+      "inaccessible_rooms": [
+        "abstract_algebra",
+        "algebra",
+        "curvature",
+        "differential_geometry",
+        "geometry",
+        "linear_algebra",
+        "manifolds",
+        "topology"
+      ],
+      "articulation_points": [],
+      "bridges": [],
+      "degrees": {
+        "abstract_algebra": 0,
+        "algebra": 0,
+        "curvature": 0,
+        "differential_geometry": 0,
+        "entrance": 0,
+        "geometry": 0,
+        "linear_algebra": 0,
+        "manifolds": 0,
+        "topology": 0
+      },
+      "dead_ends": [],
+      "isolated_rooms": [
+        "abstract_algebra",
+        "algebra",
+        "curvature",
+        "differential_geometry",
+        "entrance",
+        "geometry",
+        "linear_algebra",
+        "manifolds",
+        "topology"
+      ],
+      "bottlenecks": []
+    },
+    "primary_path": null,
+    "alternative_path": null,
+    "graph_seconds": 0.00011098899994976819,
+    "analysis_seconds": 9.802900603972375e-05,
+    "path_seconds": 4.254005034454167e-06,
+    "total_seconds": 0.0002132720110239461,
+    "graph": {
+      "agent": {
+        "name": "tall_occupant",
+        "radius": 0.3,
+        "height": 2.3,
+        "max_step": 0.2,
+        "margin": 0.05,
+        "required_width": 0.7,
+        "required_height": 2.3499999999999996
+      },
+      "nodes": {
+        "abstract_algebra": {
+          "position": [
+            0.0,
+            20.8,
+            0.0
+          ],
+          "clearance": {
+            "admissible": true,
+            "width": 6.0,
+            "height": 3.0,
+            "step": 0.0,
+            "width_slack": 5.3,
+            "height_slack": 0.6500000000000004,
+            "step_slack": 0.2,
+            "reasons": []
+          }
+        },
+        "algebra": {
+          "position": [
+            0.0,
+            10.4,
+            0.0
+          ],
+          "clearance": {
+            "admissible": true,
+            "width": 6.0,
+            "height": 3.0,
+            "step": 0.0,
+            "width_slack": 5.3,
+            "height_slack": 0.6500000000000004,
+            "step_slack": 0.2,
+            "reasons": []
+          }
+        },
+        "curvature": {
+          "position": [
+            -2.9391523179536475e-15,
+            -31.2,
+            0.0
+          ],
+          "clearance": {
+            "admissible": true,
+            "width": 6.0,
+            "height": 3.0,
+            "step": 0.0,
+            "width_slack": 5.3,
+            "height_slack": 0.6500000000000004,
+            "step_slack": 0.2,
+            "reasons": []
+          }
+        },
+        "differential_geometry": {
+          "position": [
+            -1.6655196468404002e-15,
+            -20.8,
+            0.0
+          ],
+          "clearance": {
+            "admissible": true,
+            "width": 6.0,
+            "height": 3.0,
+            "step": 0.0,
+            "width_slack": 5.3,
+            "height_slack": 0.6500000000000004,
+            "step_slack": 0.2,
+            "reasons": []
+          }
+        },
+        "entrance": {
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "clearance": {
+            "admissible": true,
+            "width": 6.0,
+            "height": 3.0,
+            "step": 0.0,
+            "width_slack": 5.3,
+            "height_slack": 0.6500000000000004,
+            "step_slack": 0.2,
+            "reasons": []
+          }
+        },
+        "geometry": {
+          "position": [
+            -3.9188697572715305e-16,
+            -10.4,
+            0.0
+          ],
+          "clearance": {
+            "admissible": true,
+            "width": 6.0,
+            "height": 3.0,
+            "step": 0.0,
+            "width_slack": 5.3,
+            "height_slack": 0.6500000000000004,
+            "step_slack": 0.2,
+            "reasons": []
+          }
+        },
+        "linear_algebra": {
+          "position": [
+            10.4,
+            10.4,
+            0.0
+          ],
+          "clearance": {
+            "admissible": true,
+            "width": 6.0,
+            "height": 3.0,
+            "step": 0.0,
+            "width_slack": 5.3,
+            "height_slack": 0.6500000000000004,
+            "step_slack": 0.2,
+            "reasons": []
+          }
+        },
+        "manifolds": {
+          "position": [
+            -20.8,
+            -10.399999999999993,
+            0.0
+          ],
+          "clearance": {
+            "admissible": true,
+            "width": 6.0,
+            "height": 3.0,
+            "step": 0.0,
+            "width_slack": 5.3,
+            "height_slack": 0.6500000000000004,
+            "step_slack": 0.2,
+            "reasons": []
+          }
+        },
+        "topology": {
+          "position": [
+            -10.400000000000002,
+            -10.399999999999999,
+            0.0
+          ],
+          "clearance": {
+            "admissible": true,
+            "width": 6.0,
+            "height": 3.0,
+            "step": 0.0,
+            "width_slack": 5.3,
+            "height_slack": 0.6500000000000004,
+            "step_slack": 0.2,
+            "reasons": []
+          }
+        }
+      },
+      "edges": [],
+      "rejected": [
+        {
+          "source": "entrance",
+          "destination": "algebra",
+          "corridor": "corridor_0001",
+          "clearance": {
+            "admissible": false,
+            "width": 1.2,
+            "height": 2.2,
+            "step": 0.0,
+            "width_slack": 0.5,
+            "height_slack": -0.14999999999999947,
+            "step_slack": 0.2,
+            "reasons": [
+              "insufficient_height"
+            ]
+          }
+        },
+        {
+          "source": "entrance",
+          "destination": "geometry",
+          "corridor": "corridor_0002",
+          "clearance": {
+            "admissible": false,
+            "width": 1.2,
+            "height": 2.2,
+            "step": 0.0,
+            "width_slack": 0.5,
+            "height_slack": -0.14999999999999947,
+            "step_slack": 0.2,
+            "reasons": [
+              "insufficient_height"
+            ]
+          }
+        },
+        {
+          "source": "algebra",
+          "destination": "abstract_algebra",
+          "corridor": "corridor_0003",
+          "clearance": {
+            "admissible": false,
+            "width": 1.2,
+            "height": 2.2,
+            "step": 0.0,
+            "width_slack": 0.5,
+            "height_slack": -0.14999999999999947,
+            "step_slack": 0.2,
+            "reasons": [
+              "insufficient_height"
+            ]
+          }
+        },
+        {
+          "source": "algebra",
+          "destination": "linear_algebra",
+          "corridor": "corridor_0004",
+          "clearance": {
+            "admissible": false,
+            "width": 1.2,
+            "height": 2.2,
+            "step": 0.0,
+            "width_slack": 0.5,
+            "height_slack": -0.14999999999999947,
+            "step_slack": 0.2,
+            "reasons": [
+              "insufficient_height"
+            ]
+          }
+        },
+        {
+          "source": "geometry",
+          "destination": "differential_geometry",
+          "corridor": "corridor_0005",
+          "clearance": {
+            "admissible": false,
+            "width": 1.2,
+            "height": 2.2,
+            "step": 0.0,
+            "width_slack": 0.5,
+            "height_slack": -0.14999999999999947,
+            "step_slack": 0.2,
+            "reasons": [
+              "insufficient_height"
+            ]
+          }
+        },
+        {
+          "source": "geometry",
+          "destination": "topology",
+          "corridor": "corridor_0006",
+          "clearance": {
+            "admissible": false,
+            "width": 1.2,
+            "height": 2.2,
+            "step": 0.0,
+            "width_slack": 0.5,
+            "height_slack": -0.14999999999999947,
+            "step_slack": 0.2,
+            "reasons": [
+              "insufficient_height"
+            ]
+          }
+        },
+        {
+          "source": "differential_geometry",
+          "destination": "curvature",
+          "corridor": "corridor_0007",
+          "clearance": {
+            "admissible": false,
+            "width": 1.2,
+            "height": 2.2,
+            "step": 0.0,
+            "width_slack": 0.5,
+            "height_slack": -0.14999999999999947,
+            "step_slack": 0.2,
+            "reasons": [
+              "insufficient_height"
+            ]
+          }
+        },
+        {
+          "source": "topology",
+          "destination": "manifolds",
+          "corridor": "corridor_0008",
+          "clearance": {
+            "admissible": false,
+            "width": 1.2,
+            "height": 2.2,
+            "step": 0.0,
+            "width_slack": 0.5,
+            "height_slack": -0.14999999999999947,
+            "step_slack": 0.2,
+            "reasons": [
+              "insufficient_height"
+            ]
+          }
+        }
+      ]
+    }
+  }
+]

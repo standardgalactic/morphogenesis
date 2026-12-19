@@ -1,0 +1,1054 @@
+[
+  {
+    "environment": "disciplinary_library",
+    "agent": {
+      "name": "pedestrian",
+      "radius": 0.3,
+      "height": 1.8,
+      "max_step": 0.2,
+      "margin": 0.05,
+      "required_width": 0.7,
+      "required_height": 1.85
+    },
+    "analysis": {
+      "agent": "pedestrian",
+      "entrance": "entrance",
+      "total_rooms": 5,
+      "admissible_rooms": 5,
+      "admissible_connections": 4,
+      "rejected_connections": 0,
+      "components": 1,
+      "component_members": [
+        [
+          "computation",
+          "entrance",
+          "mathematics",
+          "philosophy",
+          "physics"
+        ]
+      ],
+      "cycle_rank": 0,
+      "reachable_rooms": [
+        "computation",
+        "entrance",
+        "mathematics",
+        "philosophy",
+        "physics"
+      ],
+      "reachable_count": 5,
+      "accessibility_ratio": 1.0,
+      "inaccessible_rooms": [],
+      "articulation_points": [
+        "entrance"
+      ],
+      "bridges": [
+        [
+          "computation",
+          "entrance"
+        ],
+        [
+          "entrance",
+          "mathematics"
+        ],
+        [
+          "entrance",
+          "philosophy"
+        ],
+        [
+          "entrance",
+          "physics"
+        ]
+      ],
+      "degrees": {
+        "computation": 1,
+        "entrance": 4,
+        "mathematics": 1,
+        "philosophy": 1,
+        "physics": 1
+      },
+      "dead_ends": [
+        "computation",
+        "mathematics",
+        "philosophy",
+        "physics"
+      ],
+      "isolated_rooms": [],
+      "bottlenecks": [
+        {
+          "source": "entrance",
+          "destination": "computation",
+          "width_slack": 0.5,
+          "height_slack": 0.3500000000000001
+        },
+        {
+          "source": "entrance",
+          "destination": "mathematics",
+          "width_slack": 0.5,
+          "height_slack": 0.3500000000000001
+        },
+        {
+          "source": "entrance",
+          "destination": "philosophy",
+          "width_slack": 0.5,
+          "height_slack": 0.3500000000000001
+        },
+        {
+          "source": "entrance",
+          "destination": "physics",
+          "width_slack": 0.5,
+          "height_slack": 0.3500000000000001
+        }
+      ]
+    },
+    "primary_path": {
+      "rooms": [
+        "entrance",
+        "physics"
+      ],
+      "distance": 13.399999999999999,
+      "connections": 1,
+      "minimum_width": 1.2,
+      "minimum_height": 2.2,
+      "maximum_step": 0.0
+    },
+    "alternative_path": null,
+    "graph_seconds": 7.0827009039931e-05,
+    "analysis_seconds": 0.00010050299169961363,
+    "path_seconds": 4.134800110477954e-05,
+    "total_seconds": 0.00021267800184432417,
+    "graph": {
+      "agent": {
+        "name": "pedestrian",
+        "radius": 0.3,
+        "height": 1.8,
+        "max_step": 0.2,
+        "margin": 0.05,
+        "required_width": 0.7,
+        "required_height": 1.85
+      },
+      "nodes": {
+        "computation": {
+          "position": [
+            0.0,
+            13.399999999999999,
+            0.0
+          ],
+          "clearance": {
+            "admissible": true,
+            "width": 6.0,
+            "height": 3.0,
+            "step": 0.0,
+            "width_slack": 5.3,
+            "height_slack": 1.15,
+            "step_slack": 0.2,
+            "reasons": []
+          }
+        },
+        "entrance": {
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "clearance": {
+            "admissible": true,
+            "width": 10,
+            "height": 3.0,
+            "step": 0.0,
+            "width_slack": 9.3,
+            "height_slack": 1.15,
+            "step_slack": 0.2,
+            "reasons": []
+          }
+        },
+        "mathematics": {
+          "position": [
+            -3.9188697572715305e-16,
+            -13.399999999999999,
+            0.0
+          ],
+          "clearance": {
+            "admissible": true,
+            "width": 6.0,
+            "height": 3.0,
+            "step": 0.0,
+            "width_slack": 5.3,
+            "height_slack": 1.15,
+            "step_slack": 0.2,
+            "reasons": []
+          }
+        },
+        "philosophy": {
+          "position": [
+            13.399999999999999,
+            1.9594348786357652e-16,
+            0.0
+          ],
+          "clearance": {
+            "admissible": true,
+            "width": 6.0,
+            "height": 3.0,
+            "step": 0.0,
+            "width_slack": 5.3,
+            "height_slack": 1.15,
+            "step_slack": 0.2,
+            "reasons": []
+          }
+        },
+        "physics": {
+          "position": [
+            -13.399999999999999,
+            1.9594348786357652e-16,
+            0.0
+          ],
+          "clearance": {
+            "admissible": true,
+            "width": 6.0,
+            "height": 3.0,
+            "step": 0.0,
+            "width_slack": 5.3,
+            "height_slack": 1.15,
+            "step_slack": 0.2,
+            "reasons": []
+          }
+        }
+      },
+      "edges": [
+        {
+          "source": "entrance",
+          "destination": "computation",
+          "distance": 13.399999999999999,
+          "corridor": "corridor_0001",
+          "clearance": {
+            "admissible": true,
+            "width": 1.2,
+            "height": 2.2,
+            "step": 0.0,
+            "width_slack": 0.5,
+            "height_slack": 0.3500000000000001,
+            "step_slack": 0.2,
+            "reasons": []
+          }
+        },
+        {
+          "source": "entrance",
+          "destination": "mathematics",
+          "distance": 13.399999999999999,
+          "corridor": "corridor_0002",
+          "clearance": {
+            "admissible": true,
+            "width": 1.2,
+            "height": 2.2,
+            "step": 0.0,
+            "width_slack": 0.5,
+            "height_slack": 0.3500000000000001,
+            "step_slack": 0.2,
+            "reasons": []
+          }
+        },
+        {
+          "source": "entrance",
+          "destination": "philosophy",
+          "distance": 13.399999999999999,
+          "corridor": "corridor_0003",
+          "clearance": {
+            "admissible": true,
+            "width": 1.2,
+            "height": 2.2,
+            "step": 0.0,
+            "width_slack": 0.5,
+            "height_slack": 0.3500000000000001,
+            "step_slack": 0.2,
+            "reasons": []
+          }
+        },
+        {
+          "source": "entrance",
+          "destination": "physics",
+          "distance": 13.399999999999999,
+          "corridor": "corridor_0004",
+          "clearance": {
+            "admissible": true,
+            "width": 1.2,
+            "height": 2.2,
+            "step": 0.0,
+            "width_slack": 0.5,
+            "height_slack": 0.3500000000000001,
+            "step_slack": 0.2,
+            "reasons": []
+          }
+        }
+      ],
+      "rejected": []
+    }
+  },
+  {
+    "environment": "disciplinary_library",
+    "agent": {
+      "name": "wide_occupant",
+      "radius": 0.6,
+      "height": 1.5,
+      "max_step": 0.02,
+      "margin": 0.05,
+      "required_width": 1.3,
+      "required_height": 1.55
+    },
+    "analysis": {
+      "agent": "wide_occupant",
+      "entrance": "entrance",
+      "total_rooms": 5,
+      "admissible_rooms": 5,
+      "admissible_connections": 0,
+      "rejected_connections": 4,
+      "components": 5,
+      "component_members": [
+        [
+          "computation"
+        ],
+        [
+          "entrance"
+        ],
+        [
+          "mathematics"
+        ],
+        [
+          "philosophy"
+        ],
+        [
+          "physics"
+        ]
+      ],
+      "cycle_rank": 0,
+      "reachable_rooms": [
+        "entrance"
+      ],
+      "reachable_count": 1,
+      "accessibility_ratio": 0.2,
+      "inaccessible_rooms": [
+        "computation",
+        "mathematics",
+        "philosophy",
+        "physics"
+      ],
+      "articulation_points": [],
+      "bridges": [],
+      "degrees": {
+        "computation": 0,
+        "entrance": 0,
+        "mathematics": 0,
+        "philosophy": 0,
+        "physics": 0
+      },
+      "dead_ends": [],
+      "isolated_rooms": [
+        "computation",
+        "entrance",
+        "mathematics",
+        "philosophy",
+        "physics"
+      ],
+      "bottlenecks": []
+    },
+    "primary_path": null,
+    "alternative_path": null,
+    "graph_seconds": 6.360499537549913e-05,
+    "analysis_seconds": 7.280599675141275e-05,
+    "path_seconds": 3.85800376534462e-06,
+    "total_seconds": 0.0001402689958922565,
+    "graph": {
+      "agent": {
+        "name": "wide_occupant",
+        "radius": 0.6,
+        "height": 1.5,
+        "max_step": 0.02,
+        "margin": 0.05,
+        "required_width": 1.3,
+        "required_height": 1.55
+      },
+      "nodes": {
+        "computation": {
+          "position": [
+            0.0,
+            13.399999999999999,
+            0.0
+          ],
+          "clearance": {
+            "admissible": true,
+            "width": 6.0,
+            "height": 3.0,
+            "step": 0.0,
+            "width_slack": 4.7,
+            "height_slack": 1.45,
+            "step_slack": 0.02,
+            "reasons": []
+          }
+        },
+        "entrance": {
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "clearance": {
+            "admissible": true,
+            "width": 10,
+            "height": 3.0,
+            "step": 0.0,
+            "width_slack": 8.7,
+            "height_slack": 1.45,
+            "step_slack": 0.02,
+            "reasons": []
+          }
+        },
+        "mathematics": {
+          "position": [
+            -3.9188697572715305e-16,
+            -13.399999999999999,
+            0.0
+          ],
+          "clearance": {
+            "admissible": true,
+            "width": 6.0,
+            "height": 3.0,
+            "step": 0.0,
+            "width_slack": 4.7,
+            "height_slack": 1.45,
+            "step_slack": 0.02,
+            "reasons": []
+          }
+        },
+        "philosophy": {
+          "position": [
+            13.399999999999999,
+            1.9594348786357652e-16,
+            0.0
+          ],
+          "clearance": {
+            "admissible": true,
+            "width": 6.0,
+            "height": 3.0,
+            "step": 0.0,
+            "width_slack": 4.7,
+            "height_slack": 1.45,
+            "step_slack": 0.02,
+            "reasons": []
+          }
+        },
+        "physics": {
+          "position": [
+            -13.399999999999999,
+            1.9594348786357652e-16,
+            0.0
+          ],
+          "clearance": {
+            "admissible": true,
+            "width": 6.0,
+            "height": 3.0,
+            "step": 0.0,
+            "width_slack": 4.7,
+            "height_slack": 1.45,
+            "step_slack": 0.02,
+            "reasons": []
+          }
+        }
+      },
+      "edges": [],
+      "rejected": [
+        {
+          "source": "entrance",
+          "destination": "computation",
+          "corridor": "corridor_0001",
+          "clearance": {
+            "admissible": false,
+            "width": 1.2,
+            "height": 2.2,
+            "step": 0.0,
+            "width_slack": -0.10000000000000009,
+            "height_slack": 0.6500000000000001,
+            "step_slack": 0.02,
+            "reasons": [
+              "insufficient_width"
+            ]
+          }
+        },
+        {
+          "source": "entrance",
+          "destination": "mathematics",
+          "corridor": "corridor_0002",
+          "clearance": {
+            "admissible": false,
+            "width": 1.2,
+            "height": 2.2,
+            "step": 0.0,
+            "width_slack": -0.10000000000000009,
+            "height_slack": 0.6500000000000001,
+            "step_slack": 0.02,
+            "reasons": [
+              "insufficient_width"
+            ]
+          }
+        },
+        {
+          "source": "entrance",
+          "destination": "philosophy",
+          "corridor": "corridor_0003",
+          "clearance": {
+            "admissible": false,
+            "width": 1.2,
+            "height": 2.2,
+            "step": 0.0,
+            "width_slack": -0.10000000000000009,
+            "height_slack": 0.6500000000000001,
+            "step_slack": 0.02,
+            "reasons": [
+              "insufficient_width"
+            ]
+          }
+        },
+        {
+          "source": "entrance",
+          "destination": "physics",
+          "corridor": "corridor_0004",
+          "clearance": {
+            "admissible": false,
+            "width": 1.2,
+            "height": 2.2,
+            "step": 0.0,
+            "width_slack": -0.10000000000000009,
+            "height_slack": 0.6500000000000001,
+            "step_slack": 0.02,
+            "reasons": [
+              "insufficient_width"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  {
+    "environment": "disciplinary_library",
+    "agent": {
+      "name": "compact_robot",
+      "radius": 0.2,
+      "height": 0.5,
+      "max_step": 0.05,
+      "margin": 0.05,
+      "required_width": 0.5,
+      "required_height": 0.55
+    },
+    "analysis": {
+      "agent": "compact_robot",
+      "entrance": "entrance",
+      "total_rooms": 5,
+      "admissible_rooms": 5,
+      "admissible_connections": 4,
+      "rejected_connections": 0,
+      "components": 1,
+      "component_members": [
+        [
+          "computation",
+          "entrance",
+          "mathematics",
+          "philosophy",
+          "physics"
+        ]
+      ],
+      "cycle_rank": 0,
+      "reachable_rooms": [
+        "computation",
+        "entrance",
+        "mathematics",
+        "philosophy",
+        "physics"
+      ],
+      "reachable_count": 5,
+      "accessibility_ratio": 1.0,
+      "inaccessible_rooms": [],
+      "articulation_points": [
+        "entrance"
+      ],
+      "bridges": [
+        [
+          "computation",
+          "entrance"
+        ],
+        [
+          "entrance",
+          "mathematics"
+        ],
+        [
+          "entrance",
+          "philosophy"
+        ],
+        [
+          "entrance",
+          "physics"
+        ]
+      ],
+      "degrees": {
+        "computation": 1,
+        "entrance": 4,
+        "mathematics": 1,
+        "philosophy": 1,
+        "physics": 1
+      },
+      "dead_ends": [
+        "computation",
+        "mathematics",
+        "philosophy",
+        "physics"
+      ],
+      "isolated_rooms": [],
+      "bottlenecks": [
+        {
+          "source": "entrance",
+          "destination": "computation",
+          "width_slack": 0.7,
+          "height_slack": 1.6500000000000001
+        },
+        {
+          "source": "entrance",
+          "destination": "mathematics",
+          "width_slack": 0.7,
+          "height_slack": 1.6500000000000001
+        },
+        {
+          "source": "entrance",
+          "destination": "philosophy",
+          "width_slack": 0.7,
+          "height_slack": 1.6500000000000001
+        },
+        {
+          "source": "entrance",
+          "destination": "physics",
+          "width_slack": 0.7,
+          "height_slack": 1.6500000000000001
+        }
+      ]
+    },
+    "primary_path": {
+      "rooms": [
+        "entrance",
+        "physics"
+      ],
+      "distance": 13.399999999999999,
+      "connections": 1,
+      "minimum_width": 1.2,
+      "minimum_height": 2.2,
+      "maximum_step": 0.0
+    },
+    "alternative_path": null,
+    "graph_seconds": 7.033199653960764e-05,
+    "analysis_seconds": 0.00011108799662906677,
+    "path_seconds": 3.4721000702120364e-05,
+    "total_seconds": 0.00021614099387079477,
+    "graph": {
+      "agent": {
+        "name": "compact_robot",
+        "radius": 0.2,
+        "height": 0.5,
+        "max_step": 0.05,
+        "margin": 0.05,
+        "required_width": 0.5,
+        "required_height": 0.55
+      },
+      "nodes": {
+        "computation": {
+          "position": [
+            0.0,
+            13.399999999999999,
+            0.0
+          ],
+          "clearance": {
+            "admissible": true,
+            "width": 6.0,
+            "height": 3.0,
+            "step": 0.0,
+            "width_slack": 5.5,
+            "height_slack": 2.45,
+            "step_slack": 0.05,
+            "reasons": []
+          }
+        },
+        "entrance": {
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "clearance": {
+            "admissible": true,
+            "width": 10,
+            "height": 3.0,
+            "step": 0.0,
+            "width_slack": 9.5,
+            "height_slack": 2.45,
+            "step_slack": 0.05,
+            "reasons": []
+          }
+        },
+        "mathematics": {
+          "position": [
+            -3.9188697572715305e-16,
+            -13.399999999999999,
+            0.0
+          ],
+          "clearance": {
+            "admissible": true,
+            "width": 6.0,
+            "height": 3.0,
+            "step": 0.0,
+            "width_slack": 5.5,
+            "height_slack": 2.45,
+            "step_slack": 0.05,
+            "reasons": []
+          }
+        },
+        "philosophy": {
+          "position": [
+            13.399999999999999,
+            1.9594348786357652e-16,
+            0.0
+          ],
+          "clearance": {
+            "admissible": true,
+            "width": 6.0,
+            "height": 3.0,
+            "step": 0.0,
+            "width_slack": 5.5,
+            "height_slack": 2.45,
+            "step_slack": 0.05,
+            "reasons": []
+          }
+        },
+        "physics": {
+          "position": [
+            -13.399999999999999,
+            1.9594348786357652e-16,
+            0.0
+          ],
+          "clearance": {
+            "admissible": true,
+            "width": 6.0,
+            "height": 3.0,
+            "step": 0.0,
+            "width_slack": 5.5,
+            "height_slack": 2.45,
+            "step_slack": 0.05,
+            "reasons": []
+          }
+        }
+      },
+      "edges": [
+        {
+          "source": "entrance",
+          "destination": "computation",
+          "distance": 13.399999999999999,
+          "corridor": "corridor_0001",
+          "clearance": {
+            "admissible": true,
+            "width": 1.2,
+            "height": 2.2,
+            "step": 0.0,
+            "width_slack": 0.7,
+            "height_slack": 1.6500000000000001,
+            "step_slack": 0.05,
+            "reasons": []
+          }
+        },
+        {
+          "source": "entrance",
+          "destination": "mathematics",
+          "distance": 13.399999999999999,
+          "corridor": "corridor_0002",
+          "clearance": {
+            "admissible": true,
+            "width": 1.2,
+            "height": 2.2,
+            "step": 0.0,
+            "width_slack": 0.7,
+            "height_slack": 1.6500000000000001,
+            "step_slack": 0.05,
+            "reasons": []
+          }
+        },
+        {
+          "source": "entrance",
+          "destination": "philosophy",
+          "distance": 13.399999999999999,
+          "corridor": "corridor_0003",
+          "clearance": {
+            "admissible": true,
+            "width": 1.2,
+            "height": 2.2,
+            "step": 0.0,
+            "width_slack": 0.7,
+            "height_slack": 1.6500000000000001,
+            "step_slack": 0.05,
+            "reasons": []
+          }
+        },
+        {
+          "source": "entrance",
+          "destination": "physics",
+          "distance": 13.399999999999999,
+          "corridor": "corridor_0004",
+          "clearance": {
+            "admissible": true,
+            "width": 1.2,
+            "height": 2.2,
+            "step": 0.0,
+            "width_slack": 0.7,
+            "height_slack": 1.6500000000000001,
+            "step_slack": 0.05,
+            "reasons": []
+          }
+        }
+      ],
+      "rejected": []
+    }
+  },
+  {
+    "environment": "disciplinary_library",
+    "agent": {
+      "name": "tall_occupant",
+      "radius": 0.3,
+      "height": 2.3,
+      "max_step": 0.2,
+      "margin": 0.05,
+      "required_width": 0.7,
+      "required_height": 2.3499999999999996
+    },
+    "analysis": {
+      "agent": "tall_occupant",
+      "entrance": "entrance",
+      "total_rooms": 5,
+      "admissible_rooms": 5,
+      "admissible_connections": 0,
+      "rejected_connections": 4,
+      "components": 5,
+      "component_members": [
+        [
+          "computation"
+        ],
+        [
+          "entrance"
+        ],
+        [
+          "mathematics"
+        ],
+        [
+          "philosophy"
+        ],
+        [
+          "physics"
+        ]
+      ],
+      "cycle_rank": 0,
+      "reachable_rooms": [
+        "entrance"
+      ],
+      "reachable_count": 1,
+      "accessibility_ratio": 0.2,
+      "inaccessible_rooms": [
+        "computation",
+        "mathematics",
+        "philosophy",
+        "physics"
+      ],
+      "articulation_points": [],
+      "bridges": [],
+      "degrees": {
+        "computation": 0,
+        "entrance": 0,
+        "mathematics": 0,
+        "philosophy": 0,
+        "physics": 0
+      },
+      "dead_ends": [],
+      "isolated_rooms": [
+        "computation",
+        "entrance",
+        "mathematics",
+        "philosophy",
+        "physics"
+      ],
+      "bottlenecks": []
+    },
+    "primary_path": null,
+    "alternative_path": null,
+    "graph_seconds": 0.0001868599938461557,
+    "analysis_seconds": 4.18430136051029e-05,
+    "path_seconds": 3.956985892727971e-06,
+    "total_seconds": 0.00023265999334398657,
+    "graph": {
+      "agent": {
+        "name": "tall_occupant",
+        "radius": 0.3,
+        "height": 2.3,
+        "max_step": 0.2,
+        "margin": 0.05,
+        "required_width": 0.7,
+        "required_height": 2.3499999999999996
+      },
+      "nodes": {
+        "computation": {
+          "position": [
+            0.0,
+            13.399999999999999,
+            0.0
+          ],
+          "clearance": {
+            "admissible": true,
+            "width": 6.0,
+            "height": 3.0,
+            "step": 0.0,
+            "width_slack": 5.3,
+            "height_slack": 0.6500000000000004,
+            "step_slack": 0.2,
+            "reasons": []
+          }
+        },
+        "entrance": {
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "clearance": {
+            "admissible": true,
+            "width": 10,
+            "height": 3.0,
+            "step": 0.0,
+            "width_slack": 9.3,
+            "height_slack": 0.6500000000000004,
+            "step_slack": 0.2,
+            "reasons": []
+          }
+        },
+        "mathematics": {
+          "position": [
+            -3.9188697572715305e-16,
+            -13.399999999999999,
+            0.0
+          ],
+          "clearance": {
+            "admissible": true,
+            "width": 6.0,
+            "height": 3.0,
+            "step": 0.0,
+            "width_slack": 5.3,
+            "height_slack": 0.6500000000000004,
+            "step_slack": 0.2,
+            "reasons": []
+          }
+        },
+        "philosophy": {
+          "position": [
+            13.399999999999999,
+            1.9594348786357652e-16,
+            0.0
+          ],
+          "clearance": {
+            "admissible": true,
+            "width": 6.0,
+            "height": 3.0,
+            "step": 0.0,
+            "width_slack": 5.3,
+            "height_slack": 0.6500000000000004,
+            "step_slack": 0.2,
+            "reasons": []
+          }
+        },
+        "physics": {
+          "position": [
+            -13.399999999999999,
+            1.9594348786357652e-16,
+            0.0
+          ],
+          "clearance": {
+            "admissible": true,
+            "width": 6.0,
+            "height": 3.0,
+            "step": 0.0,
+            "width_slack": 5.3,
+            "height_slack": 0.6500000000000004,
+            "step_slack": 0.2,
+            "reasons": []
+          }
+        }
+      },
+      "edges": [],
+      "rejected": [
+        {
+          "source": "entrance",
+          "destination": "computation",
+          "corridor": "corridor_0001",
+          "clearance": {
+            "admissible": false,
+            "width": 1.2,
+            "height": 2.2,
+            "step": 0.0,
+            "width_slack": 0.5,
+            "height_slack": -0.14999999999999947,
+            "step_slack": 0.2,
+            "reasons": [
+              "insufficient_height"
+            ]
+          }
+        },
+        {
+          "source": "entrance",
+          "destination": "mathematics",
+          "corridor": "corridor_0002",
+          "clearance": {
+            "admissible": false,
+            "width": 1.2,
+            "height": 2.2,
+            "step": 0.0,
+            "width_slack": 0.5,
+            "height_slack": -0.14999999999999947,
+            "step_slack": 0.2,
+            "reasons": [
+              "insufficient_height"
+            ]
+          }
+        },
+        {
+          "source": "entrance",
+          "destination": "philosophy",
+          "corridor": "corridor_0003",
+          "clearance": {
+            "admissible": false,
+            "width": 1.2,
+            "height": 2.2,
+            "step": 0.0,
+            "width_slack": 0.5,
+            "height_slack": -0.14999999999999947,
+            "step_slack": 0.2,
+            "reasons": [
+              "insufficient_height"
+            ]
+          }
+        },
+        {
+          "source": "entrance",
+          "destination": "physics",
+          "corridor": "corridor_0004",
+          "clearance": {
+            "admissible": false,
+            "width": 1.2,
+            "height": 2.2,
+            "step": 0.0,
+            "width_slack": 0.5,
+            "height_slack": -0.14999999999999947,
+            "step_slack": 0.2,
+            "reasons": [
+              "insufficient_height"
+            ]
+          }
+        }
+      ]
+    }
+  }
+]

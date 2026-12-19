@@ -1,0 +1,2088 @@
+{
+  "analyses": [
+    {
+      "environment": "linear_index",
+      "agent": {
+        "name": "pedestrian",
+        "radius": 0.3,
+        "height": 1.8,
+        "max_step": 0.2,
+        "margin": 0.05,
+        "required_width": 0.7,
+        "required_height": 1.85
+      },
+      "analysis": {
+        "agent": "pedestrian",
+        "entrance": "entrance",
+        "total_rooms": 5,
+        "admissible_rooms": 5,
+        "admissible_connections": 4,
+        "rejected_connections": 0,
+        "components": 1,
+        "component_members": [
+          [
+            "applications",
+            "conclusions",
+            "development",
+            "entrance",
+            "foundations"
+          ]
+        ],
+        "cycle_rank": 0,
+        "reachable_rooms": [
+          "applications",
+          "conclusions",
+          "development",
+          "entrance",
+          "foundations"
+        ],
+        "reachable_count": 5,
+        "accessibility_ratio": 1.0,
+        "inaccessible_rooms": [],
+        "articulation_points": [
+          "applications",
+          "development",
+          "foundations"
+        ],
+        "bridges": [
+          [
+            "applications",
+            "conclusions"
+          ],
+          [
+            "applications",
+            "development"
+          ],
+          [
+            "development",
+            "foundations"
+          ],
+          [
+            "entrance",
+            "foundations"
+          ]
+        ],
+        "degrees": {
+          "applications": 2,
+          "conclusions": 1,
+          "development": 2,
+          "entrance": 1,
+          "foundations": 2
+        },
+        "dead_ends": [
+          "conclusions",
+          "entrance"
+        ],
+        "isolated_rooms": [],
+        "bottlenecks": [
+          {
+            "source": "applications",
+            "destination": "conclusions",
+            "width_slack": 0.5,
+            "height_slack": 0.3500000000000001
+          },
+          {
+            "source": "development",
+            "destination": "applications",
+            "width_slack": 0.5,
+            "height_slack": 0.3500000000000001
+          },
+          {
+            "source": "entrance",
+            "destination": "foundations",
+            "width_slack": 0.5,
+            "height_slack": 0.3500000000000001
+          },
+          {
+            "source": "foundations",
+            "destination": "development",
+            "width_slack": 0.5,
+            "height_slack": 0.3500000000000001
+          }
+        ]
+      },
+      "primary_path": {
+        "rooms": [
+          "entrance",
+          "foundations",
+          "development",
+          "applications",
+          "conclusions"
+        ],
+        "distance": 41.6,
+        "connections": 4,
+        "minimum_width": 1.2,
+        "minimum_height": 2.2,
+        "maximum_step": 0.0
+      },
+      "alternative_path": null,
+      "graph_seconds": 0.00015421700663864613,
+      "analysis_seconds": 9.476499690208584e-05,
+      "path_seconds": 6.34079915471375e-05,
+      "total_seconds": 0.00031238999508786947
+    },
+    {
+      "environment": "linear_index",
+      "agent": {
+        "name": "wide_occupant",
+        "radius": 0.6,
+        "height": 1.5,
+        "max_step": 0.02,
+        "margin": 0.05,
+        "required_width": 1.3,
+        "required_height": 1.55
+      },
+      "analysis": {
+        "agent": "wide_occupant",
+        "entrance": "entrance",
+        "total_rooms": 5,
+        "admissible_rooms": 5,
+        "admissible_connections": 0,
+        "rejected_connections": 4,
+        "components": 5,
+        "component_members": [
+          [
+            "applications"
+          ],
+          [
+            "conclusions"
+          ],
+          [
+            "development"
+          ],
+          [
+            "entrance"
+          ],
+          [
+            "foundations"
+          ]
+        ],
+        "cycle_rank": 0,
+        "reachable_rooms": [
+          "entrance"
+        ],
+        "reachable_count": 1,
+        "accessibility_ratio": 0.2,
+        "inaccessible_rooms": [
+          "applications",
+          "conclusions",
+          "development",
+          "foundations"
+        ],
+        "articulation_points": [],
+        "bridges": [],
+        "degrees": {
+          "applications": 0,
+          "conclusions": 0,
+          "development": 0,
+          "entrance": 0,
+          "foundations": 0
+        },
+        "dead_ends": [],
+        "isolated_rooms": [
+          "applications",
+          "conclusions",
+          "development",
+          "entrance",
+          "foundations"
+        ],
+        "bottlenecks": []
+      },
+      "primary_path": null,
+      "alternative_path": null,
+      "graph_seconds": 0.00014699499297421426,
+      "analysis_seconds": 9.071000386029482e-05,
+      "path_seconds": 4.846995580010116e-06,
+      "total_seconds": 0.0002425519924145192
+    },
+    {
+      "environment": "linear_index",
+      "agent": {
+        "name": "compact_robot",
+        "radius": 0.2,
+        "height": 0.5,
+        "max_step": 0.05,
+        "margin": 0.05,
+        "required_width": 0.5,
+        "required_height": 0.55
+      },
+      "analysis": {
+        "agent": "compact_robot",
+        "entrance": "entrance",
+        "total_rooms": 5,
+        "admissible_rooms": 5,
+        "admissible_connections": 4,
+        "rejected_connections": 0,
+        "components": 1,
+        "component_members": [
+          [
+            "applications",
+            "conclusions",
+            "development",
+            "entrance",
+            "foundations"
+          ]
+        ],
+        "cycle_rank": 0,
+        "reachable_rooms": [
+          "applications",
+          "conclusions",
+          "development",
+          "entrance",
+          "foundations"
+        ],
+        "reachable_count": 5,
+        "accessibility_ratio": 1.0,
+        "inaccessible_rooms": [],
+        "articulation_points": [
+          "applications",
+          "development",
+          "foundations"
+        ],
+        "bridges": [
+          [
+            "applications",
+            "conclusions"
+          ],
+          [
+            "applications",
+            "development"
+          ],
+          [
+            "development",
+            "foundations"
+          ],
+          [
+            "entrance",
+            "foundations"
+          ]
+        ],
+        "degrees": {
+          "applications": 2,
+          "conclusions": 1,
+          "development": 2,
+          "entrance": 1,
+          "foundations": 2
+        },
+        "dead_ends": [
+          "conclusions",
+          "entrance"
+        ],
+        "isolated_rooms": [],
+        "bottlenecks": [
+          {
+            "source": "applications",
+            "destination": "conclusions",
+            "width_slack": 0.7,
+            "height_slack": 1.6500000000000001
+          },
+          {
+            "source": "development",
+            "destination": "applications",
+            "width_slack": 0.7,
+            "height_slack": 1.6500000000000001
+          },
+          {
+            "source": "entrance",
+            "destination": "foundations",
+            "width_slack": 0.7,
+            "height_slack": 1.6500000000000001
+          },
+          {
+            "source": "foundations",
+            "destination": "development",
+            "width_slack": 0.7,
+            "height_slack": 1.6500000000000001
+          }
+        ]
+      },
+      "primary_path": {
+        "rooms": [
+          "entrance",
+          "foundations",
+          "development",
+          "applications",
+          "conclusions"
+        ],
+        "distance": 41.6,
+        "connections": 4,
+        "minimum_width": 1.2,
+        "minimum_height": 2.2,
+        "maximum_step": 0.0
+      },
+      "alternative_path": null,
+      "graph_seconds": 7.745399489067495e-05,
+      "analysis_seconds": 0.00011939699470531195,
+      "path_seconds": 4.698699922300875e-05,
+      "total_seconds": 0.00024383798881899565
+    },
+    {
+      "environment": "linear_index",
+      "agent": {
+        "name": "tall_occupant",
+        "radius": 0.3,
+        "height": 2.3,
+        "max_step": 0.2,
+        "margin": 0.05,
+        "required_width": 0.7,
+        "required_height": 2.3499999999999996
+      },
+      "analysis": {
+        "agent": "tall_occupant",
+        "entrance": "entrance",
+        "total_rooms": 5,
+        "admissible_rooms": 5,
+        "admissible_connections": 0,
+        "rejected_connections": 4,
+        "components": 5,
+        "component_members": [
+          [
+            "applications"
+          ],
+          [
+            "conclusions"
+          ],
+          [
+            "development"
+          ],
+          [
+            "entrance"
+          ],
+          [
+            "foundations"
+          ]
+        ],
+        "cycle_rank": 0,
+        "reachable_rooms": [
+          "entrance"
+        ],
+        "reachable_count": 1,
+        "accessibility_ratio": 0.2,
+        "inaccessible_rooms": [
+          "applications",
+          "conclusions",
+          "development",
+          "foundations"
+        ],
+        "articulation_points": [],
+        "bridges": [],
+        "degrees": {
+          "applications": 0,
+          "conclusions": 0,
+          "development": 0,
+          "entrance": 0,
+          "foundations": 0
+        },
+        "dead_ends": [],
+        "isolated_rooms": [
+          "applications",
+          "conclusions",
+          "development",
+          "entrance",
+          "foundations"
+        ],
+        "bottlenecks": []
+      },
+      "primary_path": null,
+      "alternative_path": null,
+      "graph_seconds": 6.776100781280547e-05,
+      "analysis_seconds": 4.0754996007308364e-05,
+      "path_seconds": 3.7589925341308117e-06,
+      "total_seconds": 0.00011227499635424465
+    },
+    {
+      "environment": "disciplinary_library",
+      "agent": {
+        "name": "pedestrian",
+        "radius": 0.3,
+        "height": 1.8,
+        "max_step": 0.2,
+        "margin": 0.05,
+        "required_width": 0.7,
+        "required_height": 1.85
+      },
+      "analysis": {
+        "agent": "pedestrian",
+        "entrance": "entrance",
+        "total_rooms": 5,
+        "admissible_rooms": 5,
+        "admissible_connections": 4,
+        "rejected_connections": 0,
+        "components": 1,
+        "component_members": [
+          [
+            "computation",
+            "entrance",
+            "mathematics",
+            "philosophy",
+            "physics"
+          ]
+        ],
+        "cycle_rank": 0,
+        "reachable_rooms": [
+          "computation",
+          "entrance",
+          "mathematics",
+          "philosophy",
+          "physics"
+        ],
+        "reachable_count": 5,
+        "accessibility_ratio": 1.0,
+        "inaccessible_rooms": [],
+        "articulation_points": [
+          "entrance"
+        ],
+        "bridges": [
+          [
+            "computation",
+            "entrance"
+          ],
+          [
+            "entrance",
+            "mathematics"
+          ],
+          [
+            "entrance",
+            "philosophy"
+          ],
+          [
+            "entrance",
+            "physics"
+          ]
+        ],
+        "degrees": {
+          "computation": 1,
+          "entrance": 4,
+          "mathematics": 1,
+          "philosophy": 1,
+          "physics": 1
+        },
+        "dead_ends": [
+          "computation",
+          "mathematics",
+          "philosophy",
+          "physics"
+        ],
+        "isolated_rooms": [],
+        "bottlenecks": [
+          {
+            "source": "entrance",
+            "destination": "computation",
+            "width_slack": 0.5,
+            "height_slack": 0.3500000000000001
+          },
+          {
+            "source": "entrance",
+            "destination": "mathematics",
+            "width_slack": 0.5,
+            "height_slack": 0.3500000000000001
+          },
+          {
+            "source": "entrance",
+            "destination": "philosophy",
+            "width_slack": 0.5,
+            "height_slack": 0.3500000000000001
+          },
+          {
+            "source": "entrance",
+            "destination": "physics",
+            "width_slack": 0.5,
+            "height_slack": 0.3500000000000001
+          }
+        ]
+      },
+      "primary_path": {
+        "rooms": [
+          "entrance",
+          "physics"
+        ],
+        "distance": 13.399999999999999,
+        "connections": 1,
+        "minimum_width": 1.2,
+        "minimum_height": 2.2,
+        "maximum_step": 0.0
+      },
+      "alternative_path": null,
+      "graph_seconds": 7.0827009039931e-05,
+      "analysis_seconds": 0.00010050299169961363,
+      "path_seconds": 4.134800110477954e-05,
+      "total_seconds": 0.00021267800184432417
+    },
+    {
+      "environment": "disciplinary_library",
+      "agent": {
+        "name": "wide_occupant",
+        "radius": 0.6,
+        "height": 1.5,
+        "max_step": 0.02,
+        "margin": 0.05,
+        "required_width": 1.3,
+        "required_height": 1.55
+      },
+      "analysis": {
+        "agent": "wide_occupant",
+        "entrance": "entrance",
+        "total_rooms": 5,
+        "admissible_rooms": 5,
+        "admissible_connections": 0,
+        "rejected_connections": 4,
+        "components": 5,
+        "component_members": [
+          [
+            "computation"
+          ],
+          [
+            "entrance"
+          ],
+          [
+            "mathematics"
+          ],
+          [
+            "philosophy"
+          ],
+          [
+            "physics"
+          ]
+        ],
+        "cycle_rank": 0,
+        "reachable_rooms": [
+          "entrance"
+        ],
+        "reachable_count": 1,
+        "accessibility_ratio": 0.2,
+        "inaccessible_rooms": [
+          "computation",
+          "mathematics",
+          "philosophy",
+          "physics"
+        ],
+        "articulation_points": [],
+        "bridges": [],
+        "degrees": {
+          "computation": 0,
+          "entrance": 0,
+          "mathematics": 0,
+          "philosophy": 0,
+          "physics": 0
+        },
+        "dead_ends": [],
+        "isolated_rooms": [
+          "computation",
+          "entrance",
+          "mathematics",
+          "philosophy",
+          "physics"
+        ],
+        "bottlenecks": []
+      },
+      "primary_path": null,
+      "alternative_path": null,
+      "graph_seconds": 6.360499537549913e-05,
+      "analysis_seconds": 7.280599675141275e-05,
+      "path_seconds": 3.85800376534462e-06,
+      "total_seconds": 0.0001402689958922565
+    },
+    {
+      "environment": "disciplinary_library",
+      "agent": {
+        "name": "compact_robot",
+        "radius": 0.2,
+        "height": 0.5,
+        "max_step": 0.05,
+        "margin": 0.05,
+        "required_width": 0.5,
+        "required_height": 0.55
+      },
+      "analysis": {
+        "agent": "compact_robot",
+        "entrance": "entrance",
+        "total_rooms": 5,
+        "admissible_rooms": 5,
+        "admissible_connections": 4,
+        "rejected_connections": 0,
+        "components": 1,
+        "component_members": [
+          [
+            "computation",
+            "entrance",
+            "mathematics",
+            "philosophy",
+            "physics"
+          ]
+        ],
+        "cycle_rank": 0,
+        "reachable_rooms": [
+          "computation",
+          "entrance",
+          "mathematics",
+          "philosophy",
+          "physics"
+        ],
+        "reachable_count": 5,
+        "accessibility_ratio": 1.0,
+        "inaccessible_rooms": [],
+        "articulation_points": [
+          "entrance"
+        ],
+        "bridges": [
+          [
+            "computation",
+            "entrance"
+          ],
+          [
+            "entrance",
+            "mathematics"
+          ],
+          [
+            "entrance",
+            "philosophy"
+          ],
+          [
+            "entrance",
+            "physics"
+          ]
+        ],
+        "degrees": {
+          "computation": 1,
+          "entrance": 4,
+          "mathematics": 1,
+          "philosophy": 1,
+          "physics": 1
+        },
+        "dead_ends": [
+          "computation",
+          "mathematics",
+          "philosophy",
+          "physics"
+        ],
+        "isolated_rooms": [],
+        "bottlenecks": [
+          {
+            "source": "entrance",
+            "destination": "computation",
+            "width_slack": 0.7,
+            "height_slack": 1.6500000000000001
+          },
+          {
+            "source": "entrance",
+            "destination": "mathematics",
+            "width_slack": 0.7,
+            "height_slack": 1.6500000000000001
+          },
+          {
+            "source": "entrance",
+            "destination": "philosophy",
+            "width_slack": 0.7,
+            "height_slack": 1.6500000000000001
+          },
+          {
+            "source": "entrance",
+            "destination": "physics",
+            "width_slack": 0.7,
+            "height_slack": 1.6500000000000001
+          }
+        ]
+      },
+      "primary_path": {
+        "rooms": [
+          "entrance",
+          "physics"
+        ],
+        "distance": 13.399999999999999,
+        "connections": 1,
+        "minimum_width": 1.2,
+        "minimum_height": 2.2,
+        "maximum_step": 0.0
+      },
+      "alternative_path": null,
+      "graph_seconds": 7.033199653960764e-05,
+      "analysis_seconds": 0.00011108799662906677,
+      "path_seconds": 3.4721000702120364e-05,
+      "total_seconds": 0.00021614099387079477
+    },
+    {
+      "environment": "disciplinary_library",
+      "agent": {
+        "name": "tall_occupant",
+        "radius": 0.3,
+        "height": 2.3,
+        "max_step": 0.2,
+        "margin": 0.05,
+        "required_width": 0.7,
+        "required_height": 2.3499999999999996
+      },
+      "analysis": {
+        "agent": "tall_occupant",
+        "entrance": "entrance",
+        "total_rooms": 5,
+        "admissible_rooms": 5,
+        "admissible_connections": 0,
+        "rejected_connections": 4,
+        "components": 5,
+        "component_members": [
+          [
+            "computation"
+          ],
+          [
+            "entrance"
+          ],
+          [
+            "mathematics"
+          ],
+          [
+            "philosophy"
+          ],
+          [
+            "physics"
+          ]
+        ],
+        "cycle_rank": 0,
+        "reachable_rooms": [
+          "entrance"
+        ],
+        "reachable_count": 1,
+        "accessibility_ratio": 0.2,
+        "inaccessible_rooms": [
+          "computation",
+          "mathematics",
+          "philosophy",
+          "physics"
+        ],
+        "articulation_points": [],
+        "bridges": [],
+        "degrees": {
+          "computation": 0,
+          "entrance": 0,
+          "mathematics": 0,
+          "philosophy": 0,
+          "physics": 0
+        },
+        "dead_ends": [],
+        "isolated_rooms": [
+          "computation",
+          "entrance",
+          "mathematics",
+          "philosophy",
+          "physics"
+        ],
+        "bottlenecks": []
+      },
+      "primary_path": null,
+      "alternative_path": null,
+      "graph_seconds": 0.0001868599938461557,
+      "analysis_seconds": 4.18430136051029e-05,
+      "path_seconds": 3.956985892727971e-06,
+      "total_seconds": 0.00023265999334398657
+    },
+    {
+      "environment": "mathematical_archive",
+      "agent": {
+        "name": "pedestrian",
+        "radius": 0.3,
+        "height": 1.8,
+        "max_step": 0.2,
+        "margin": 0.05,
+        "required_width": 0.7,
+        "required_height": 1.85
+      },
+      "analysis": {
+        "agent": "pedestrian",
+        "entrance": "entrance",
+        "total_rooms": 9,
+        "admissible_rooms": 9,
+        "admissible_connections": 8,
+        "rejected_connections": 0,
+        "components": 1,
+        "component_members": [
+          [
+            "abstract_algebra",
+            "algebra",
+            "curvature",
+            "differential_geometry",
+            "entrance",
+            "geometry",
+            "linear_algebra",
+            "manifolds",
+            "topology"
+          ]
+        ],
+        "cycle_rank": 0,
+        "reachable_rooms": [
+          "abstract_algebra",
+          "algebra",
+          "curvature",
+          "differential_geometry",
+          "entrance",
+          "geometry",
+          "linear_algebra",
+          "manifolds",
+          "topology"
+        ],
+        "reachable_count": 9,
+        "accessibility_ratio": 1.0,
+        "inaccessible_rooms": [],
+        "articulation_points": [
+          "algebra",
+          "differential_geometry",
+          "entrance",
+          "geometry",
+          "topology"
+        ],
+        "bridges": [
+          [
+            "abstract_algebra",
+            "algebra"
+          ],
+          [
+            "algebra",
+            "entrance"
+          ],
+          [
+            "algebra",
+            "linear_algebra"
+          ],
+          [
+            "curvature",
+            "differential_geometry"
+          ],
+          [
+            "differential_geometry",
+            "geometry"
+          ],
+          [
+            "entrance",
+            "geometry"
+          ],
+          [
+            "geometry",
+            "topology"
+          ],
+          [
+            "manifolds",
+            "topology"
+          ]
+        ],
+        "degrees": {
+          "abstract_algebra": 1,
+          "algebra": 3,
+          "curvature": 1,
+          "differential_geometry": 2,
+          "entrance": 2,
+          "geometry": 3,
+          "linear_algebra": 1,
+          "manifolds": 1,
+          "topology": 2
+        },
+        "dead_ends": [
+          "abstract_algebra",
+          "curvature",
+          "linear_algebra",
+          "manifolds"
+        ],
+        "isolated_rooms": [],
+        "bottlenecks": [
+          {
+            "source": "algebra",
+            "destination": "abstract_algebra",
+            "width_slack": 0.5,
+            "height_slack": 0.3500000000000001
+          },
+          {
+            "source": "algebra",
+            "destination": "linear_algebra",
+            "width_slack": 0.5,
+            "height_slack": 0.3500000000000001
+          },
+          {
+            "source": "differential_geometry",
+            "destination": "curvature",
+            "width_slack": 0.5,
+            "height_slack": 0.3500000000000001
+          },
+          {
+            "source": "entrance",
+            "destination": "algebra",
+            "width_slack": 0.5,
+            "height_slack": 0.3500000000000001
+          },
+          {
+            "source": "entrance",
+            "destination": "geometry",
+            "width_slack": 0.5,
+            "height_slack": 0.3500000000000001
+          },
+          {
+            "source": "geometry",
+            "destination": "differential_geometry",
+            "width_slack": 0.5,
+            "height_slack": 0.3500000000000001
+          },
+          {
+            "source": "geometry",
+            "destination": "topology",
+            "width_slack": 0.5,
+            "height_slack": 0.3500000000000001
+          },
+          {
+            "source": "topology",
+            "destination": "manifolds",
+            "width_slack": 0.5,
+            "height_slack": 0.3500000000000001
+          }
+        ]
+      },
+      "primary_path": {
+        "rooms": [
+          "entrance",
+          "geometry",
+          "differential_geometry",
+          "curvature"
+        ],
+        "distance": 31.2,
+        "connections": 3,
+        "minimum_width": 1.2,
+        "minimum_height": 2.2,
+        "maximum_step": 0.0
+      },
+      "alternative_path": null,
+      "graph_seconds": 0.00011712200648617,
+      "analysis_seconds": 0.00018329899467062205,
+      "path_seconds": 7.419000030495226e-05,
+      "total_seconds": 0.0003746110014617443
+    },
+    {
+      "environment": "mathematical_archive",
+      "agent": {
+        "name": "wide_occupant",
+        "radius": 0.6,
+        "height": 1.5,
+        "max_step": 0.02,
+        "margin": 0.05,
+        "required_width": 1.3,
+        "required_height": 1.55
+      },
+      "analysis": {
+        "agent": "wide_occupant",
+        "entrance": "entrance",
+        "total_rooms": 9,
+        "admissible_rooms": 9,
+        "admissible_connections": 0,
+        "rejected_connections": 8,
+        "components": 9,
+        "component_members": [
+          [
+            "abstract_algebra"
+          ],
+          [
+            "algebra"
+          ],
+          [
+            "curvature"
+          ],
+          [
+            "differential_geometry"
+          ],
+          [
+            "entrance"
+          ],
+          [
+            "geometry"
+          ],
+          [
+            "linear_algebra"
+          ],
+          [
+            "manifolds"
+          ],
+          [
+            "topology"
+          ]
+        ],
+        "cycle_rank": 0,
+        "reachable_rooms": [
+          "entrance"
+        ],
+        "reachable_count": 1,
+        "accessibility_ratio": 0.1111111111111111,
+        "inaccessible_rooms": [
+          "abstract_algebra",
+          "algebra",
+          "curvature",
+          "differential_geometry",
+          "geometry",
+          "linear_algebra",
+          "manifolds",
+          "topology"
+        ],
+        "articulation_points": [],
+        "bridges": [],
+        "degrees": {
+          "abstract_algebra": 0,
+          "algebra": 0,
+          "curvature": 0,
+          "differential_geometry": 0,
+          "entrance": 0,
+          "geometry": 0,
+          "linear_algebra": 0,
+          "manifolds": 0,
+          "topology": 0
+        },
+        "dead_ends": [],
+        "isolated_rooms": [
+          "abstract_algebra",
+          "algebra",
+          "curvature",
+          "differential_geometry",
+          "entrance",
+          "geometry",
+          "linear_algebra",
+          "manifolds",
+          "topology"
+        ],
+        "bottlenecks": []
+      },
+      "primary_path": null,
+      "alternative_path": null,
+      "graph_seconds": 0.00010267899779137224,
+      "analysis_seconds": 9.714000043459237e-05,
+      "path_seconds": 4.351997631601989e-06,
+      "total_seconds": 0.0002041709958575666
+    },
+    {
+      "environment": "mathematical_archive",
+      "agent": {
+        "name": "compact_robot",
+        "radius": 0.2,
+        "height": 0.5,
+        "max_step": 0.05,
+        "margin": 0.05,
+        "required_width": 0.5,
+        "required_height": 0.55
+      },
+      "analysis": {
+        "agent": "compact_robot",
+        "entrance": "entrance",
+        "total_rooms": 9,
+        "admissible_rooms": 9,
+        "admissible_connections": 8,
+        "rejected_connections": 0,
+        "components": 1,
+        "component_members": [
+          [
+            "abstract_algebra",
+            "algebra",
+            "curvature",
+            "differential_geometry",
+            "entrance",
+            "geometry",
+            "linear_algebra",
+            "manifolds",
+            "topology"
+          ]
+        ],
+        "cycle_rank": 0,
+        "reachable_rooms": [
+          "abstract_algebra",
+          "algebra",
+          "curvature",
+          "differential_geometry",
+          "entrance",
+          "geometry",
+          "linear_algebra",
+          "manifolds",
+          "topology"
+        ],
+        "reachable_count": 9,
+        "accessibility_ratio": 1.0,
+        "inaccessible_rooms": [],
+        "articulation_points": [
+          "algebra",
+          "differential_geometry",
+          "entrance",
+          "geometry",
+          "topology"
+        ],
+        "bridges": [
+          [
+            "abstract_algebra",
+            "algebra"
+          ],
+          [
+            "algebra",
+            "entrance"
+          ],
+          [
+            "algebra",
+            "linear_algebra"
+          ],
+          [
+            "curvature",
+            "differential_geometry"
+          ],
+          [
+            "differential_geometry",
+            "geometry"
+          ],
+          [
+            "entrance",
+            "geometry"
+          ],
+          [
+            "geometry",
+            "topology"
+          ],
+          [
+            "manifolds",
+            "topology"
+          ]
+        ],
+        "degrees": {
+          "abstract_algebra": 1,
+          "algebra": 3,
+          "curvature": 1,
+          "differential_geometry": 2,
+          "entrance": 2,
+          "geometry": 3,
+          "linear_algebra": 1,
+          "manifolds": 1,
+          "topology": 2
+        },
+        "dead_ends": [
+          "abstract_algebra",
+          "curvature",
+          "linear_algebra",
+          "manifolds"
+        ],
+        "isolated_rooms": [],
+        "bottlenecks": [
+          {
+            "source": "algebra",
+            "destination": "abstract_algebra",
+            "width_slack": 0.7,
+            "height_slack": 1.6500000000000001
+          },
+          {
+            "source": "algebra",
+            "destination": "linear_algebra",
+            "width_slack": 0.7,
+            "height_slack": 1.6500000000000001
+          },
+          {
+            "source": "differential_geometry",
+            "destination": "curvature",
+            "width_slack": 0.7,
+            "height_slack": 1.6500000000000001
+          },
+          {
+            "source": "entrance",
+            "destination": "algebra",
+            "width_slack": 0.7,
+            "height_slack": 1.6500000000000001
+          },
+          {
+            "source": "entrance",
+            "destination": "geometry",
+            "width_slack": 0.7,
+            "height_slack": 1.6500000000000001
+          },
+          {
+            "source": "geometry",
+            "destination": "differential_geometry",
+            "width_slack": 0.7,
+            "height_slack": 1.6500000000000001
+          },
+          {
+            "source": "geometry",
+            "destination": "topology",
+            "width_slack": 0.7,
+            "height_slack": 1.6500000000000001
+          },
+          {
+            "source": "topology",
+            "destination": "manifolds",
+            "width_slack": 0.7,
+            "height_slack": 1.6500000000000001
+          }
+        ]
+      },
+      "primary_path": {
+        "rooms": [
+          "entrance",
+          "geometry",
+          "differential_geometry",
+          "curvature"
+        ],
+        "distance": 31.2,
+        "connections": 3,
+        "minimum_width": 1.2,
+        "minimum_height": 2.2,
+        "maximum_step": 0.0
+      },
+      "alternative_path": null,
+      "graph_seconds": 0.00013977399794384837,
+      "analysis_seconds": 0.00017825400573201478,
+      "path_seconds": 7.211300544440746e-05,
+      "total_seconds": 0.0003901410091202706
+    },
+    {
+      "environment": "mathematical_archive",
+      "agent": {
+        "name": "tall_occupant",
+        "radius": 0.3,
+        "height": 2.3,
+        "max_step": 0.2,
+        "margin": 0.05,
+        "required_width": 0.7,
+        "required_height": 2.3499999999999996
+      },
+      "analysis": {
+        "agent": "tall_occupant",
+        "entrance": "entrance",
+        "total_rooms": 9,
+        "admissible_rooms": 9,
+        "admissible_connections": 0,
+        "rejected_connections": 8,
+        "components": 9,
+        "component_members": [
+          [
+            "abstract_algebra"
+          ],
+          [
+            "algebra"
+          ],
+          [
+            "curvature"
+          ],
+          [
+            "differential_geometry"
+          ],
+          [
+            "entrance"
+          ],
+          [
+            "geometry"
+          ],
+          [
+            "linear_algebra"
+          ],
+          [
+            "manifolds"
+          ],
+          [
+            "topology"
+          ]
+        ],
+        "cycle_rank": 0,
+        "reachable_rooms": [
+          "entrance"
+        ],
+        "reachable_count": 1,
+        "accessibility_ratio": 0.1111111111111111,
+        "inaccessible_rooms": [
+          "abstract_algebra",
+          "algebra",
+          "curvature",
+          "differential_geometry",
+          "geometry",
+          "linear_algebra",
+          "manifolds",
+          "topology"
+        ],
+        "articulation_points": [],
+        "bridges": [],
+        "degrees": {
+          "abstract_algebra": 0,
+          "algebra": 0,
+          "curvature": 0,
+          "differential_geometry": 0,
+          "entrance": 0,
+          "geometry": 0,
+          "linear_algebra": 0,
+          "manifolds": 0,
+          "topology": 0
+        },
+        "dead_ends": [],
+        "isolated_rooms": [
+          "abstract_algebra",
+          "algebra",
+          "curvature",
+          "differential_geometry",
+          "entrance",
+          "geometry",
+          "linear_algebra",
+          "manifolds",
+          "topology"
+        ],
+        "bottlenecks": []
+      },
+      "primary_path": null,
+      "alternative_path": null,
+      "graph_seconds": 0.00011098899994976819,
+      "analysis_seconds": 9.802900603972375e-05,
+      "path_seconds": 4.254005034454167e-06,
+      "total_seconds": 0.0002132720110239461
+    },
+    {
+      "environment": "rectangular_gallery",
+      "agent": {
+        "name": "pedestrian",
+        "radius": 0.3,
+        "height": 1.8,
+        "max_step": 0.2,
+        "margin": 0.05,
+        "required_width": 0.7,
+        "required_height": 1.85
+      },
+      "analysis": {
+        "agent": "pedestrian",
+        "entrance": "entrance",
+        "total_rooms": 4,
+        "admissible_rooms": 4,
+        "admissible_connections": 4,
+        "rejected_connections": 0,
+        "components": 1,
+        "component_members": [
+          [
+            "entrance",
+            "northeast",
+            "northwest",
+            "southeast"
+          ]
+        ],
+        "cycle_rank": 1,
+        "reachable_rooms": [
+          "entrance",
+          "northeast",
+          "northwest",
+          "southeast"
+        ],
+        "reachable_count": 4,
+        "accessibility_ratio": 1.0,
+        "inaccessible_rooms": [],
+        "articulation_points": [],
+        "bridges": [],
+        "degrees": {
+          "entrance": 2,
+          "northeast": 2,
+          "northwest": 2,
+          "southeast": 2
+        },
+        "dead_ends": [],
+        "isolated_rooms": [],
+        "bottlenecks": [
+          {
+            "source": "entrance",
+            "destination": "northwest",
+            "width_slack": 0.5,
+            "height_slack": 0.3500000000000001
+          },
+          {
+            "source": "northeast",
+            "destination": "southeast",
+            "width_slack": 0.5,
+            "height_slack": 0.3500000000000001
+          },
+          {
+            "source": "northwest",
+            "destination": "northeast",
+            "width_slack": 0.5,
+            "height_slack": 0.3500000000000001
+          },
+          {
+            "source": "southeast",
+            "destination": "entrance",
+            "width_slack": 0.5,
+            "height_slack": 0.3500000000000001
+          }
+        ]
+      },
+      "primary_path": {
+        "rooms": [
+          "entrance",
+          "northwest",
+          "northeast"
+        ],
+        "distance": 20.8,
+        "connections": 2,
+        "minimum_width": 1.2,
+        "minimum_height": 2.2,
+        "maximum_step": 0.0
+      },
+      "alternative_path": {
+        "rooms": [
+          "entrance",
+          "southeast",
+          "northeast"
+        ],
+        "distance": 20.800000000000004,
+        "connections": 2,
+        "minimum_width": 1.2,
+        "minimum_height": 2.2,
+        "maximum_step": 0.0
+      },
+      "graph_seconds": 8.625899499747902e-05,
+      "analysis_seconds": 7.508000999223441e-05,
+      "path_seconds": 5.005300045013428e-05,
+      "total_seconds": 0.0002113920054398477
+    },
+    {
+      "environment": "rectangular_gallery",
+      "agent": {
+        "name": "wide_occupant",
+        "radius": 0.6,
+        "height": 1.5,
+        "max_step": 0.02,
+        "margin": 0.05,
+        "required_width": 1.3,
+        "required_height": 1.55
+      },
+      "analysis": {
+        "agent": "wide_occupant",
+        "entrance": "entrance",
+        "total_rooms": 4,
+        "admissible_rooms": 4,
+        "admissible_connections": 0,
+        "rejected_connections": 4,
+        "components": 4,
+        "component_members": [
+          [
+            "entrance"
+          ],
+          [
+            "northeast"
+          ],
+          [
+            "northwest"
+          ],
+          [
+            "southeast"
+          ]
+        ],
+        "cycle_rank": 0,
+        "reachable_rooms": [
+          "entrance"
+        ],
+        "reachable_count": 1,
+        "accessibility_ratio": 0.25,
+        "inaccessible_rooms": [
+          "northeast",
+          "northwest",
+          "southeast"
+        ],
+        "articulation_points": [],
+        "bridges": [],
+        "degrees": {
+          "entrance": 0,
+          "northeast": 0,
+          "northwest": 0,
+          "southeast": 0
+        },
+        "dead_ends": [],
+        "isolated_rooms": [
+          "entrance",
+          "northeast",
+          "northwest",
+          "southeast"
+        ],
+        "bottlenecks": []
+      },
+      "primary_path": null,
+      "alternative_path": null,
+      "graph_seconds": 5.964800948277116e-05,
+      "analysis_seconds": 3.116000152658671e-05,
+      "path_seconds": 3.9570004446431994e-06,
+      "total_seconds": 9.476501145400107e-05
+    },
+    {
+      "environment": "rectangular_gallery",
+      "agent": {
+        "name": "compact_robot",
+        "radius": 0.2,
+        "height": 0.5,
+        "max_step": 0.05,
+        "margin": 0.05,
+        "required_width": 0.5,
+        "required_height": 0.55
+      },
+      "analysis": {
+        "agent": "compact_robot",
+        "entrance": "entrance",
+        "total_rooms": 4,
+        "admissible_rooms": 4,
+        "admissible_connections": 4,
+        "rejected_connections": 0,
+        "components": 1,
+        "component_members": [
+          [
+            "entrance",
+            "northeast",
+            "northwest",
+            "southeast"
+          ]
+        ],
+        "cycle_rank": 1,
+        "reachable_rooms": [
+          "entrance",
+          "northeast",
+          "northwest",
+          "southeast"
+        ],
+        "reachable_count": 4,
+        "accessibility_ratio": 1.0,
+        "inaccessible_rooms": [],
+        "articulation_points": [],
+        "bridges": [],
+        "degrees": {
+          "entrance": 2,
+          "northeast": 2,
+          "northwest": 2,
+          "southeast": 2
+        },
+        "dead_ends": [],
+        "isolated_rooms": [],
+        "bottlenecks": [
+          {
+            "source": "entrance",
+            "destination": "northwest",
+            "width_slack": 0.7,
+            "height_slack": 1.6500000000000001
+          },
+          {
+            "source": "northeast",
+            "destination": "southeast",
+            "width_slack": 0.7,
+            "height_slack": 1.6500000000000001
+          },
+          {
+            "source": "northwest",
+            "destination": "northeast",
+            "width_slack": 0.7,
+            "height_slack": 1.6500000000000001
+          },
+          {
+            "source": "southeast",
+            "destination": "entrance",
+            "width_slack": 0.7,
+            "height_slack": 1.6500000000000001
+          }
+        ]
+      },
+      "primary_path": {
+        "rooms": [
+          "entrance",
+          "northwest",
+          "northeast"
+        ],
+        "distance": 20.8,
+        "connections": 2,
+        "minimum_width": 1.2,
+        "minimum_height": 2.2,
+        "maximum_step": 0.0
+      },
+      "alternative_path": {
+        "rooms": [
+          "entrance",
+          "southeast",
+          "northeast"
+        ],
+        "distance": 20.800000000000004,
+        "connections": 2,
+        "minimum_width": 1.2,
+        "minimum_height": 2.2,
+        "maximum_step": 0.0
+      },
+      "graph_seconds": 6.518900045193732e-05,
+      "analysis_seconds": 5.559300188906491e-05,
+      "path_seconds": 4.4514003093354404e-05,
+      "total_seconds": 0.00016529600543435663
+    },
+    {
+      "environment": "rectangular_gallery",
+      "agent": {
+        "name": "tall_occupant",
+        "radius": 0.3,
+        "height": 2.3,
+        "max_step": 0.2,
+        "margin": 0.05,
+        "required_width": 0.7,
+        "required_height": 2.3499999999999996
+      },
+      "analysis": {
+        "agent": "tall_occupant",
+        "entrance": "entrance",
+        "total_rooms": 4,
+        "admissible_rooms": 4,
+        "admissible_connections": 0,
+        "rejected_connections": 4,
+        "components": 4,
+        "component_members": [
+          [
+            "entrance"
+          ],
+          [
+            "northeast"
+          ],
+          [
+            "northwest"
+          ],
+          [
+            "southeast"
+          ]
+        ],
+        "cycle_rank": 0,
+        "reachable_rooms": [
+          "entrance"
+        ],
+        "reachable_count": 1,
+        "accessibility_ratio": 0.25,
+        "inaccessible_rooms": [
+          "northeast",
+          "northwest",
+          "southeast"
+        ],
+        "articulation_points": [],
+        "bridges": [],
+        "degrees": {
+          "entrance": 0,
+          "northeast": 0,
+          "northwest": 0,
+          "southeast": 0
+        },
+        "dead_ends": [],
+        "isolated_rooms": [
+          "entrance",
+          "northeast",
+          "northwest",
+          "southeast"
+        ],
+        "bottlenecks": []
+      },
+      "primary_path": null,
+      "alternative_path": null,
+      "graph_seconds": 5.955000233370811e-05,
+      "analysis_seconds": 2.987399057019502e-05,
+      "path_seconds": 3.75900708604604e-06,
+      "total_seconds": 9.318299998994917e-05
+    },
+    {
+      "environment": "double_gallery",
+      "agent": {
+        "name": "pedestrian",
+        "radius": 0.3,
+        "height": 1.8,
+        "max_step": 0.2,
+        "margin": 0.05,
+        "required_width": 0.7,
+        "required_height": 1.85
+      },
+      "analysis": {
+        "agent": "pedestrian",
+        "entrance": "southwest",
+        "total_rooms": 6,
+        "admissible_rooms": 6,
+        "admissible_connections": 7,
+        "rejected_connections": 0,
+        "components": 1,
+        "component_members": [
+          [
+            "northcenter",
+            "northeast",
+            "northwest",
+            "southcenter",
+            "southeast",
+            "southwest"
+          ]
+        ],
+        "cycle_rank": 2,
+        "reachable_rooms": [
+          "northcenter",
+          "northeast",
+          "northwest",
+          "southcenter",
+          "southeast",
+          "southwest"
+        ],
+        "reachable_count": 6,
+        "accessibility_ratio": 1.0,
+        "inaccessible_rooms": [],
+        "articulation_points": [],
+        "bridges": [],
+        "degrees": {
+          "northcenter": 3,
+          "northeast": 2,
+          "northwest": 2,
+          "southcenter": 3,
+          "southeast": 2,
+          "southwest": 2
+        },
+        "dead_ends": [],
+        "isolated_rooms": [],
+        "bottlenecks": [
+          {
+            "source": "northcenter",
+            "destination": "northeast",
+            "width_slack": 0.5,
+            "height_slack": 0.3500000000000001
+          },
+          {
+            "source": "northcenter",
+            "destination": "southcenter",
+            "width_slack": 0.5,
+            "height_slack": 0.3500000000000001
+          },
+          {
+            "source": "northeast",
+            "destination": "southeast",
+            "width_slack": 0.5,
+            "height_slack": 0.3500000000000001
+          },
+          {
+            "source": "northwest",
+            "destination": "northcenter",
+            "width_slack": 0.5,
+            "height_slack": 0.3500000000000001
+          },
+          {
+            "source": "southcenter",
+            "destination": "southwest",
+            "width_slack": 0.5,
+            "height_slack": 0.3500000000000001
+          },
+          {
+            "source": "southeast",
+            "destination": "southcenter",
+            "width_slack": 0.5,
+            "height_slack": 0.3500000000000001
+          },
+          {
+            "source": "southwest",
+            "destination": "northwest",
+            "width_slack": 0.5,
+            "height_slack": 0.3500000000000001
+          }
+        ]
+      },
+      "primary_path": {
+        "rooms": [
+          "southwest",
+          "northwest",
+          "northcenter",
+          "northeast"
+        ],
+        "distance": 31.200000000000003,
+        "connections": 3,
+        "minimum_width": 1.2,
+        "minimum_height": 2.2,
+        "maximum_step": 0.0
+      },
+      "alternative_path": {
+        "rooms": [
+          "southwest",
+          "southcenter",
+          "southeast",
+          "northeast"
+        ],
+        "distance": 31.200000000000003,
+        "connections": 3,
+        "minimum_width": 1.2,
+        "minimum_height": 2.2,
+        "maximum_step": 0.0
+      },
+      "graph_seconds": 9.931599197443575e-05,
+      "analysis_seconds": 0.00010990000737365335,
+      "path_seconds": 7.4486990342848e-05,
+      "total_seconds": 0.0002837029896909371
+    },
+    {
+      "environment": "double_gallery",
+      "agent": {
+        "name": "wide_occupant",
+        "radius": 0.6,
+        "height": 1.5,
+        "max_step": 0.02,
+        "margin": 0.05,
+        "required_width": 1.3,
+        "required_height": 1.55
+      },
+      "analysis": {
+        "agent": "wide_occupant",
+        "entrance": "southwest",
+        "total_rooms": 6,
+        "admissible_rooms": 6,
+        "admissible_connections": 0,
+        "rejected_connections": 7,
+        "components": 6,
+        "component_members": [
+          [
+            "northcenter"
+          ],
+          [
+            "northeast"
+          ],
+          [
+            "northwest"
+          ],
+          [
+            "southcenter"
+          ],
+          [
+            "southeast"
+          ],
+          [
+            "southwest"
+          ]
+        ],
+        "cycle_rank": 0,
+        "reachable_rooms": [
+          "southwest"
+        ],
+        "reachable_count": 1,
+        "accessibility_ratio": 0.16666666666666666,
+        "inaccessible_rooms": [
+          "northcenter",
+          "northeast",
+          "northwest",
+          "southcenter",
+          "southeast"
+        ],
+        "articulation_points": [],
+        "bridges": [],
+        "degrees": {
+          "northcenter": 0,
+          "northeast": 0,
+          "northwest": 0,
+          "southcenter": 0,
+          "southeast": 0,
+          "southwest": 0
+        },
+        "dead_ends": [],
+        "isolated_rooms": [
+          "northcenter",
+          "northeast",
+          "northwest",
+          "southcenter",
+          "southeast",
+          "southwest"
+        ],
+        "bottlenecks": []
+      },
+      "primary_path": null,
+      "alternative_path": null,
+      "graph_seconds": 8.942399290390313e-05,
+      "analysis_seconds": 5.1834009354934096e-05,
+      "path_seconds": 3.857989213429391e-06,
+      "total_seconds": 0.00014511599147226661
+    },
+    {
+      "environment": "double_gallery",
+      "agent": {
+        "name": "compact_robot",
+        "radius": 0.2,
+        "height": 0.5,
+        "max_step": 0.05,
+        "margin": 0.05,
+        "required_width": 0.5,
+        "required_height": 0.55
+      },
+      "analysis": {
+        "agent": "compact_robot",
+        "entrance": "southwest",
+        "total_rooms": 6,
+        "admissible_rooms": 6,
+        "admissible_connections": 7,
+        "rejected_connections": 0,
+        "components": 1,
+        "component_members": [
+          [
+            "northcenter",
+            "northeast",
+            "northwest",
+            "southcenter",
+            "southeast",
+            "southwest"
+          ]
+        ],
+        "cycle_rank": 2,
+        "reachable_rooms": [
+          "northcenter",
+          "northeast",
+          "northwest",
+          "southcenter",
+          "southeast",
+          "southwest"
+        ],
+        "reachable_count": 6,
+        "accessibility_ratio": 1.0,
+        "inaccessible_rooms": [],
+        "articulation_points": [],
+        "bridges": [],
+        "degrees": {
+          "northcenter": 3,
+          "northeast": 2,
+          "northwest": 2,
+          "southcenter": 3,
+          "southeast": 2,
+          "southwest": 2
+        },
+        "dead_ends": [],
+        "isolated_rooms": [],
+        "bottlenecks": [
+          {
+            "source": "northcenter",
+            "destination": "northeast",
+            "width_slack": 0.7,
+            "height_slack": 1.6500000000000001
+          },
+          {
+            "source": "northcenter",
+            "destination": "southcenter",
+            "width_slack": 0.7,
+            "height_slack": 1.6500000000000001
+          },
+          {
+            "source": "northeast",
+            "destination": "southeast",
+            "width_slack": 0.7,
+            "height_slack": 1.6500000000000001
+          },
+          {
+            "source": "northwest",
+            "destination": "northcenter",
+            "width_slack": 0.7,
+            "height_slack": 1.6500000000000001
+          },
+          {
+            "source": "southcenter",
+            "destination": "southwest",
+            "width_slack": 0.7,
+            "height_slack": 1.6500000000000001
+          },
+          {
+            "source": "southeast",
+            "destination": "southcenter",
+            "width_slack": 0.7,
+            "height_slack": 1.6500000000000001
+          },
+          {
+            "source": "southwest",
+            "destination": "northwest",
+            "width_slack": 0.7,
+            "height_slack": 1.6500000000000001
+          }
+        ]
+      },
+      "primary_path": {
+        "rooms": [
+          "southwest",
+          "northwest",
+          "northcenter",
+          "northeast"
+        ],
+        "distance": 31.200000000000003,
+        "connections": 3,
+        "minimum_width": 1.2,
+        "minimum_height": 2.2,
+        "maximum_step": 0.0
+      },
+      "alternative_path": {
+        "rooms": [
+          "southwest",
+          "southcenter",
+          "southeast",
+          "northeast"
+        ],
+        "distance": 31.200000000000003,
+        "connections": 3,
+        "minimum_width": 1.2,
+        "minimum_height": 2.2,
+        "maximum_step": 0.0
+      },
+      "graph_seconds": 9.624900121707469e-05,
+      "analysis_seconds": 0.00013967599079478532,
+      "path_seconds": 7.409100362565368e-05,
+      "total_seconds": 0.0003100159956375137
+    },
+    {
+      "environment": "double_gallery",
+      "agent": {
+        "name": "tall_occupant",
+        "radius": 0.3,
+        "height": 2.3,
+        "max_step": 0.2,
+        "margin": 0.05,
+        "required_width": 0.7,
+        "required_height": 2.3499999999999996
+      },
+      "analysis": {
+        "agent": "tall_occupant",
+        "entrance": "southwest",
+        "total_rooms": 6,
+        "admissible_rooms": 6,
+        "admissible_connections": 0,
+        "rejected_connections": 7,
+        "components": 6,
+        "component_members": [
+          [
+            "northcenter"
+          ],
+          [
+            "northeast"
+          ],
+          [
+            "northwest"
+          ],
+          [
+            "southcenter"
+          ],
+          [
+            "southeast"
+          ],
+          [
+            "southwest"
+          ]
+        ],
+        "cycle_rank": 0,
+        "reachable_rooms": [
+          "southwest"
+        ],
+        "reachable_count": 1,
+        "accessibility_ratio": 0.16666666666666666,
+        "inaccessible_rooms": [
+          "northcenter",
+          "northeast",
+          "northwest",
+          "southcenter",
+          "southeast"
+        ],
+        "articulation_points": [],
+        "bridges": [],
+        "degrees": {
+          "northcenter": 0,
+          "northeast": 0,
+          "northwest": 0,
+          "southcenter": 0,
+          "southeast": 0,
+          "southwest": 0
+        },
+        "dead_ends": [],
+        "isolated_rooms": [
+          "northcenter",
+          "northeast",
+          "northwest",
+          "southcenter",
+          "southeast",
+          "southwest"
+        ],
+        "bottlenecks": []
+      },
+      "primary_path": null,
+      "alternative_path": null,
+      "graph_seconds": 0.00010218500392511487,
+      "analysis_seconds": 6.914499681442976e-05,
+      "path_seconds": 4.055997123941779e-06,
+      "total_seconds": 0.0001753859978634864
+    }
+  ],
+  "total_analyses": 20,
+  "total_seconds": 0.01835740200476721
+}
