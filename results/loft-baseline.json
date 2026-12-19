@@ -1,0 +1,122 @@
+[
+  {
+    "vertices": 2112,
+    "edges": 4282,
+    "faces": 2172,
+    "euler_characteristic": 2,
+    "connected_components": 1,
+    "boundary_edges": 0,
+    "boundary_components": 0,
+    "nonmanifold_edges": 0,
+    "nonmanifold_vertices": 0,
+    "manifold": true,
+    "closed": true,
+    "orientable": true,
+    "genus": 0,
+    "crosscaps": null,
+    "name": "circular_transition",
+    "seconds": 0.34620911999809323,
+    "blend_bytes": 1021372,
+    "glb_bytes": 225800,
+    "assets": {
+      "blend": "assets/lofts/circular_transition.blend",
+      "glb": "assets/lofts/circular_transition.glb"
+    }
+  },
+  {
+    "vertices": 2112,
+    "edges": 4282,
+    "faces": 2172,
+    "euler_characteristic": 2,
+    "connected_components": 1,
+    "boundary_edges": 0,
+    "boundary_components": 0,
+    "nonmanifold_edges": 0,
+    "nonmanifold_vertices": 0,
+    "manifold": true,
+    "closed": true,
+    "orientable": true,
+    "genus": 0,
+    "crosscaps": null,
+    "name": "elliptical_transition",
+    "seconds": 0.05635908000112977,
+    "blend_bytes": 1021372,
+    "glb_bytes": 226052,
+    "assets": {
+      "blend": "assets/lofts/elliptical_transition.blend",
+      "glb": "assets/lofts/elliptical_transition.glb"
+    }
+  },
+  {
+    "vertices": 2112,
+    "edges": 4282,
+    "faces": 2172,
+    "euler_characteristic": 2,
+    "connected_components": 1,
+    "boundary_edges": 0,
+    "boundary_components": 0,
+    "nonmanifold_edges": 0,
+    "nonmanifold_vertices": 0,
+    "manifold": true,
+    "closed": true,
+    "orientable": true,
+    "genus": 0,
+    "crosscaps": null,
+    "name": "vaulted_transition",
+    "seconds": 0.07667757000308484,
+    "blend_bytes": 1021372,
+    "glb_bytes": 146288,
+    "assets": {
+      "blend": "assets/lofts/vaulted_transition.blend",
+      "glb": "assets/lofts/vaulted_transition.glb"
+    }
+  },
+  {
+    "vertices": 3136,
+    "edges": 6330,
+    "faces": 3196,
+    "euler_characteristic": 2,
+    "connected_components": 1,
+    "boundary_edges": 0,
+    "boundary_components": 0,
+    "nonmanifold_edges": 0,
+    "nonmanifold_vertices": 0,
+    "manifold": true,
+    "closed": true,
+    "orientable": true,
+    "genus": 0,
+    "crosscaps": null,
+    "name": "organic_column",
+    "seconds": 0.08220536999579053,
+    "blend_bytes": 1108412,
+    "glb_bytes": 336504,
+    "assets": {
+      "blend": "assets/lofts/organic_column.blend",
+      "glb": "assets/lofts/organic_column.glb"
+    }
+  },
+  {
+    "vertices": 3136,
+    "edges": 6330,
+    "faces": 3196,
+    "euler_characteristic": 2,
+    "connected_components": 1,
+    "boundary_edges": 0,
+    "boundary_components": 0,
+    "nonmanifold_edges": 0,
+    "nonmanifold_vertices": 0,
+    "manifold": true,
+    "closed": true,
+    "orientable": true,
+    "genus": 0,
+    "crosscaps": null,
+    "name": "curved_transition",
+    "seconds": 0.10459016999811865,
+    "blend_bytes": 1108412,
+    "glb_bytes": 336808,
+    "assets": {
+      "blend": "assets/lofts/curved_transition.blend",
+      "glb": "assets/lofts/curved_transition.glb"
+    }
+  }
+]
