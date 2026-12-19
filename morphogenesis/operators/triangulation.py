@@ -1,7 +1,8 @@
+from math import isclose
 from morphogenesis.differential.vector import distance
 
 
-def triangulate(vertices, faces):
+def triangulate(vertices, faces, tolerance=1e-10):
     triangles = []
 
     for face in faces:
@@ -19,7 +20,20 @@ def triangulate(vertices, faces):
             ac = distance(vertices[a], vertices[c])
             bd = distance(vertices[b], vertices[d])
 
-            if ac <= bd:
+            if isclose(
+                ac,
+                bd,
+                rel_tol=tolerance,
+                abs_tol=0.0,
+            ):
+                use_ac = (
+                    tuple(sorted((a, c)))
+                    < tuple(sorted((b, d)))
+                )
+            else:
+                use_ac = ac < bd
+
+            if use_ac:
                 triangles.extend([
                     (a, b, c),
                     (a, c, d),
