@@ -30,3 +30,11 @@ surfaces:
 
 topology:
 > python3 experiments/geometry/topological_catalogue.py
+
+.PHONY: differential convergence
+
+differential:
+> python3 experiments/geometry/differential_catalogue.py
+
+convergence:
+> python3 experiments/geometry/convergence.py
