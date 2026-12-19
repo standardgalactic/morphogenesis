@@ -54,6 +54,10 @@ def part(name, kind, color, boxes, entity=None):
     )
 
 
+def bookshelf_facing(item):
+    return 1 if item.y <= 0 else -1
+
+
 def articulate_bookshelf(item, identifiers=()):
     """Fit at most 64 individually identified volumes inside a shelf."""
     if item.kind != "bookshelf":
@@ -80,7 +84,7 @@ def articulate_bookshelf(item, identifiers=()):
     step = (item.height - t) / 4
 
     # Shelves in the northern half face south, and vice versa.
-    facing = 1 if item.y <= 0 else -1
+    facing = bookshelf_facing(item)
 
     if facing == 1:
         back = Box(left, b.ymin, b.zmin,

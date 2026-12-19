@@ -12,6 +12,9 @@ from morphogenesis.spatial.admissibility import AGENT_PROFILES
 from morphogenesis.spatial.navigability import build_navigation_graph
 
 
+from .wayfinding import build_wayfinding
+
+
 EPS = 1e-8
 
 
@@ -231,6 +234,8 @@ def build_scene(realized, max_triangles=100000, detailed=True):
         target = navigation.nodes[neighbors[0][0]]["position"]
         yaw = atan2(target[0] - spawn[0], target[1] - spawn[1])
 
+    wayfinding = build_wayfinding(realized)
+
     return {
         "schema_version": 1,
         "meshes": meshes,
@@ -239,6 +244,7 @@ def build_scene(realized, max_triangles=100000, detailed=True):
         "furnishings": furnishings,
         "documents": documents,
         "books": books,
+        "wayfinding": wayfinding,
         "navigation": navigation.manifest(),
         "semantic_fingerprint": compiled.semantics.manifest()["fingerprint"],
         "collision": {
@@ -258,6 +264,7 @@ def build_scene(realized, max_triangles=100000, detailed=True):
             "furnishings": len(furnishings),
             "documents": len(documents),
             "books": len(books),
+            "signs": len(wayfinding["signs"]),
             "triangles": triangle_count,
         },
     }

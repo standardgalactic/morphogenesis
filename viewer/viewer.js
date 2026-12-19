@@ -3,9 +3,10 @@
 (() => {
     const scene = globalThis.MORPHOGENESIS_SCENE;
     const collision = globalThis.MorphCollision;
+    const wayfinding = globalThis.MorphWayfinding;
     const $ = id => document.getElementById(id);
 
-    if (!scene || !collision) {
+    if (!scene || !collision || !wayfinding) {
         $("error").textContent = "Scene missing. Run the scene exporter.";
         return;
     }
@@ -21,6 +22,8 @@
     const vertexShader = `
         attribute vec3 position;
         attribute vec3 color;
+        attribute float bookIndex;
+        uniform float selectedBook;
         varying vec3 surfaceColor;
 
         uniform vec3 eye;
@@ -48,6 +51,10 @@
             );
 
             surfaceColor = color;
+
+            if (selectedBook >= 0.0 && abs(bookIndex - selectedBook) < 0.1) {
+                surfaceColor = mix(color, vec3(1.0, 0.77, 0.24), 0.63);
+            }
         }
     `;
 
@@ -86,6 +93,9 @@
     gl.useProgram(program);
 
     const data = [];
+    const bookIndices = new Map(
+        (scene.books || []).map((b, i) => [b.identifier, i])
+    );
 
     for (const mesh of scene.meshes) {
         for (const triangle of mesh.triangles) {
@@ -123,7 +133,7 @@
             const color = base.map(x => x * light);
 
             for (const point of [a, b, c]) {
-                data.push(...point, ...color);
+                data.push(...point, ...color, bookIndices.get(mesh.entity) ?? -1);
             }
         }
     }
@@ -137,15 +147,29 @@
         gl.STATIC_DRAW
     );
 
-    for (const [name, offset] of [["position", 0], ["color", 12]]) {
-        const loc = gl.getAttribLocation(program, name);
-        gl.enableVertexAttribArray(loc);
-        gl.vertexAttribPointer(loc, 3, gl.FLOAT, false, 24, offset);
+    const attributes = [
+        ["position", 3, 0], ["color", 3, 12], ["bookIndex", 1, 24]
+    ].map(([name, size, offset]) => [
+        gl.getAttribLocation(program, name), size, offset
+    ]);
+
+    function bindGeometry() {
+        gl.useProgram(program);
+        gl.bindBuffer(gl.ARRAY_BUFFER, buffer);
+
+        for (const [loc, size, offset] of attributes) {
+            gl.enableVertexAttribArray(loc);
+            gl.vertexAttribPointer(loc, size, gl.FLOAT, false, 28, offset);
+        }
     }
+
+    const drawSigns = wayfinding.createRenderer(
+        gl, scene.wayfinding?.signs || []
+    );
 
     const uniforms = {};
 
-    for (const name of ["eye", "forward", "right", "up", "aspect"]) {
+    for (const name of ["eye", "forward", "right", "up", "aspect", "selectedBook"]) {
         uniforms[name] = gl.getUniformLocation(program, name);
     }
 
@@ -171,30 +195,8 @@
         scene.documents.map(d => [d.identifier, d])
     );
 
-    function route(source, destination) {
-        const queue = [[source]];
-        const visited = new Set([source]);
-
-        for (let i = 0; i < queue.length; i++) {
-            const path = queue[i];
-            const end = path[path.length - 1];
-
-            if (end === destination) return path;
-
-            for (const edge of scene.navigation.edges) {
-                const next =
-                    edge.source === end ? edge.destination :
-                    edge.destination === end ? edge.source : null;
-
-                if (next && !visited.has(next)) {
-                    visited.add(next);
-                    queue.push([...path, next]);
-                }
-            }
-        }
-
-        return null;
-    }
+    const route = (source, destination) =>
+        wayfinding.route(scene.navigation, source, destination);
 
     function refreshRoute() {
         const doc = documents.get(selected);
@@ -419,13 +421,36 @@
         const cy = Math.cos(yaw);
         const sy = Math.sin(yaw);
 
+        bindGeometry();
+
+        gl.uniform1f(uniforms.selectedBook, bookIndices.get(selected) ?? -1);
         gl.uniform3f(uniforms.eye, x, y, scene.spawn.eye_height);
         gl.uniform3f(uniforms.forward, sy*cp, cy*cp, sp);
         gl.uniform3f(uniforms.right, cy, -sy, 0);
         gl.uniform3f(uniforms.up, -sy*sp, -cy*sp, cp);
         gl.uniform1f(uniforms.aspect, width / height);
 
-        gl.drawArrays(gl.TRIANGLES, 0, data.length / 6);
+        gl.drawArrays(gl.TRIANGLES, 0, data.length / 7);
+
+        for (const [loc] of attributes) gl.disableVertexAttribArray(loc);
+
+        const passage = scene.corridors.find(c =>
+            collision.contains(c.bounds, x, y)
+        );
+
+        const target = wayfinding.target(
+            scene, documents.get(selected), currentRoom, lastRoom, passage?.name
+        );
+
+        $("guidance").textContent = wayfinding.guidance(target, x, y, yaw);
+
+        drawSigns({
+            eye: [x, y, scene.spawn.eye_height],
+            forward: [sy*cp, cy*cp, sp],
+            right: [cy, -sy, 0],
+            up: [-sy*sp, -cy*sp, cp],
+            aspect: width / height
+        }, target?.sign);
     }
 
     let previous = performance.now();
