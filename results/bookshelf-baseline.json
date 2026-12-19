@@ -1,0 +1,26 @@
+[
+  {
+    "books": 0,
+    "parts": 1,
+    "vertices": 120,
+    "triangles": 236
+  },
+  {
+    "books": 1,
+    "parts": 3,
+    "vertices": 152,
+    "triangles": 292
+  },
+  {
+    "books": 20,
+    "parts": 41,
+    "vertices": 760,
+    "triangles": 1356
+  },
+  {
+    "books": 64,
+    "parts": 129,
+    "vertices": 2168,
+    "triangles": 3820
+  }
+]

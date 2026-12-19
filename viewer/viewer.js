@@ -105,7 +105,9 @@
 
             let base;
 
-            if (mesh.kind === "furnishing") {
+            if (mesh.color) {
+                base = mesh.color;
+            } else if (mesh.kind === "furnishing") {
                 base = [0.64, 0.42, 0.22];
             } else if (nz > 0.5) {
                 base = [0.34, 0.37, 0.34];
@@ -269,6 +271,13 @@
 
         $("details").textContent =
             `${doc.title}\nRoom: ${roomTitle(doc.room)}\nShelf: ${doc.furnishing}`;
+
+        const book = (scene.books || []).find(
+            b => b.identifier === doc.identifier &&
+                 b.room === doc.room && b.furnishing === doc.furnishing
+        );
+
+        if (book) $("details").textContent += `\nTier: ${book.tier} (from floor)`;
 
         $("details").style.whiteSpace = "pre-line";
         $("source").replaceChildren();

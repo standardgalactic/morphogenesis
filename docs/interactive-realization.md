@@ -34,7 +34,7 @@ Axis-separated movement permits sliding along architectural boundaries.
 The initial viewer supports level, orthogonal environments, stationary
 furnishings and desktop keyboard exploration.
 
-Furniture meshes are geometric proxies rather than detailed models.
+Bookshelves support articulated geometry and optional proxy representations.
 Room-level routes do not establish arbitrary furniture-level reachability.
 
 Scene generation is bounded by the existing architectural realization

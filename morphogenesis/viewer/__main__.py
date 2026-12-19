@@ -18,6 +18,7 @@ def main():
     parser.add_argument("index")
     parser.add_argument("--namespace", default="corpus")
     parser.add_argument("--output", default="viewer/scene.js")
+    parser.add_argument("--proxy", action="store_true")
     args = parser.parse_args()
 
     start = perf_counter()
@@ -38,7 +39,7 @@ def main():
 
     print("Consolidating interactive scene...", flush=True)
 
-    scene = build_scene(realized)
+    scene = build_scene(realized, detailed=not args.proxy)
 
     payload = (
         "globalThis.MORPHOGENESIS_SCENE = "
