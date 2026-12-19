@@ -66,6 +66,7 @@ def compile_corpus(
     namespace="corpus",
     policy=None,
     semantic_order=False,
+    lexical_order=False,
 ):
     if policy is None:
         policy = AllocationPolicy()
@@ -109,8 +110,10 @@ def compile_corpus(
     cartography = None
     ordered = allocations
 
-    if semantic_order:
-        cartography = analyze_cartography(index, allocations)
+    if semantic_order or lexical_order:
+        cartography = analyze_cartography(
+            index, allocations, lexical_order=lexical_order,
+        )
 
         by_name = {
             room.name: room

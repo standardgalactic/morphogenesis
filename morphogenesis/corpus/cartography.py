@@ -5,6 +5,7 @@ from itertools import combinations, islice
 from math import fsum
 
 from .records import CorpusError
+from .affinity import analyze_affinity
 
 
 def normalize(term):
@@ -65,6 +66,7 @@ def analyze_cartography(
     max_features=128,
     max_swaps=8,
     max_evaluations=16384,
+    lexical_order=False,
 ):
     if any(type(v) is not int for v in (
         max_rooms, max_features, max_swaps, max_evaluations
@@ -144,6 +146,18 @@ def analyze_cartography(
             if b is not None and a != b:
                 references[tuple(sorted((a, b)))] += 1
 
+    lexical_totals = Counter()
+    lexical_report = None
+    if lexical_order:
+        lexical_report = analyze_affinity(index)
+        for pair in lexical_report["relationships"]:
+            a, b = (locations[key] for key in pair["documents"])
+            if a != b:
+                lexical_totals[tuple(sorted((a, b)))] += pair["similarity"]
+
+    metadata_weight = 0.375 if lexical_order else 0.75
+    text_weight = 0.375 if lexical_order else 0.0
+
     affinity = [[0.0] * n for _ in range(n)]
     pairs = []
 
@@ -159,7 +173,15 @@ def analyze_cartography(
 
         refs = references[i, j]
 
-        weight = 0.75 * similarity + 0.25 * bool(refs)
+        denominator = max(
+            1, len(allocations[i].document_keys) * len(allocations[j].document_keys)
+        )
+        lexical = lexical_totals[i, j] / denominator
+        weight = (
+            metadata_weight * similarity
+            + text_weight * lexical
+            + 0.25 * bool(refs)
+        )
 
         affinity[i][j] = affinity[j][i] = weight
 
@@ -168,6 +190,7 @@ def analyze_cartography(
                 "rooms": [names[i], names[j]],
                 "similarity": similarity,
                 "metadata_distance": 1 - similarity,
+                **({"lexical_similarity": lexical} if lexical_order else {}),
                 "references": refs,
                 "affinity": weight,
             })
@@ -242,11 +265,18 @@ def analyze_cartography(
 
     return {
         "schema_version": 1,
-        "metric": "weighted_jaccard",
+        "metric": (
+            "weighted_jaccard_and_tfidf_cosine" if lexical_order
+            else "weighted_jaccard"
+        ),
         "affinity_weights": {
-            "metadata": 0.75,
+            "metadata": metadata_weight,
+            **({"lexical": text_weight} if lexical_order else {}),
             "references": 0.25,
         },
+        **({"lexical_evidence": {
+            k: v for k, v in lexical_report.items() if k != "relationships"
+        }} if lexical_order else {}),
         "baseline_order": names,
         "room_order": [names[i] for i in order],
         "room_pairs": n * (n - 1) // 2,

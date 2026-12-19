@@ -20,6 +20,10 @@ def main():
     parser.add_argument("--output", default="viewer/scene.js")
     parser.add_argument("--proxy", action="store_true")
     parser.add_argument("--semantic-order", action="store_true")
+    parser.add_argument(
+        "--lexical-order", action="store_true",
+        help="Supplement semantic cartography with title and abstract affinities",
+    )
     args = parser.parse_args()
 
     start = perf_counter()
@@ -30,7 +34,17 @@ def main():
         read_corpus(args.index),
         namespace=args.namespace,
         semantic_order=args.semantic_order,
+        lexical_order=args.lexical_order,
     )
+
+    if compiled.cartography is not None and args.lexical_order:
+        report = compiled.cartography
+        print(json.dumps({
+            "metric": report["metric"],
+            "before_mean_hops": report["before_mean_hops"],
+            "after_mean_hops": report["after_mean_hops"],
+            "accepted_swaps": report["accepted_swaps"],
+        }, indent=2), flush=True)
 
     print("Realizing architecture...", flush=True)
 
