@@ -1,0 +1,83 @@
+{
+  "name": "obstacle_detour",
+  "route": {
+    "points": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        -4.9
+      ],
+      [
+        20.0,
+        -4.9
+      ],
+      [
+        20.0,
+        0.0
+      ]
+    ],
+    "length": 29.8,
+    "bends": 2,
+    "candidate_nodes": 12,
+    "expanded_states": 15,
+    "cost": 30.299999999999997
+  },
+  "corridor": {
+    "name": "obstacle_detour",
+    "points": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        -4.9
+      ],
+      [
+        20.0,
+        -4.9
+      ],
+      [
+        20.0,
+        0.0
+      ]
+    ],
+    "width": 1.2,
+    "height": 2.2,
+    "thickness": 0.2,
+    "elevation": 0.0,
+    "length": 29.8,
+    "bends": 2
+  },
+  "obstacles": [
+    {
+      "xmin": 7,
+      "ymin": -4,
+      "xmax": 13,
+      "ymax": 4
+    }
+  ],
+  "topology": {
+    "vertices": 240,
+    "edges": 480,
+    "faces": 240,
+    "euler_characteristic": 0,
+    "connected_components": 1,
+    "boundary_edges": 0,
+    "boundary_components": 0,
+    "nonmanifold_edges": 0,
+    "nonmanifold_vertices": 0,
+    "manifold": true,
+    "closed": true,
+    "orientable": true,
+    "genus": 1,
+    "crosscaps": null
+  },
+  "routing_seconds": 0.00019726500613614917,
+  "mesh_seconds": 0.0005959910049568862,
+  "validation_seconds": 0.0016729700000723824,
+  "total_seconds": 0.0024662260111654177
+}

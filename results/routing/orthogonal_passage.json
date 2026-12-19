@@ -1,0 +1,68 @@
+{
+  "name": "orthogonal_passage",
+  "route": {
+    "points": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        12.0
+      ],
+      [
+        20.0,
+        12.0
+      ]
+    ],
+    "length": 32.0,
+    "bends": 1,
+    "candidate_nodes": 4,
+    "expanded_states": 4,
+    "cost": 32.25
+  },
+  "corridor": {
+    "name": "orthogonal_passage",
+    "points": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        12.0
+      ],
+      [
+        20.0,
+        12.0
+      ]
+    ],
+    "width": 1.2,
+    "height": 2.2,
+    "thickness": 0.2,
+    "elevation": 0.0,
+    "length": 32.0,
+    "bends": 1
+  },
+  "obstacles": [],
+  "topology": {
+    "vertices": 140,
+    "edges": 280,
+    "faces": 140,
+    "euler_characteristic": 0,
+    "connected_components": 1,
+    "boundary_edges": 0,
+    "boundary_components": 0,
+    "nonmanifold_edges": 0,
+    "nonmanifold_vertices": 0,
+    "manifold": true,
+    "closed": true,
+    "orientable": true,
+    "genus": 1,
+    "crosscaps": null
+  },
+  "routing_seconds": 9.202100045513362e-05,
+  "mesh_seconds": 0.0003594179870560765,
+  "validation_seconds": 0.002032388001680374,
+  "total_seconds": 0.0024838269891915843
+}

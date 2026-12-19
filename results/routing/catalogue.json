@@ -1,0 +1,311 @@
+{
+  "environments": [
+    {
+      "name": "straight_passage",
+      "route": {
+        "points": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            20.0,
+            0.0
+          ]
+        ],
+        "length": 20.0,
+        "bends": 0,
+        "candidate_nodes": 2,
+        "expanded_states": 2,
+        "cost": 20.0
+      },
+      "corridor": {
+        "name": "straight_passage",
+        "points": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            20.0,
+            0.0
+          ]
+        ],
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "elevation": 0.0,
+        "length": 20.0,
+        "bends": 0
+      },
+      "obstacles": [],
+      "topology": {
+        "vertices": 32,
+        "edges": 64,
+        "faces": 32,
+        "euler_characteristic": 0,
+        "connected_components": 1,
+        "boundary_edges": 0,
+        "boundary_components": 0,
+        "nonmanifold_edges": 0,
+        "nonmanifold_vertices": 0,
+        "manifold": true,
+        "closed": true,
+        "orientable": true,
+        "genus": 1,
+        "crosscaps": null
+      },
+      "routing_seconds": 7.660800474695861e-05,
+      "mesh_seconds": 7.71549966884777e-05,
+      "validation_seconds": 0.0003831310023088008,
+      "total_seconds": 0.0005368940037442371
+    },
+    {
+      "name": "orthogonal_passage",
+      "route": {
+        "points": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            12.0
+          ],
+          [
+            20.0,
+            12.0
+          ]
+        ],
+        "length": 32.0,
+        "bends": 1,
+        "candidate_nodes": 4,
+        "expanded_states": 4,
+        "cost": 32.25
+      },
+      "corridor": {
+        "name": "orthogonal_passage",
+        "points": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            12.0
+          ],
+          [
+            20.0,
+            12.0
+          ]
+        ],
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "elevation": 0.0,
+        "length": 32.0,
+        "bends": 1
+      },
+      "obstacles": [],
+      "topology": {
+        "vertices": 140,
+        "edges": 280,
+        "faces": 140,
+        "euler_characteristic": 0,
+        "connected_components": 1,
+        "boundary_edges": 0,
+        "boundary_components": 0,
+        "nonmanifold_edges": 0,
+        "nonmanifold_vertices": 0,
+        "manifold": true,
+        "closed": true,
+        "orientable": true,
+        "genus": 1,
+        "crosscaps": null
+      },
+      "routing_seconds": 9.202100045513362e-05,
+      "mesh_seconds": 0.0003594179870560765,
+      "validation_seconds": 0.002032388001680374,
+      "total_seconds": 0.0024838269891915843
+    },
+    {
+      "name": "obstacle_detour",
+      "route": {
+        "points": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -4.9
+          ],
+          [
+            20.0,
+            -4.9
+          ],
+          [
+            20.0,
+            0.0
+          ]
+        ],
+        "length": 29.8,
+        "bends": 2,
+        "candidate_nodes": 12,
+        "expanded_states": 15,
+        "cost": 30.299999999999997
+      },
+      "corridor": {
+        "name": "obstacle_detour",
+        "points": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -4.9
+          ],
+          [
+            20.0,
+            -4.9
+          ],
+          [
+            20.0,
+            0.0
+          ]
+        ],
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "elevation": 0.0,
+        "length": 29.8,
+        "bends": 2
+      },
+      "obstacles": [
+        {
+          "xmin": 7,
+          "ymin": -4,
+          "xmax": 13,
+          "ymax": 4
+        }
+      ],
+      "topology": {
+        "vertices": 240,
+        "edges": 480,
+        "faces": 240,
+        "euler_characteristic": 0,
+        "connected_components": 1,
+        "boundary_edges": 0,
+        "boundary_components": 0,
+        "nonmanifold_edges": 0,
+        "nonmanifold_vertices": 0,
+        "manifold": true,
+        "closed": true,
+        "orientable": true,
+        "genus": 1,
+        "crosscaps": null
+      },
+      "routing_seconds": 0.00019726500613614917,
+      "mesh_seconds": 0.0005959910049568862,
+      "validation_seconds": 0.0016729700000723824,
+      "total_seconds": 0.0024662260111654177
+    },
+    {
+      "name": "multiple_obstacles",
+      "route": {
+        "points": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -8.9
+          ],
+          [
+            40.0,
+            -8.9
+          ],
+          [
+            40.0,
+            0.0
+          ]
+        ],
+        "length": 57.8,
+        "bends": 2,
+        "candidate_nodes": 56,
+        "expanded_states": 85,
+        "cost": 58.3
+      },
+      "corridor": {
+        "name": "multiple_obstacles",
+        "points": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -8.9
+          ],
+          [
+            40.0,
+            -8.9
+          ],
+          [
+            40.0,
+            0.0
+          ]
+        ],
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "elevation": 0.0,
+        "length": 57.8,
+        "bends": 2
+      },
+      "obstacles": [
+        {
+          "xmin": 6,
+          "ymin": -5,
+          "xmax": 10,
+          "ymax": 5
+        },
+        {
+          "xmin": 16,
+          "ymin": -8,
+          "xmax": 20,
+          "ymax": 2
+        },
+        {
+          "xmin": 26,
+          "ymin": -2,
+          "xmax": 30,
+          "ymax": 8
+        }
+      ],
+      "topology": {
+        "vertices": 240,
+        "edges": 480,
+        "faces": 240,
+        "euler_characteristic": 0,
+        "connected_components": 1,
+        "boundary_edges": 0,
+        "boundary_components": 0,
+        "nonmanifold_edges": 0,
+        "nonmanifold_vertices": 0,
+        "manifold": true,
+        "closed": true,
+        "orientable": true,
+        "genus": 1,
+        "crosscaps": null
+      },
+      "routing_seconds": 0.0005592369998339564,
+      "mesh_seconds": 0.0004075720062246546,
+      "validation_seconds": 0.001603201002581045,
+      "total_seconds": 0.002570010008639656
+    }
+  ],
+  "total_seconds": 0.009148070006631315
+}

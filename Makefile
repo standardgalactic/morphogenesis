@@ -79,3 +79,8 @@ realization:
 
 cyclic:
 >timeout -k 1s 5s python3 experiments/architecture/cyclic_catalogue.py
+
+.PHONY: routing
+
+routing:
+>timeout -k 1s 5s python3 experiments/spatial/routing_catalogue.py
