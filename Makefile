@@ -74,3 +74,8 @@ architecture:
 
 realization:
 >timeout -k 1s 5s python3 experiments/spatial/realization_catalogue.py
+
+.PHONY: cyclic
+
+cyclic:
+>timeout -k 1s 5s python3 experiments/architecture/cyclic_catalogue.py

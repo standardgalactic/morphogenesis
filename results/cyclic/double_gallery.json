@@ -1,0 +1,391 @@
+{
+  "rooms": [
+    {
+      "name": "southwest",
+      "width": 6.0,
+      "depth": 6.0,
+      "height": 3.0,
+      "thickness": 0.2,
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "yaw": 0.0
+    },
+    {
+      "name": "northwest",
+      "width": 6.0,
+      "depth": 6.0,
+      "height": 3.0,
+      "thickness": 0.2,
+      "translation": [
+        0.0,
+        10.4,
+        0.0
+      ],
+      "yaw": 0.0
+    },
+    {
+      "name": "northcenter",
+      "width": 6.0,
+      "depth": 6.0,
+      "height": 3.0,
+      "thickness": 0.2,
+      "translation": [
+        10.4,
+        10.4,
+        0.0
+      ],
+      "yaw": -6.283185307179586
+    },
+    {
+      "name": "southcenter",
+      "width": 6.0,
+      "depth": 6.0,
+      "height": 3.0,
+      "thickness": 0.2,
+      "translation": [
+        10.400000000000002,
+        0.0,
+        0.0
+      ],
+      "yaw": 2.220446049250313e-16
+    },
+    {
+      "name": "northeast",
+      "width": 6.0,
+      "depth": 6.0,
+      "height": 3.0,
+      "thickness": 0.2,
+      "translation": [
+        20.8,
+        10.400000000000002,
+        0.0
+      ],
+      "yaw": -6.283185307179586
+    },
+    {
+      "name": "southeast",
+      "width": 6.0,
+      "depth": 6.0,
+      "height": 3.0,
+      "thickness": 0.2,
+      "translation": [
+        20.8,
+        1.7763568394002505e-15,
+        0.0
+      ],
+      "yaw": 2.220446049250313e-16
+    }
+  ],
+  "connections": [
+    [
+      [
+        "southwest",
+        "north"
+      ],
+      [
+        "northwest",
+        "south"
+      ]
+    ],
+    [
+      [
+        "northwest",
+        "east"
+      ],
+      [
+        "northcenter",
+        "west"
+      ]
+    ],
+    [
+      [
+        "northcenter",
+        "south"
+      ],
+      [
+        "southcenter",
+        "north"
+      ]
+    ],
+    [
+      [
+        "southcenter",
+        "west"
+      ],
+      [
+        "southwest",
+        "east"
+      ]
+    ],
+    [
+      [
+        "northcenter",
+        "east"
+      ],
+      [
+        "northeast",
+        "west"
+      ]
+    ],
+    [
+      [
+        "northeast",
+        "south"
+      ],
+      [
+        "southeast",
+        "north"
+      ]
+    ],
+    [
+      [
+        "southeast",
+        "west"
+      ],
+      [
+        "southcenter",
+        "east"
+      ]
+    ]
+  ],
+  "corridors": [
+    {
+      "name": "southwest__northwest",
+      "length": 4.0,
+      "width": 1.2,
+      "height": 2.2,
+      "thickness": 0.2,
+      "translation": [
+        0.0,
+        5.2,
+        0.0
+      ],
+      "yaw": 0.0
+    },
+    {
+      "name": "northwest__northcenter",
+      "length": 4.0,
+      "width": 1.2,
+      "height": 2.2,
+      "thickness": 0.2,
+      "translation": [
+        5.2,
+        10.4,
+        0.0
+      ],
+      "yaw": -1.5707963267948966
+    },
+    {
+      "name": "northcenter__southcenter",
+      "length": 4.0,
+      "width": 1.2,
+      "height": 2.2,
+      "thickness": 0.2,
+      "translation": [
+        10.4,
+        5.2,
+        0.0
+      ],
+      "yaw": -3.141592653589793
+    },
+    {
+      "name": "western_closure",
+      "length": 4.000000000000002,
+      "width": 1.2,
+      "height": 2.2,
+      "thickness": 0.2,
+      "translation": [
+        5.200000000000001,
+        -1.154631945610163e-15,
+        0.0
+      ],
+      "yaw": -4.71238898038469
+    },
+    {
+      "name": "northcenter__northeast",
+      "length": 4.0,
+      "width": 1.2,
+      "height": 2.2,
+      "thickness": 0.2,
+      "translation": [
+        15.600000000000001,
+        10.4,
+        0.0
+      ],
+      "yaw": -1.5707963267948963
+    },
+    {
+      "name": "northeast__southeast",
+      "length": 4.0,
+      "width": 1.2,
+      "height": 2.2,
+      "thickness": 0.2,
+      "translation": [
+        20.8,
+        5.200000000000002,
+        0.0
+      ],
+      "yaw": -3.141592653589793
+    },
+    {
+      "name": "eastern_closure",
+      "length": 4.0,
+      "width": 1.2,
+      "height": 2.2,
+      "thickness": 0.2,
+      "translation": [
+        15.600000000000001,
+        6.217248937900876e-16,
+        0.0
+      ],
+      "yaw": -4.71238898038469
+    }
+  ],
+  "corridor_connections": [
+    {
+      "corridor": "southwest__northwest",
+      "source": [
+        "southwest",
+        "north"
+      ],
+      "destination": [
+        "northwest",
+        "south"
+      ]
+    },
+    {
+      "corridor": "northwest__northcenter",
+      "source": [
+        "northwest",
+        "east"
+      ],
+      "destination": [
+        "northcenter",
+        "west"
+      ]
+    },
+    {
+      "corridor": "northcenter__southcenter",
+      "source": [
+        "northcenter",
+        "south"
+      ],
+      "destination": [
+        "southcenter",
+        "north"
+      ]
+    },
+    {
+      "corridor": "western_closure",
+      "source": [
+        "southcenter",
+        "west"
+      ],
+      "destination": [
+        "southwest",
+        "east"
+      ]
+    },
+    {
+      "corridor": "northcenter__northeast",
+      "source": [
+        "northcenter",
+        "east"
+      ],
+      "destination": [
+        "northeast",
+        "west"
+      ]
+    },
+    {
+      "corridor": "northeast__southeast",
+      "source": [
+        "northeast",
+        "south"
+      ],
+      "destination": [
+        "southeast",
+        "north"
+      ]
+    },
+    {
+      "corridor": "eastern_closure",
+      "source": [
+        "southeast",
+        "west"
+      ],
+      "destination": [
+        "southcenter",
+        "east"
+      ]
+    }
+  ],
+  "closures": [
+    {
+      "corridor": "western_closure",
+      "source": [
+        "southcenter",
+        "west"
+      ],
+      "destination": [
+        "southwest",
+        "east"
+      ],
+      "geometry": {
+        "length": 4.000000000000002,
+        "width": 1.2,
+        "height": 2.2,
+        "source_position": [
+          7.200000000000002,
+          -7.105427357601002e-16,
+          0.0
+        ],
+        "destination_position": [
+          3.2,
+          0.0,
+          0.0
+        ],
+        "opposition_error": 2.220446049250313e-16,
+        "alignment_error": 1.5987211554602259e-15
+      }
+    },
+    {
+      "corridor": "eastern_closure",
+      "source": [
+        "southeast",
+        "west"
+      ],
+      "destination": [
+        "southcenter",
+        "east"
+      ],
+      "geometry": {
+        "length": 4.0,
+        "width": 1.2,
+        "height": 2.2,
+        "source_position": [
+          17.6,
+          1.0658141036401502e-15,
+          0.0
+        ],
+        "destination_position": [
+          13.600000000000001,
+          7.105427357601002e-16,
+          0.0
+        ],
+        "opposition_error": 0.0,
+        "alignment_error": 5.329070518200752e-16
+      }
+    }
+  ],
+  "connectivity": {
+    "vertices": 6,
+    "edges": 7,
+    "components": 1,
+    "cycle_rank": 2,
+    "closures": 2
+  }
+}

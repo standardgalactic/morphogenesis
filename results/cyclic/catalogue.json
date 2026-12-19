@@ -1,0 +1,39 @@
+{
+  "environments": [
+    {
+      "name": "rectangular_gallery",
+      "rooms": 4,
+      "corridors": 4,
+      "faces": 496,
+      "components": 1,
+      "cycle_rank": 1,
+      "closures": 1,
+      "mesh_vertices": 640,
+      "mesh_faces": 496,
+      "construction_seconds": 0.0006383099971571937,
+      "mesh_seconds": 0.003032530003110878,
+      "serialization_seconds": 0.0005853339971508831,
+      "total_seconds": 0.004256173997418955,
+      "graph_vertices": 4,
+      "graph_edges": 4
+    },
+    {
+      "name": "double_gallery",
+      "rooms": 6,
+      "corridors": 7,
+      "faces": 808,
+      "components": 1,
+      "cycle_rank": 2,
+      "closures": 2,
+      "mesh_vertices": 1040,
+      "mesh_faces": 808,
+      "construction_seconds": 0.0015310570015572011,
+      "mesh_seconds": 0.003650963000836782,
+      "serialization_seconds": 0.0006536579894600436,
+      "total_seconds": 0.005835677991854027,
+      "graph_vertices": 6,
+      "graph_edges": 7
+    }
+  ],
+  "total_seconds": 0.010253464002744295
+}
