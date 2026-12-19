@@ -1,5 +1,7 @@
 from dataclasses import asdict
 
+from .routed_corridor import RoutedCorridor
+
 from morphogenesis.architecture.assembly import (
     Assembly,
 )
@@ -40,6 +42,8 @@ class ConnectedAssembly(Assembly):
         self.corridor_connections = []
 
     def add(self,room,placement=None):
+        if any(isinstance(c, RoutedCorridor) for c in self.corridors.values()):
+            raise ValueError("Add rooms before terminal routed connections")
         if placement is None:
             placement = Placement()
 
@@ -66,6 +70,9 @@ class ConnectedAssembly(Assembly):
         thickness=0.2,
         name=None,
     ):
+        if any(isinstance(c, RoutedCorridor) for c in self.corridors.values()):
+            raise ValueError("Add straight corridors before terminal routed connections")
+
         fixed_room = self.rooms[fixed_name]
 
         fixed_portal = fixed_room.get_portal(
@@ -195,6 +202,7 @@ class ConnectedAssembly(Assembly):
         result["corridors"] = [
             {
                 **asdict(corridor),
+                "length": corridor.length,
                 "translation": (
                     self.corridor_placements[name]
                     .translation

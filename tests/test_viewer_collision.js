@@ -22,10 +22,14 @@ for (const edge of scene.navigation.edges) {
     const a = scene.navigation.nodes[edge.source].position;
     const b = scene.navigation.nodes[edge.destination].position;
 
-    assert(
-        collision.canSweep(scene.collision, a, b),
-        `Blocked centerline: ${edge.source} -> ${edge.destination}`
-    );
+    const corridor = scene.corridors.find(c => c.name === edge.corridor);
+    const path = [a, ...(corridor?.path || []), b];
+    for (let i=1; i<path.length; i++) {
+        assert(
+            collision.canSweep(scene.collision, path[i-1], path[i]),
+            `Blocked centerline: ${edge.source} -> ${edge.destination}, segment ${i}`
+        );
+    }
 }
 
 for (const b of scene.collision.obstacles) {

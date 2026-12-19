@@ -1,0 +1,177 @@
+[
+  {
+    "requested": 0,
+    "metric": "weighted_room_hops",
+    "considered_relationships": 6,
+    "attempted_pairs": 0,
+    "initial_corridors": 6,
+    "final_corridors": 6,
+    "cycles_added": 0,
+    "before_mean_hops": 1.3182782010683307,
+    "after_mean_hops": 1.3182782010683307,
+    "accepted": [],
+    "rejected": []
+  },
+  {
+    "requested": 1,
+    "metric": "weighted_room_hops",
+    "considered_relationships": 6,
+    "attempted_pairs": 1,
+    "initial_corridors": 6,
+    "final_corridors": 7,
+    "cycles_added": 1,
+    "before_mean_hops": 1.3182782010683307,
+    "after_mean_hops": 1.1591391005341654,
+    "accepted": [
+      {
+        "rooms": [
+          "collection_2e83a7b193ab95b6ee97_0001",
+          "collection_554bad23700d299cc816_0001"
+        ],
+        "corridor": "semantic_0001",
+        "length": 16.4,
+        "bends": 1,
+        "points": [
+          [
+            -4.2,
+            -24.8
+          ],
+          [
+            -12.4,
+            -24.8
+          ],
+          [
+            -12.4,
+            -16.6
+          ]
+        ],
+        "weighted_hop_reduction": 0.53125
+      }
+    ],
+    "rejected": []
+  },
+  {
+    "requested": 2,
+    "metric": "weighted_room_hops",
+    "considered_relationships": 6,
+    "attempted_pairs": 2,
+    "initial_corridors": 6,
+    "final_corridors": 8,
+    "cycles_added": 2,
+    "before_mean_hops": 1.3182782010683307,
+    "after_mean_hops": 1.0,
+    "accepted": [
+      {
+        "rooms": [
+          "collection_2e83a7b193ab95b6ee97_0001",
+          "collection_554bad23700d299cc816_0001"
+        ],
+        "corridor": "semantic_0001",
+        "length": 16.4,
+        "bends": 1,
+        "points": [
+          [
+            -4.2,
+            -24.8
+          ],
+          [
+            -12.4,
+            -24.8
+          ],
+          [
+            -12.4,
+            -16.6
+          ]
+        ],
+        "weighted_hop_reduction": 0.53125
+      },
+      {
+        "rooms": [
+          "collection_a948c20bcef49d55bd54_0001",
+          "collection_9c5014a6b40c1c350228_0001"
+        ],
+        "corridor": "semantic_0002",
+        "length": 16.4,
+        "bends": 1,
+        "points": [
+          [
+            12.4,
+            16.6
+          ],
+          [
+            12.4,
+            24.8
+          ],
+          [
+            4.2,
+            24.8
+          ]
+        ],
+        "weighted_hop_reduction": 0.53125
+      }
+    ],
+    "rejected": []
+  },
+  {
+    "requested": 3,
+    "metric": "weighted_room_hops",
+    "considered_relationships": 6,
+    "attempted_pairs": 2,
+    "initial_corridors": 6,
+    "final_corridors": 8,
+    "cycles_added": 2,
+    "before_mean_hops": 1.3182782010683307,
+    "after_mean_hops": 1.0,
+    "accepted": [
+      {
+        "rooms": [
+          "collection_2e83a7b193ab95b6ee97_0001",
+          "collection_554bad23700d299cc816_0001"
+        ],
+        "corridor": "semantic_0001",
+        "length": 16.4,
+        "bends": 1,
+        "points": [
+          [
+            -4.2,
+            -24.8
+          ],
+          [
+            -12.4,
+            -24.8
+          ],
+          [
+            -12.4,
+            -16.6
+          ]
+        ],
+        "weighted_hop_reduction": 0.53125
+      },
+      {
+        "rooms": [
+          "collection_a948c20bcef49d55bd54_0001",
+          "collection_9c5014a6b40c1c350228_0001"
+        ],
+        "corridor": "semantic_0002",
+        "length": 16.4,
+        "bends": 1,
+        "points": [
+          [
+            12.4,
+            16.6
+          ],
+          [
+            12.4,
+            24.8
+          ],
+          [
+            4.2,
+            24.8
+          ]
+        ],
+        "weighted_hop_reduction": 0.53125
+      }
+    ],
+    "rejected": []
+  }
+]

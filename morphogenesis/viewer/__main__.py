@@ -29,6 +29,11 @@ def main():
         "--discover", action="store_true",
         help="Include related-document discovery without changing room ordering",
     )
+    parser.add_argument(
+        "--semantic-connections", action="store_true",
+        help="Attempt bounded physical shortcuts between related rooms",
+    )
+    parser.add_argument("--max-shortcuts", type=int, choices=range(0, 4), default=2)
     args = parser.parse_args()
 
     start = perf_counter()
@@ -40,10 +45,10 @@ def main():
         index,
         namespace=args.namespace,
         semantic_order=args.semantic_order,
-        lexical_order=args.lexical_order,
+        lexical_order=args.lexical_order or args.semantic_connections,
     )
 
-    if compiled.cartography is not None and args.lexical_order:
+    if compiled.cartography is not None and (args.lexical_order or args.semantic_connections):
         report = compiled.cartography
         print(json.dumps({
             "metric": report["metric"],
@@ -53,7 +58,7 @@ def main():
         }, indent=2), flush=True)
 
     discovery = None
-    if args.discover or args.lexical_order:
+    if args.discover or args.lexical_order or args.semantic_connections:
         print("Indexing related documents...", flush=True)
         discovery = build_discovery(index, compiled)
         print(
@@ -68,7 +73,11 @@ def main():
     realized = realize_corpus(
         compiled,
         agent=AGENT_PROFILES["pedestrian"],
+        semantic_connections=args.semantic_connections,
+        max_shortcuts=args.max_shortcuts,
     )
+    if realized.connectivity is not None:
+        print(json.dumps(realized.connectivity, indent=2), flush=True)
 
     print("Consolidating interactive scene...", flush=True)
 

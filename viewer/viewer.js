@@ -600,11 +600,11 @@
         for (const [loc] of attributes) gl.disableVertexAttribArray(loc);
 
         const passage = scene.corridors.find(c =>
-            collision.contains(c.bounds, x, y)
+            (c.parts || [c.bounds]).some(box => collision.contains(box, x, y))
         );
 
         const target = wayfinding.target(
-            scene, documents.get(selected), currentRoom, lastRoom, passage?.name
+            scene, documents.get(selected), currentRoom, lastRoom, passage?.name, [x, y]
         );
 
         $("guidance").textContent = wayfinding.guidance(target, x, y, yaw);

@@ -49,7 +49,7 @@ for (const doc of scene.documents) {
     );
 
     const returning = w.target(
-        scene, doc, null, doc.room, edge.corridor
+        scene, doc, null, path[1], edge.corridor
     );
 
     assert.deepEqual(

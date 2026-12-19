@@ -130,10 +130,14 @@ def build_scene(realized, max_triangles=100000, detailed=True, discovery=None):
 
         register_passages(interior)
 
-        corridors.append({
+        corridor_record = {
             "name": name,
             "bounds": rectangle(interior[0]),
-        })
+        }
+        if hasattr(corridor, "points"):
+            corridor_record["parts"] = [rectangle(box) for box in interior]
+            corridor_record["path"] = corridor.points
+        corridors.append(corridor_record)
 
     for name, room in sorted(realized.furnished_rooms.items()):
         placement = assembly.placements[name]
@@ -237,6 +241,8 @@ def build_scene(realized, max_triangles=100000, detailed=True, discovery=None):
 
     return {
         "schema_version": 1,
+        **({"semantic_connectivity": realized.connectivity}
+           if getattr(realized, "connectivity", None) is not None else {}),
         **({"discovery": discovery} if discovery is not None else {}),
         **({"cartography": compiled.cartography}
            if compiled.cartography is not None else {}),

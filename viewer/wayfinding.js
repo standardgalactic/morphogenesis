@@ -26,7 +26,36 @@
         return null;
     }
 
-    function target(scene, doc, currentRoom, lastRoom, corridor) {
+    function nextWaypoint(points, position) {
+        if (!Array.isArray(points) || points.length < 2 || !position) return null;
+
+        let traveled = 0, bestDistance = Infinity, progress = 0;
+        const ends = [];
+
+        for (let i = 1; i < points.length; i++) {
+            const a = points[i-1], b = points[i];
+            const dx = b[0]-a[0], dy = b[1]-a[1];
+            const length = Math.hypot(dx,dy);
+            if (!length) continue;
+
+            const t = Math.max(0, Math.min(1,
+                ((position[0]-a[0])*dx + (position[1]-a[1])*dy) / (length*length)
+            ));
+            const distance = Math.hypot(
+                position[0]-a[0]-t*dx, position[1]-a[1]-t*dy
+            );
+            if (distance < bestDistance) {
+                bestDistance = distance;
+                progress = traveled + t*length;
+            }
+            traveled += length;
+            ends.push({point:b, distance:traveled, final:i === points.length-1});
+        }
+
+        return ends.find(end => end.distance > progress + 0.1) || ends.at(-1) || null;
+    }
+
+    function target(scene, doc, currentRoom, lastRoom, corridor, position) {
         if (!doc || !scene.wayfinding) return null;
 
         const {signs, portals} = scene.wayfinding;
@@ -83,6 +112,24 @@
         if (!portal) return null;
 
         const sign = signs.find(s => s.id === portal.sign);
+
+        // A bent corridor must guide the occupant around its corner, not
+        // directly through the wall toward the destination doorway.
+        if (corridor && position) {
+            const passage = scene.corridors.find(c => c.name === corridor);
+            const edge = scene.navigation.edges.find(e => e.corridor === corridor);
+            if (passage?.path && edge && [edge.source, edge.destination].includes(from)) {
+                const points = from === edge.destination
+                    ? passage.path : [...passage.path].reverse();
+                const next = nextWaypoint(points, position);
+                if (next && !next.final) {
+                    return {
+                        position: [...next.point, portal.position[2]],
+                        label: `Bend toward ${scene.rooms.find(r => r.name === from)?.title || from}`
+                    };
+                }
+            }
+        }
 
         const label = corridor
             ? (scene.rooms.find(r => r.name === from)?.title || from)
@@ -344,6 +391,7 @@
 
     globalThis.MorphWayfinding = {
         route,
+        nextWaypoint,
         target,
         guidance,
         createRenderer

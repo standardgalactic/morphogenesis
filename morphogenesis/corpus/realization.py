@@ -23,6 +23,7 @@ from morphogenesis.spatial.interior_space import (
 )
 
 from .records import CorpusError
+from .connectivity import add_semantic_connections
 
 
 @dataclass
@@ -30,6 +31,7 @@ class RealizedCorpus:
     compiled: object
     realization: object
     furnished_rooms: dict
+    connectivity: dict | None = None
 
     def mesh(self):
         vertices, faces = self.realization.mesh()
@@ -64,6 +66,7 @@ class RealizedCorpus:
 
     def manifest(self):
         return {
+            **({"semantic_connectivity": self.connectivity} if self.connectivity is not None else {}),
             "compiled": self.compiled.manifest(),
             "architecture": self.realization.manifest(),
             "furnished_rooms": {
@@ -80,6 +83,8 @@ def realize_corpus(
     agent=None,
     max_rooms=16,
     max_shelves_per_room=16,
+    semantic_connections=False,
+    max_shortcuts=2,
 ):
     if len(compiled.graph.nodes) > max_rooms:
         raise CorpusError(
@@ -132,8 +137,11 @@ def realize_corpus(
 
         furnished_rooms[allocation.name] = room
 
-    return RealizedCorpus(
-        compiled,
-        realization,
-        furnished_rooms,
-    )
+    connectivity = None
+    if semantic_connections:
+        connectivity = add_semantic_connections(
+            realization, furnished_rooms, compiled.cartography, agent,
+            max_shortcuts=max_shortcuts,
+        )
+
+    return RealizedCorpus(compiled, realization, furnished_rooms, connectivity)

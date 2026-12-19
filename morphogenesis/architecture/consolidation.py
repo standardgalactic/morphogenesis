@@ -3,6 +3,8 @@
 from dataclasses import dataclass
 from math import pi
 
+from .routed_corridor import RoutedCorridor, footprint_rectangles
+
 from morphogenesis.geometry.solid_boundary import (
     Box,
     extract_boundary,
@@ -105,7 +107,23 @@ def room_volumes(room, placement):
 
 
 def corridor_volumes(corridor, placement):
-    """Return exterior and passage volumes for a straight corridor."""
+    """Return exterior and passage volumes for a corridor."""
+    if isinstance(corridor, RoutedCorridor):
+        # Routed coordinates are already in world space.
+        if any(abs(v) > 1e-8 for v in placement.translation) or abs(placement.yaw) > 1e-8:
+            raise ValueError("Routed corridors require identity placement")
+
+        z = corridor.elevation
+        def volumes(rectangles, low, high):
+            return [Box(r.xmin, r.ymin, low, r.xmax, r.ymax, high)
+                    for r in rectangles]
+
+        return (
+            volumes(corridor.footprint(), z-corridor.thickness,
+                    z+corridor.height+corridor.thickness),
+            volumes(footprint_rectangles(corridor.points, corridor.width/2),
+                    z, z+corridor.height),
+        )
 
     w = corridor.width / 2
     l = corridor.length / 2
