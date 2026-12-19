@@ -1,0 +1,361 @@
+{
+  "graph": {
+    "nodes": [
+      {
+        "name": "entrance",
+        "width": 6.0,
+        "depth": 6.0,
+        "height": 3.0,
+        "thickness": 0.2,
+        "category": "chronological",
+        "content": ""
+      },
+      {
+        "name": "foundations",
+        "width": 6.0,
+        "depth": 6.0,
+        "height": 3.0,
+        "thickness": 0.2,
+        "category": "chronological",
+        "content": ""
+      },
+      {
+        "name": "development",
+        "width": 6.0,
+        "depth": 6.0,
+        "height": 3.0,
+        "thickness": 0.2,
+        "category": "chronological",
+        "content": ""
+      },
+      {
+        "name": "applications",
+        "width": 6.0,
+        "depth": 6.0,
+        "height": 3.0,
+        "thickness": 0.2,
+        "category": "chronological",
+        "content": ""
+      },
+      {
+        "name": "conclusions",
+        "width": 6.0,
+        "depth": 6.0,
+        "height": 3.0,
+        "thickness": 0.2,
+        "category": "chronological",
+        "content": ""
+      }
+    ],
+    "edges": [
+      {
+        "source": "entrance",
+        "destination": "foundations",
+        "length": 4.0,
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "relationship": "sequence"
+      },
+      {
+        "source": "foundations",
+        "destination": "development",
+        "length": 4.0,
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "relationship": "sequence"
+      },
+      {
+        "source": "development",
+        "destination": "applications",
+        "length": 4.0,
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "relationship": "sequence"
+      },
+      {
+        "source": "applications",
+        "destination": "conclusions",
+        "length": 4.0,
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "relationship": "sequence"
+      }
+    ]
+  },
+  "construction_plan": {
+    "root": "entrance",
+    "steps": [
+      {
+        "source": "entrance",
+        "destination": "foundations",
+        "length": 4.0,
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "relationship": "sequence"
+      },
+      {
+        "source": "foundations",
+        "destination": "development",
+        "length": 4.0,
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "relationship": "sequence"
+      },
+      {
+        "source": "development",
+        "destination": "applications",
+        "length": 4.0,
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "relationship": "sequence"
+      },
+      {
+        "source": "applications",
+        "destination": "conclusions",
+        "length": 4.0,
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "relationship": "sequence"
+      }
+    ]
+  },
+  "portal_assignments": {
+    "entrance": {
+      "foundations": "north"
+    },
+    "foundations": {
+      "entrance": "south",
+      "development": "north"
+    },
+    "development": {
+      "foundations": "south",
+      "applications": "north"
+    },
+    "applications": {
+      "development": "south",
+      "conclusions": "north"
+    },
+    "conclusions": {
+      "applications": "south"
+    }
+  },
+  "assembly": {
+    "rooms": [
+      {
+        "name": "entrance",
+        "width": 6.0,
+        "depth": 6.0,
+        "height": 3.0,
+        "thickness": 0.2,
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "yaw": 0.0
+      },
+      {
+        "name": "foundations",
+        "width": 6.0,
+        "depth": 6.0,
+        "height": 3.0,
+        "thickness": 0.2,
+        "translation": [
+          0.0,
+          10.4,
+          0.0
+        ],
+        "yaw": 0.0
+      },
+      {
+        "name": "development",
+        "width": 6.0,
+        "depth": 6.0,
+        "height": 3.0,
+        "thickness": 0.2,
+        "translation": [
+          0.0,
+          20.8,
+          0.0
+        ],
+        "yaw": 0.0
+      },
+      {
+        "name": "applications",
+        "width": 6.0,
+        "depth": 6.0,
+        "height": 3.0,
+        "thickness": 0.2,
+        "translation": [
+          0.0,
+          31.2,
+          0.0
+        ],
+        "yaw": 0.0
+      },
+      {
+        "name": "conclusions",
+        "width": 6.0,
+        "depth": 6.0,
+        "height": 3.0,
+        "thickness": 0.2,
+        "translation": [
+          0.0,
+          41.6,
+          0.0
+        ],
+        "yaw": 0.0
+      }
+    ],
+    "connections": [
+      [
+        [
+          "entrance",
+          "foundations"
+        ],
+        [
+          "foundations",
+          "entrance"
+        ]
+      ],
+      [
+        [
+          "foundations",
+          "development"
+        ],
+        [
+          "development",
+          "foundations"
+        ]
+      ],
+      [
+        [
+          "development",
+          "applications"
+        ],
+        [
+          "applications",
+          "development"
+        ]
+      ],
+      [
+        [
+          "applications",
+          "conclusions"
+        ],
+        [
+          "conclusions",
+          "applications"
+        ]
+      ]
+    ],
+    "corridors": [
+      {
+        "name": "corridor_0001",
+        "length": 4.0,
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "translation": [
+          0.0,
+          5.2,
+          0.0
+        ],
+        "yaw": 0.0
+      },
+      {
+        "name": "corridor_0002",
+        "length": 4.0,
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "translation": [
+          0.0,
+          15.600000000000001,
+          0.0
+        ],
+        "yaw": 0.0
+      },
+      {
+        "name": "corridor_0003",
+        "length": 4.0,
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "translation": [
+          0.0,
+          26.0,
+          0.0
+        ],
+        "yaw": 0.0
+      },
+      {
+        "name": "corridor_0004",
+        "length": 4.0,
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "translation": [
+          0.0,
+          36.4,
+          0.0
+        ],
+        "yaw": 0.0
+      }
+    ],
+    "corridor_connections": [
+      {
+        "corridor": "corridor_0001",
+        "source": [
+          "entrance",
+          "foundations"
+        ],
+        "destination": [
+          "foundations",
+          "entrance"
+        ]
+      },
+      {
+        "corridor": "corridor_0002",
+        "source": [
+          "foundations",
+          "development"
+        ],
+        "destination": [
+          "development",
+          "foundations"
+        ]
+      },
+      {
+        "corridor": "corridor_0003",
+        "source": [
+          "development",
+          "applications"
+        ],
+        "destination": [
+          "applications",
+          "development"
+        ]
+      },
+      {
+        "corridor": "corridor_0004",
+        "source": [
+          "applications",
+          "conclusions"
+        ],
+        "destination": [
+          "conclusions",
+          "applications"
+        ]
+      }
+    ]
+  }
+}

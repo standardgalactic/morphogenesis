@@ -1,0 +1,673 @@
+{
+  "graph": {
+    "nodes": [
+      {
+        "name": "abstract_algebra",
+        "width": 6.0,
+        "depth": 6.0,
+        "height": 3.0,
+        "thickness": 0.2,
+        "category": "mathematics",
+        "content": ""
+      },
+      {
+        "name": "algebra",
+        "width": 6.0,
+        "depth": 6.0,
+        "height": 3.0,
+        "thickness": 0.2,
+        "category": "mathematics",
+        "content": ""
+      },
+      {
+        "name": "curvature",
+        "width": 6.0,
+        "depth": 6.0,
+        "height": 3.0,
+        "thickness": 0.2,
+        "category": "mathematics",
+        "content": ""
+      },
+      {
+        "name": "differential_geometry",
+        "width": 6.0,
+        "depth": 6.0,
+        "height": 3.0,
+        "thickness": 0.2,
+        "category": "mathematics",
+        "content": ""
+      },
+      {
+        "name": "entrance",
+        "width": 6.0,
+        "depth": 6.0,
+        "height": 3.0,
+        "thickness": 0.2,
+        "category": "mathematics",
+        "content": ""
+      },
+      {
+        "name": "geometry",
+        "width": 6.0,
+        "depth": 6.0,
+        "height": 3.0,
+        "thickness": 0.2,
+        "category": "mathematics",
+        "content": ""
+      },
+      {
+        "name": "linear_algebra",
+        "width": 6.0,
+        "depth": 6.0,
+        "height": 3.0,
+        "thickness": 0.2,
+        "category": "mathematics",
+        "content": ""
+      },
+      {
+        "name": "manifolds",
+        "width": 6.0,
+        "depth": 6.0,
+        "height": 3.0,
+        "thickness": 0.2,
+        "category": "mathematics",
+        "content": ""
+      },
+      {
+        "name": "topology",
+        "width": 6.0,
+        "depth": 6.0,
+        "height": 3.0,
+        "thickness": 0.2,
+        "category": "mathematics",
+        "content": ""
+      }
+    ],
+    "edges": [
+      {
+        "source": "entrance",
+        "destination": "geometry",
+        "length": 4.0,
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "relationship": "classification"
+      },
+      {
+        "source": "entrance",
+        "destination": "algebra",
+        "length": 4.0,
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "relationship": "classification"
+      },
+      {
+        "source": "geometry",
+        "destination": "topology",
+        "length": 4.0,
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "relationship": "classification"
+      },
+      {
+        "source": "geometry",
+        "destination": "differential_geometry",
+        "length": 4.0,
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "relationship": "classification"
+      },
+      {
+        "source": "algebra",
+        "destination": "linear_algebra",
+        "length": 4.0,
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "relationship": "classification"
+      },
+      {
+        "source": "algebra",
+        "destination": "abstract_algebra",
+        "length": 4.0,
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "relationship": "classification"
+      },
+      {
+        "source": "topology",
+        "destination": "manifolds",
+        "length": 4.0,
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "relationship": "classification"
+      },
+      {
+        "source": "differential_geometry",
+        "destination": "curvature",
+        "length": 4.0,
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "relationship": "classification"
+      }
+    ]
+  },
+  "construction_plan": {
+    "root": "entrance",
+    "steps": [
+      {
+        "source": "entrance",
+        "destination": "algebra",
+        "length": 4.0,
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "relationship": "classification"
+      },
+      {
+        "source": "entrance",
+        "destination": "geometry",
+        "length": 4.0,
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "relationship": "classification"
+      },
+      {
+        "source": "algebra",
+        "destination": "abstract_algebra",
+        "length": 4.0,
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "relationship": "classification"
+      },
+      {
+        "source": "algebra",
+        "destination": "linear_algebra",
+        "length": 4.0,
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "relationship": "classification"
+      },
+      {
+        "source": "geometry",
+        "destination": "differential_geometry",
+        "length": 4.0,
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "relationship": "classification"
+      },
+      {
+        "source": "geometry",
+        "destination": "topology",
+        "length": 4.0,
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "relationship": "classification"
+      },
+      {
+        "source": "differential_geometry",
+        "destination": "curvature",
+        "length": 4.0,
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "relationship": "classification"
+      },
+      {
+        "source": "topology",
+        "destination": "manifolds",
+        "length": 4.0,
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "relationship": "classification"
+      }
+    ]
+  },
+  "portal_assignments": {
+    "entrance": {
+      "algebra": "north",
+      "geometry": "south"
+    },
+    "algebra": {
+      "entrance": "south",
+      "abstract_algebra": "north",
+      "linear_algebra": "east"
+    },
+    "geometry": {
+      "entrance": "south",
+      "differential_geometry": "north",
+      "topology": "east"
+    },
+    "abstract_algebra": {
+      "algebra": "south"
+    },
+    "linear_algebra": {
+      "algebra": "south"
+    },
+    "differential_geometry": {
+      "geometry": "south",
+      "curvature": "north"
+    },
+    "topology": {
+      "geometry": "south",
+      "manifolds": "north"
+    },
+    "curvature": {
+      "differential_geometry": "south"
+    },
+    "manifolds": {
+      "topology": "south"
+    }
+  },
+  "assembly": {
+    "rooms": [
+      {
+        "name": "entrance",
+        "width": 6.0,
+        "depth": 6.0,
+        "height": 3.0,
+        "thickness": 0.2,
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "yaw": 0.0
+      },
+      {
+        "name": "algebra",
+        "width": 6.0,
+        "depth": 6.0,
+        "height": 3.0,
+        "thickness": 0.2,
+        "translation": [
+          0.0,
+          10.4,
+          0.0
+        ],
+        "yaw": 0.0
+      },
+      {
+        "name": "geometry",
+        "width": 6.0,
+        "depth": 6.0,
+        "height": 3.0,
+        "thickness": 0.2,
+        "translation": [
+          -3.9188697572715305e-16,
+          -10.4,
+          0.0
+        ],
+        "yaw": 3.141592653589793
+      },
+      {
+        "name": "abstract_algebra",
+        "width": 6.0,
+        "depth": 6.0,
+        "height": 3.0,
+        "thickness": 0.2,
+        "translation": [
+          0.0,
+          20.8,
+          0.0
+        ],
+        "yaw": 0.0
+      },
+      {
+        "name": "linear_algebra",
+        "width": 6.0,
+        "depth": 6.0,
+        "height": 3.0,
+        "thickness": 0.2,
+        "translation": [
+          10.4,
+          10.4,
+          0.0
+        ],
+        "yaw": -1.5707963267948966
+      },
+      {
+        "name": "differential_geometry",
+        "width": 6.0,
+        "depth": 6.0,
+        "height": 3.0,
+        "thickness": 0.2,
+        "translation": [
+          -1.6655196468404002e-15,
+          -20.8,
+          0.0
+        ],
+        "yaw": 3.141592653589793
+      },
+      {
+        "name": "topology",
+        "width": 6.0,
+        "depth": 6.0,
+        "height": 3.0,
+        "thickness": 0.2,
+        "translation": [
+          -10.400000000000002,
+          -10.399999999999999,
+          0.0
+        ],
+        "yaw": 1.5707963267948963
+      },
+      {
+        "name": "curvature",
+        "width": 6.0,
+        "depth": 6.0,
+        "height": 3.0,
+        "thickness": 0.2,
+        "translation": [
+          -2.9391523179536475e-15,
+          -31.2,
+          0.0
+        ],
+        "yaw": 3.141592653589793
+      },
+      {
+        "name": "manifolds",
+        "width": 6.0,
+        "depth": 6.0,
+        "height": 3.0,
+        "thickness": 0.2,
+        "translation": [
+          -20.8,
+          -10.399999999999993,
+          0.0
+        ],
+        "yaw": 1.5707963267948963
+      }
+    ],
+    "connections": [
+      [
+        [
+          "entrance",
+          "algebra"
+        ],
+        [
+          "algebra",
+          "entrance"
+        ]
+      ],
+      [
+        [
+          "entrance",
+          "geometry"
+        ],
+        [
+          "geometry",
+          "entrance"
+        ]
+      ],
+      [
+        [
+          "algebra",
+          "abstract_algebra"
+        ],
+        [
+          "abstract_algebra",
+          "algebra"
+        ]
+      ],
+      [
+        [
+          "algebra",
+          "linear_algebra"
+        ],
+        [
+          "linear_algebra",
+          "algebra"
+        ]
+      ],
+      [
+        [
+          "geometry",
+          "differential_geometry"
+        ],
+        [
+          "differential_geometry",
+          "geometry"
+        ]
+      ],
+      [
+        [
+          "geometry",
+          "topology"
+        ],
+        [
+          "topology",
+          "geometry"
+        ]
+      ],
+      [
+        [
+          "differential_geometry",
+          "curvature"
+        ],
+        [
+          "curvature",
+          "differential_geometry"
+        ]
+      ],
+      [
+        [
+          "topology",
+          "manifolds"
+        ],
+        [
+          "manifolds",
+          "topology"
+        ]
+      ]
+    ],
+    "corridors": [
+      {
+        "name": "corridor_0001",
+        "length": 4.0,
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "translation": [
+          0.0,
+          5.2,
+          0.0
+        ],
+        "yaw": 0.0
+      },
+      {
+        "name": "corridor_0002",
+        "length": 4.0,
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "translation": [
+          0.0,
+          -5.2,
+          0.0
+        ],
+        "yaw": -3.141592653589793
+      },
+      {
+        "name": "corridor_0003",
+        "length": 4.0,
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "translation": [
+          0.0,
+          15.600000000000001,
+          0.0
+        ],
+        "yaw": 0.0
+      },
+      {
+        "name": "corridor_0004",
+        "length": 4.0,
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "translation": [
+          5.2,
+          10.4,
+          0.0
+        ],
+        "yaw": -1.5707963267948966
+      },
+      {
+        "name": "corridor_0005",
+        "length": 4.0,
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "translation": [
+          -1.0287033112837768e-15,
+          -15.600000000000001,
+          0.0
+        ],
+        "yaw": -3.141592653589793
+      },
+      {
+        "name": "corridor_0006",
+        "length": 4.0,
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "translation": [
+          -5.200000000000001,
+          -10.4,
+          0.0
+        ],
+        "yaw": 1.5707963267948966
+      },
+      {
+        "name": "corridor_0007",
+        "length": 4.0,
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "translation": [
+          -2.302335982397024e-15,
+          -26.0,
+          0.0
+        ],
+        "yaw": -3.141592653589793
+      },
+      {
+        "name": "corridor_0008",
+        "length": 4.0,
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "translation": [
+          -15.600000000000001,
+          -10.399999999999997,
+          0.0
+        ],
+        "yaw": 1.5707963267948966
+      }
+    ],
+    "corridor_connections": [
+      {
+        "corridor": "corridor_0001",
+        "source": [
+          "entrance",
+          "algebra"
+        ],
+        "destination": [
+          "algebra",
+          "entrance"
+        ]
+      },
+      {
+        "corridor": "corridor_0002",
+        "source": [
+          "entrance",
+          "geometry"
+        ],
+        "destination": [
+          "geometry",
+          "entrance"
+        ]
+      },
+      {
+        "corridor": "corridor_0003",
+        "source": [
+          "algebra",
+          "abstract_algebra"
+        ],
+        "destination": [
+          "abstract_algebra",
+          "algebra"
+        ]
+      },
+      {
+        "corridor": "corridor_0004",
+        "source": [
+          "algebra",
+          "linear_algebra"
+        ],
+        "destination": [
+          "linear_algebra",
+          "algebra"
+        ]
+      },
+      {
+        "corridor": "corridor_0005",
+        "source": [
+          "geometry",
+          "differential_geometry"
+        ],
+        "destination": [
+          "differential_geometry",
+          "geometry"
+        ]
+      },
+      {
+        "corridor": "corridor_0006",
+        "source": [
+          "geometry",
+          "topology"
+        ],
+        "destination": [
+          "topology",
+          "geometry"
+        ]
+      },
+      {
+        "corridor": "corridor_0007",
+        "source": [
+          "differential_geometry",
+          "curvature"
+        ],
+        "destination": [
+          "curvature",
+          "differential_geometry"
+        ]
+      },
+      {
+        "corridor": "corridor_0008",
+        "source": [
+          "topology",
+          "manifolds"
+        ],
+        "destination": [
+          "manifolds",
+          "topology"
+        ]
+      }
+    ]
+  }
+}

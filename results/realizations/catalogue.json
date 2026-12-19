@@ -1,0 +1,38 @@
+{
+  "realizations": [
+    {
+      "name": "linear_index",
+      "rooms": 5,
+      "corridors": 4,
+      "vertices": 720,
+      "faces": 556,
+      "realization_seconds": 0.0008324330119648948,
+      "mesh_seconds": 0.003158156992867589,
+      "serialization_seconds": 0.0008133789960993454,
+      "total_seconds": 0.004803969000931829
+    },
+    {
+      "name": "disciplinary_library",
+      "rooms": 5,
+      "corridors": 4,
+      "vertices": 720,
+      "faces": 556,
+      "realization_seconds": 0.0006632299919147044,
+      "mesh_seconds": 0.0025108810077654198,
+      "serialization_seconds": 0.0006242109957383946,
+      "total_seconds": 0.0037983219954185188
+    },
+    {
+      "name": "mathematical_archive",
+      "rooms": 9,
+      "corridors": 8,
+      "vertices": 1360,
+      "faces": 1052,
+      "realization_seconds": 0.0023391249997075647,
+      "mesh_seconds": 0.0047865559899946675,
+      "serialization_seconds": 0.0010423870116937906,
+      "total_seconds": 0.008168068001396023
+    }
+  ],
+  "total_seconds": 0.017094542999984697
+}

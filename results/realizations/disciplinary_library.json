@@ -1,0 +1,361 @@
+{
+  "graph": {
+    "nodes": [
+      {
+        "name": "entrance",
+        "width": 10,
+        "depth": 10,
+        "height": 3.0,
+        "thickness": 0.2,
+        "category": "index",
+        "content": ""
+      },
+      {
+        "name": "mathematics",
+        "width": 6.0,
+        "depth": 6.0,
+        "height": 3.0,
+        "thickness": 0.2,
+        "category": "discipline",
+        "content": ""
+      },
+      {
+        "name": "physics",
+        "width": 6.0,
+        "depth": 6.0,
+        "height": 3.0,
+        "thickness": 0.2,
+        "category": "discipline",
+        "content": ""
+      },
+      {
+        "name": "philosophy",
+        "width": 6.0,
+        "depth": 6.0,
+        "height": 3.0,
+        "thickness": 0.2,
+        "category": "discipline",
+        "content": ""
+      },
+      {
+        "name": "computation",
+        "width": 6.0,
+        "depth": 6.0,
+        "height": 3.0,
+        "thickness": 0.2,
+        "category": "discipline",
+        "content": ""
+      }
+    ],
+    "edges": [
+      {
+        "source": "entrance",
+        "destination": "mathematics",
+        "length": 5,
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "relationship": "classification"
+      },
+      {
+        "source": "entrance",
+        "destination": "physics",
+        "length": 5,
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "relationship": "classification"
+      },
+      {
+        "source": "entrance",
+        "destination": "philosophy",
+        "length": 5,
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "relationship": "classification"
+      },
+      {
+        "source": "entrance",
+        "destination": "computation",
+        "length": 5,
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "relationship": "classification"
+      }
+    ]
+  },
+  "construction_plan": {
+    "root": "entrance",
+    "steps": [
+      {
+        "source": "entrance",
+        "destination": "computation",
+        "length": 5,
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "relationship": "classification"
+      },
+      {
+        "source": "entrance",
+        "destination": "mathematics",
+        "length": 5,
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "relationship": "classification"
+      },
+      {
+        "source": "entrance",
+        "destination": "philosophy",
+        "length": 5,
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "relationship": "classification"
+      },
+      {
+        "source": "entrance",
+        "destination": "physics",
+        "length": 5,
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "relationship": "classification"
+      }
+    ]
+  },
+  "portal_assignments": {
+    "entrance": {
+      "computation": "north",
+      "mathematics": "south",
+      "philosophy": "east",
+      "physics": "west"
+    },
+    "computation": {
+      "entrance": "south"
+    },
+    "mathematics": {
+      "entrance": "south"
+    },
+    "philosophy": {
+      "entrance": "south"
+    },
+    "physics": {
+      "entrance": "south"
+    }
+  },
+  "assembly": {
+    "rooms": [
+      {
+        "name": "entrance",
+        "width": 10,
+        "depth": 10,
+        "height": 3.0,
+        "thickness": 0.2,
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "yaw": 0.0
+      },
+      {
+        "name": "computation",
+        "width": 6.0,
+        "depth": 6.0,
+        "height": 3.0,
+        "thickness": 0.2,
+        "translation": [
+          0.0,
+          13.399999999999999,
+          0.0
+        ],
+        "yaw": 0.0
+      },
+      {
+        "name": "mathematics",
+        "width": 6.0,
+        "depth": 6.0,
+        "height": 3.0,
+        "thickness": 0.2,
+        "translation": [
+          -3.9188697572715305e-16,
+          -13.399999999999999,
+          0.0
+        ],
+        "yaw": 3.141592653589793
+      },
+      {
+        "name": "philosophy",
+        "width": 6.0,
+        "depth": 6.0,
+        "height": 3.0,
+        "thickness": 0.2,
+        "translation": [
+          13.399999999999999,
+          1.9594348786357652e-16,
+          0.0
+        ],
+        "yaw": -1.5707963267948966
+      },
+      {
+        "name": "physics",
+        "width": 6.0,
+        "depth": 6.0,
+        "height": 3.0,
+        "thickness": 0.2,
+        "translation": [
+          -13.399999999999999,
+          1.9594348786357652e-16,
+          0.0
+        ],
+        "yaw": 1.5707963267948966
+      }
+    ],
+    "connections": [
+      [
+        [
+          "entrance",
+          "computation"
+        ],
+        [
+          "computation",
+          "entrance"
+        ]
+      ],
+      [
+        [
+          "entrance",
+          "mathematics"
+        ],
+        [
+          "mathematics",
+          "entrance"
+        ]
+      ],
+      [
+        [
+          "entrance",
+          "philosophy"
+        ],
+        [
+          "philosophy",
+          "entrance"
+        ]
+      ],
+      [
+        [
+          "entrance",
+          "physics"
+        ],
+        [
+          "physics",
+          "entrance"
+        ]
+      ]
+    ],
+    "corridors": [
+      {
+        "name": "corridor_0001",
+        "length": 5,
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "translation": [
+          0.0,
+          7.7,
+          0.0
+        ],
+        "yaw": 0.0
+      },
+      {
+        "name": "corridor_0002",
+        "length": 5,
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "translation": [
+          0.0,
+          -7.7,
+          0.0
+        ],
+        "yaw": -3.141592653589793
+      },
+      {
+        "name": "corridor_0003",
+        "length": 5,
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "translation": [
+          7.7,
+          0.0,
+          0.0
+        ],
+        "yaw": -1.5707963267948966
+      },
+      {
+        "name": "corridor_0004",
+        "length": 5,
+        "width": 1.2,
+        "height": 2.2,
+        "thickness": 0.2,
+        "translation": [
+          -7.7,
+          0.0,
+          0.0
+        ],
+        "yaw": 1.5707963267948966
+      }
+    ],
+    "corridor_connections": [
+      {
+        "corridor": "corridor_0001",
+        "source": [
+          "entrance",
+          "computation"
+        ],
+        "destination": [
+          "computation",
+          "entrance"
+        ]
+      },
+      {
+        "corridor": "corridor_0002",
+        "source": [
+          "entrance",
+          "mathematics"
+        ],
+        "destination": [
+          "mathematics",
+          "entrance"
+        ]
+      },
+      {
+        "corridor": "corridor_0003",
+        "source": [
+          "entrance",
+          "philosophy"
+        ],
+        "destination": [
+          "philosophy",
+          "entrance"
+        ]
+      },
+      {
+        "corridor": "corridor_0004",
+        "source": [
+          "entrance",
+          "physics"
+        ],
+        "destination": [
+          "physics",
+          "entrance"
+        ]
+      }
+    ]
+  }
+}

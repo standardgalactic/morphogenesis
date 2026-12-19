@@ -69,3 +69,8 @@ construction-test:
 
 architecture:
 > timeout 30s ./scripts/blender-run experiments/architecture/catalogue.py
+
+.PHONY: realization
+
+realization:
+>timeout -k 1s 5s python3 experiments/spatial/realization_catalogue.py
