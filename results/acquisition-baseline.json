@@ -1,0 +1,31 @@
+{
+  "records": 2,
+  "text_bytes_read": 508,
+  "summaries": 2,
+  "sources": 0,
+  "fallback_titles": 0,
+  "entries": [
+    {
+      "key": "geometry",
+      "path": "geometry.md",
+      "format": ".md",
+      "title_origin": "extracted",
+      "abstract_origin": "extracted",
+      "has_abstract": true,
+      "has_source": false,
+      "text_bytes_read": 262,
+      "sha256": "d1168b39503e462208eab4f55af882fe253232cf6de3d1adfdaf11aeb4d21d25"
+    },
+    {
+      "key": "structure",
+      "path": "structure.tex",
+      "format": ".tex",
+      "title_origin": "extracted",
+      "abstract_origin": "extracted",
+      "has_abstract": true,
+      "has_source": false,
+      "text_bytes_read": 246,
+      "sha256": "bbd9731ad7845818f9c4a57a65d6aac186a2674991cea27f01fbdd12c7b4663c"
+    }
+  ]
+}

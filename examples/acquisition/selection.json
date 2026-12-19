@@ -1,0 +1,14 @@
+[
+  {
+    "path": "geometry.md",
+    "key": "geometry",
+    "collection": "Geometry",
+    "references": ["structure"]
+  },
+  {
+    "path": "structure.tex",
+    "key": "structure",
+    "collection": "Computation",
+    "tags": ["geometry", "relations"]
+  }
+]

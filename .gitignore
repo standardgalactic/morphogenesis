@@ -29,3 +29,6 @@ __pycache__/
 .cache/
 build/
 dist/
+/screenshot.txt
+/sccreenshot.txt
+/morphogenesis-*.patch
