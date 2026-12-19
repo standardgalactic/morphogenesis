@@ -38,3 +38,21 @@ differential:
 
 convergence:
 > python3 experiments/geometry/convergence.py
+
+MATH_PYTHON ?= $(if $(wildcard .venv/bin/python),.venv/bin/python,python3)
+
+.PHONY: asymptotics willmore landscape
+
+asymptotics:
+> $(MATH_PYTHON) experiments/geometry/spherical_asymptotics.py
+
+willmore:
+> python3 experiments/geometry/willmore_minimization.py
+
+landscape:
+> python3 experiments/geometry/willmore_landscape.py
+
+.PHONY: willmore-convergence
+
+willmore-convergence:
+> python3 experiments/geometry/willmore_convergence.py
