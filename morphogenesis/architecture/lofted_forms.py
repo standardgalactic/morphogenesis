@@ -1,3 +1,5 @@
+from morphogenesis.geometry.upright import upright_frames
+
 from morphogenesis.geometry.profiles import (
     circle,
     rectangle,
@@ -54,6 +56,7 @@ def vaulted_transition():
             (0,6,0),
             segments=32,
         ),
+        frame_generator=upright_frames,
     )
 
 

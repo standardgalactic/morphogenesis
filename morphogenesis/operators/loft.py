@@ -44,6 +44,7 @@ def loft(
     path,
     profile_points=64,
     capped=True,
+    frame_generator=parallel_transport_frames,
 ):
     path = [tuple(p) for p in path]
     keyframes = list(keyframes)
@@ -88,7 +89,7 @@ def loft(
 
         profiles.append(normalized)
 
-    frames = parallel_transport_frames(path)
+    frames = frame_generator(path)
     parameters = path_parameters(path)
 
     vertices = []

@@ -18,6 +18,7 @@ def hollow_sweep(
     inner_ratio=0.8,
     scales=None,
     capped=True,
+    frame_generator=parallel_transport_frames,
 ):
     profile = list(profile)
     path = [tuple(p) for p in path]
@@ -65,7 +66,7 @@ def hollow_sweep(
     ):
         raise ValueError("Invalid profile scale")
 
-    frames = parallel_transport_frames(path)
+    frames = frame_generator(path)
 
     n = len(profile)
     m = len(path)

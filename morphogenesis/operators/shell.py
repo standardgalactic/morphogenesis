@@ -17,6 +17,7 @@ def shell_sweep(
     path,
     thickness=0.2,
     capped=True,
+    frame_generator=parallel_transport_frames,
 ):
     profile = list(profile)
     path = [tuple(p) for p in path]
@@ -32,7 +33,7 @@ def shell_sweep(
         thickness,
     )
 
-    frames = parallel_transport_frames(path)
+    frames = frame_generator(path)
 
     n = len(profile)
     m = len(path)

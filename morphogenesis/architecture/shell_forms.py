@@ -1,3 +1,5 @@
+from morphogenesis.geometry.upright import upright_frames
+
 from math import pi
 
 from morphogenesis.geometry.profiles import (
@@ -61,6 +63,7 @@ def vaulted_corridor():
             segments=16,
         ),
         thickness=0.2,
+        frame_generator=upright_frames,
     )
 
 

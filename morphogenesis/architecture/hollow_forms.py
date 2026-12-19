@@ -1,3 +1,5 @@
+from morphogenesis.geometry.upright import upright_frames
+
 from math import pi
 
 from morphogenesis.geometry.profiles import (
@@ -67,6 +69,7 @@ def vaulted_tunnel():
             segments=16,
         ),
         inner_ratio=0.85,
+        frame_generator=upright_frames,
     )
 
 
@@ -87,6 +90,7 @@ def serpentine_tunnel():
         ),
         path,
         inner_ratio=0.85,
+        frame_generator=upright_frames,
     )
 
 
