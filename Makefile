@@ -84,3 +84,8 @@ cyclic:
 
 routing:
 >timeout -k 1s 5s python3 experiments/spatial/routing_catalogue.py
+
+.PHONY: consolidation
+
+consolidation:
+>timeout -k 1s 5s python3 experiments/architecture/consolidation_catalogue.py

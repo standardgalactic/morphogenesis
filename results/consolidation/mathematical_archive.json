@@ -1,0 +1,65 @@
+{
+  "name": "mathematical_archive",
+  "expected_genus": 0,
+  "original_vertices": 1360,
+  "original_faces": 1052,
+  "consolidated": {
+    "rooms": 9,
+    "corridors": 8,
+    "positive_boxes": 17,
+    "negative_boxes": 33,
+    "vertices": 2048,
+    "faces": 2044,
+    "grid_shape": [
+      19,
+      31,
+      5
+    ],
+    "candidate_cells": 2945,
+    "occupied_cells": 1018,
+    "material_volume": 321.56800000000027
+  },
+  "boundary_components": [
+    {
+      "vertices": 1424,
+      "edges": 2844,
+      "faces": 1422,
+      "euler_characteristic": 2,
+      "connected_components": 1,
+      "boundary_edges": 0,
+      "boundary_components": 0,
+      "nonmanifold_edges": 0,
+      "nonmanifold_vertices": 0,
+      "manifold": true,
+      "closed": true,
+      "orientable": true,
+      "genus": 0,
+      "crosscaps": null,
+      "signed_volume": 1386.4960000000005,
+      "orientation": "positive"
+    },
+    {
+      "vertices": 624,
+      "edges": 1244,
+      "faces": 622,
+      "euler_characteristic": 2,
+      "connected_components": 1,
+      "boundary_edges": 0,
+      "boundary_components": 0,
+      "nonmanifold_edges": 0,
+      "nonmanifold_vertices": 0,
+      "manifold": true,
+      "closed": true,
+      "orientable": true,
+      "genus": 0,
+      "crosscaps": null,
+      "signed_volume": -1064.928,
+      "orientation": "negative"
+    }
+  ],
+  "volume_residual": 1.7053025658242404e-13,
+  "assembly_seconds": 0.006273539998801425,
+  "consolidation_seconds": 0.005691690006642602,
+  "validation_seconds": 0.02218301998800598,
+  "total_seconds": 0.03414824999345001
+}
