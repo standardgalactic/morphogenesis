@@ -23,6 +23,7 @@ from morphogenesis.spatial.interior_space import (
 )
 
 from .records import CorpusError
+from .wings import MAX_WING_ROOMS
 from .connectivity import add_semantic_connections
 
 
@@ -81,11 +82,18 @@ class RealizedCorpus:
 def realize_corpus(
     compiled,
     agent=None,
-    max_rooms=16,
+    max_rooms=None,
     max_shelves_per_room=16,
     semantic_connections=False,
     max_shortcuts=2,
 ):
+    wing_plan = getattr(compiled, "wing_plan", None)
+    if max_rooms is None:
+        max_rooms = MAX_WING_ROOMS if wing_plan is not None else 16
+
+    if semantic_connections and len(compiled.graph.nodes) > 16:
+        raise CorpusError("Semantic connections currently support at most 16 total rooms")
+
     if len(compiled.graph.nodes) > max_rooms:
         raise CorpusError(
             "Physical realization room budget exceeded"
@@ -101,6 +109,7 @@ def realize_corpus(
         compiled.graph,
         "entrance",
         max_nodes=max_rooms,
+        portal_assignments=wing_plan["portal_assignments"] if wing_plan is not None else None,
     )
 
     furnished_rooms = {}

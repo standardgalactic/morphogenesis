@@ -101,7 +101,7 @@ def construct_room(graph, name, assignments):
     )
 
 
-def realize_tree(graph, root, max_nodes=128):
+def realize_tree(graph, root, max_nodes=128, portal_assignments=None):
     """Realize a spatial tree using bounded deterministic placement."""
 
     if max_nodes < 1:
@@ -128,7 +128,18 @@ def realize_tree(graph, root, max_nodes=128):
         )
 
     plan = plan_tree(graph, root)
-    assignments = assign_portals(graph, root)
+    if portal_assignments is None:
+        assignments = assign_portals(graph, root)
+    else:
+        assignments = deepcopy(portal_assignments)
+        if not isinstance(assignments, dict) or set(assignments) != set(graph.nodes):
+            raise RealizationError("Portal assignment rooms do not match graph")
+        for name, mapping in assignments.items():
+            if (not isinstance(mapping, dict)
+                or set(mapping) != set(graph.neighbors(name))
+                or any(wall not in ROOT_WALLS for wall in mapping.values())
+                or len(set(mapping.values())) != len(mapping)):
+                raise RealizationError(f"Invalid portal assignments for {name}")
 
     try:
         rooms = {

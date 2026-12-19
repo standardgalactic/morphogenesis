@@ -241,6 +241,7 @@ def build_scene(realized, max_triangles=100000, detailed=True, discovery=None):
 
     return {
         "schema_version": 1,
+        **({"wing_plan": compiled.wing_plan} if getattr(compiled, "wing_plan", None) is not None else {}),
         **({"semantic_connectivity": realized.connectivity}
            if getattr(realized, "connectivity", None) is not None else {}),
         **({"discovery": discovery} if discovery is not None else {}),
@@ -267,6 +268,9 @@ def build_scene(realized, max_triangles=100000, detailed=True, discovery=None):
             "eye_height": 1.65,
         },
         "statistics": {
+            **({"galleries": compiled.prediction["galleries"],
+                "reading_rooms": compiled.prediction["collection_rooms"]}
+               if getattr(compiled, "wing_plan", None) is not None else {}),
             "rooms": len(rooms),
             "corridors": len(corridors),
             "furnishings": len(furnishings),

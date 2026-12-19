@@ -7,6 +7,7 @@ from time import perf_counter
 
 from morphogenesis.corpus.index import read_corpus
 from morphogenesis.corpus.compiler import compile_corpus
+from morphogenesis.corpus.wings import wing_policy
 from morphogenesis.corpus.realization import realize_corpus
 from morphogenesis.spatial.admissibility import AGENT_PROFILES
 
@@ -34,7 +35,22 @@ def main():
         help="Attempt bounded physical shortcuts between related rooms",
     )
     parser.add_argument("--max-shortcuts", type=int, choices=range(0, 4), default=2)
+    parser.add_argument("--layout", choices=("tree", "wings"), default="tree")
+    parser.add_argument("--room-capacity", type=int, default=None)
+    parser.add_argument("--shelf-capacity", type=int, default=None)
     args = parser.parse_args()
+
+    if args.layout == "tree" and (args.room_capacity is not None or args.shelf_capacity is not None):
+        parser.error("Capacity options require --layout wings")
+    policy = None
+    if args.layout == "wings":
+        try:
+            policy = wing_policy(
+                12 if args.room_capacity is None else args.room_capacity,
+                6 if args.shelf_capacity is None else args.shelf_capacity,
+            )
+        except ValueError as error:
+            parser.error(str(error))
 
     start = perf_counter()
 
@@ -44,6 +60,8 @@ def main():
     compiled = compile_corpus(
         index,
         namespace=args.namespace,
+        layout=args.layout,
+        policy=policy,
         semantic_order=args.semantic_order,
         lexical_order=args.lexical_order or args.semantic_connections,
     )
@@ -55,6 +73,16 @@ def main():
             "before_mean_hops": report["before_mean_hops"],
             "after_mean_hops": report["after_mean_hops"],
             "accepted_swaps": report["accepted_swaps"],
+        }, indent=2), flush=True)
+
+    if compiled.wing_plan is not None:
+        print(json.dumps({
+            "layout": "wings",
+            "rooms": compiled.prediction["rooms"],
+            "galleries": compiled.prediction["galleries"],
+            "reading_rooms": compiled.prediction["collection_rooms"],
+            "shelves": compiled.prediction["shelves"],
+            "collection_order": compiled.wing_plan["collection_order"],
         }, indent=2), flush=True)
 
     discovery = None

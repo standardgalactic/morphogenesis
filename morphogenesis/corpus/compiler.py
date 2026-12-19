@@ -31,6 +31,7 @@ from .allocation import (
 )
 
 from .organization import organize_corpus
+from .wings import MAX_WING_ROOMS, organize_wings, wing_policy
 from .cartography import analyze_cartography
 from .records import CorpusError
 
@@ -43,11 +44,13 @@ class CompiledCorpus:
     prediction: dict
     document_identifiers: dict
     cartography: dict | None = None
+    wing_plan: dict | None = None
 
     def manifest(self):
         return {
             **({"cartography": self.cartography}
                if self.cartography is not None else {}),
+            **({"wing_plan": self.wing_plan} if self.wing_plan is not None else {}),
             "prediction": self.prediction,
             "graph": self.graph.manifest(),
             "allocations": [
@@ -67,11 +70,25 @@ def compile_corpus(
     policy=None,
     semantic_order=False,
     lexical_order=False,
+    layout="tree",
 ):
+    if layout not in ("tree", "wings"):
+        raise CorpusError("Unknown corpus layout")
+
     if policy is None:
-        policy = AllocationPolicy()
+        policy = wing_policy() if layout == "wings" else AllocationPolicy()
 
     prediction = predict_allocation(index, policy)
+
+    if layout == "wings":
+        wing_policy(policy.documents_per_room, policy.documents_per_shelf)
+        if prediction["shelves"] > 128:
+            raise CorpusError("Predicted total wing shelf budget exceeded")
+        galleries = (prediction["collections"] + 1) // 2
+        prediction["galleries"] = galleries
+        prediction["rooms"] += galleries
+        if prediction["rooms"] > min(MAX_WING_ROOMS, policy.max_rooms):
+            raise CorpusError("Predicted total wing room budget exceeded")
 
     # Preserve compatibility with the default limits
     # of SemanticManifest.from_json.
@@ -109,8 +126,14 @@ def compile_corpus(
     allocations = allocate_corpus(index, policy)
     cartography = None
     ordered = allocations
+    wing_plan = None
 
-    if semantic_order or lexical_order:
+    if layout == "wings":
+        graph, wing_plan, cartography = organize_wings(
+            index, allocations, semantic_order=semantic_order, lexical_order=lexical_order,
+        )
+
+    elif semantic_order or lexical_order:
         cartography = analyze_cartography(
             index, allocations, lexical_order=lexical_order,
         )
@@ -125,7 +148,8 @@ def compile_corpus(
             for name in cartography["room_order"]
         )
 
-    graph = organize_corpus(ordered)
+    if layout == "tree":
+        graph = organize_corpus(ordered)
 
     registry = SemanticRegistry()
 
@@ -225,4 +249,5 @@ def compile_corpus(
         prediction=prediction,
         document_identifiers=document_ids,
         cartography=cartography,
+        wing_plan=wing_plan,
     )
