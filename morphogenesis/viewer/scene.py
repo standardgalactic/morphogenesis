@@ -237,6 +237,8 @@ def build_scene(realized, max_triangles=100000, detailed=True):
 
     return {
         "schema_version": 1,
+        **({"cartography": compiled.cartography}
+           if compiled.cartography is not None else {}),
         "meshes": meshes,
         "rooms": rooms,
         "corridors": corridors,

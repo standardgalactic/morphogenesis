@@ -1,0 +1,47 @@
+[
+  {
+    "label": "controlled",
+    "documents": 6,
+    "rooms": 7,
+    "before": 2.6666666666666665,
+    "after": 1.3333333333333333,
+    "evaluations": 30,
+    "swaps": 1
+  },
+  {
+    "label": "research",
+    "documents": 4,
+    "rooms": 3,
+    "before": null,
+    "after": null,
+    "evaluations": 0,
+    "swaps": 0
+  },
+  {
+    "label": "synthetic_100",
+    "documents": 100,
+    "rooms": 11,
+    "before": 3.031431901503604,
+    "after": 2.12950088336093,
+    "evaluations": 225,
+    "swaps": 4
+  },
+  {
+    "label": "synthetic_1000",
+    "documents": 1000,
+    "rooms": 11,
+    "before": 3.029687728372823,
+    "after": 2.20415945005951,
+    "evaluations": 225,
+    "swaps": 4
+  },
+  {
+    "label": "synthetic_5000",
+    "documents": 5000,
+    "rooms": 31,
+    "before": 5.011295924125741,
+    "after": 4.256609690336596,
+    "evaluations": 3480,
+    "swaps": 8
+  }
+]

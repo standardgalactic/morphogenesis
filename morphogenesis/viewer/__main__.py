@@ -19,6 +19,7 @@ def main():
     parser.add_argument("--namespace", default="corpus")
     parser.add_argument("--output", default="viewer/scene.js")
     parser.add_argument("--proxy", action="store_true")
+    parser.add_argument("--semantic-order", action="store_true")
     args = parser.parse_args()
 
     start = perf_counter()
@@ -28,6 +29,7 @@ def main():
     compiled = compile_corpus(
         read_corpus(args.index),
         namespace=args.namespace,
+        semantic_order=args.semantic_order,
     )
 
     print("Realizing architecture...", flush=True)

@@ -43,6 +43,7 @@ def main():
         action="store_true",
     )
 
+    parser.add_argument("--semantic-order", action="store_true")
     args = parser.parse_args()
 
     index = read_corpus(
@@ -58,6 +59,7 @@ def main():
     compiled = compile_corpus(
         index,
         namespace=args.namespace,
+        semantic_order=args.semantic_order,
         policy=policy,
     )
 

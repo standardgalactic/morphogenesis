@@ -27,6 +27,7 @@ parser.add_argument("--index", default="examples/corpus/research.json")
 parser.add_argument("--namespace", default="flyxion")
 parser.add_argument("--room", default="entrance")
 parser.add_argument("--render", action="store_true")
+parser.add_argument("--semantic-order", action="store_true")
 
 parser.add_argument("--width", type=int, default=320)
 parser.add_argument("--height", type=int, default=200)
@@ -55,6 +56,7 @@ print("Compiling and realizing corpus...", flush=True)
 compiled = compile_corpus(
     read_corpus(ROOT / args.index),
     namespace=args.namespace,
+    semantic_order=args.semantic_order,
 )
 
 realized = realize_corpus(compiled)

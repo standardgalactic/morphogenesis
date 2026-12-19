@@ -31,6 +31,7 @@ from .allocation import (
 )
 
 from .organization import organize_corpus
+from .cartography import analyze_cartography
 from .records import CorpusError
 
 
@@ -41,9 +42,12 @@ class CompiledCorpus:
     allocations: tuple
     prediction: dict
     document_identifiers: dict
+    cartography: dict | None = None
 
     def manifest(self):
         return {
+            **({"cartography": self.cartography}
+               if self.cartography is not None else {}),
             "prediction": self.prediction,
             "graph": self.graph.manifest(),
             "allocations": [
@@ -61,6 +65,7 @@ def compile_corpus(
     index,
     namespace="corpus",
     policy=None,
+    semantic_order=False,
 ):
     if policy is None:
         policy = AllocationPolicy()
@@ -101,7 +106,23 @@ def compile_corpus(
         )
 
     allocations = allocate_corpus(index, policy)
-    graph = organize_corpus(allocations)
+    cartography = None
+    ordered = allocations
+
+    if semantic_order:
+        cartography = analyze_cartography(index, allocations)
+
+        by_name = {
+            room.name: room
+            for room in allocations
+        }
+
+        ordered = tuple(
+            by_name[name]
+            for name in cartography["room_order"]
+        )
+
+    graph = organize_corpus(ordered)
 
     registry = SemanticRegistry()
 
@@ -200,4 +221,5 @@ def compile_corpus(
         allocations=allocations,
         prediction=prediction,
         document_identifiers=document_ids,
+        cartography=cartography,
     )

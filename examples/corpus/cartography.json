@@ -1,0 +1,42 @@
+[
+  {
+    "key": "algebra",
+    "title": "Quadratic structures",
+    "collection": "A Algebra",
+    "tags": ["geometry", "metric"],
+    "references": ["computation", "relativity"]
+  },
+  {
+    "key": "biology",
+    "title": "Cellular organization",
+    "collection": "B Biology",
+    "tags": ["cell", "development"],
+    "references": ["development", "evolution"]
+  },
+  {
+    "key": "computation",
+    "title": "Metric computation",
+    "collection": "C Computation",
+    "tags": ["geometry", "metric"],
+    "references": ["relativity"]
+  },
+  {
+    "key": "development",
+    "title": "Differentiation",
+    "collection": "D Development",
+    "tags": ["cell", "development"],
+    "references": ["evolution"]
+  },
+  {
+    "key": "relativity",
+    "title": "Spacetime geometry",
+    "collection": "E Relativity",
+    "tags": ["geometry", "metric"]
+  },
+  {
+    "key": "evolution",
+    "title": "Evolutionary organization",
+    "collection": "F Evolution",
+    "tags": ["cell", "development"]
+  }
+]
