@@ -1,0 +1,31 @@
+[
+  {
+    "key": "quadratic-invariants",
+    "title": "Quadratic Invariants and Relational Distance",
+    "collection": "Mathematics",
+    "source": "https://standardgalactic.github.io/calculus/Quadratic-Invariants-and-Relational-Distance.pdf",
+    "categories": ["Geometry", "Relativity"],
+    "tags": ["orthogonality", "metric", "distance"]
+  },
+  {
+    "key": "generative-abundance",
+    "title": "Generative Abundance",
+    "collection": "Political Economy",
+    "source": "https://standardgalactic.github.io/antivenom/generative-abundance.pdf",
+    "tags": ["verification", "institutions"]
+  },
+  {
+    "key": "procedural-knowledge",
+    "title": "The Expropriation of Procedural Knowledge",
+    "collection": "Political Economy",
+    "source": "https://standardgalactic.github.io/research/Expropriation-of-Procedural-Knowledge.pdf",
+    "tags": ["knowledge", "automation", "labor"]
+  },
+  {
+    "key": "participatory-economies",
+    "title": "Participatory Economies at Scale",
+    "collection": "Political Economy",
+    "source": "https://standardgalactic.github.io/antivenom/economics/participatory-economies-at-scale.pdf",
+    "tags": ["participation", "economics", "science"]
+  }
+]

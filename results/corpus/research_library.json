@@ -1,0 +1,568 @@
+{
+  "compiled": {
+    "prediction": {
+      "documents": 4,
+      "collections": 2,
+      "rooms": 3,
+      "collection_rooms": 2,
+      "shelves": 2
+    },
+    "graph": {
+      "nodes": [
+        {
+          "name": "entrance",
+          "width": 8.0,
+          "depth": 8.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "index",
+          "content": "Corpus directory"
+        },
+        {
+          "name": "collection_cdba6dc33e22fb468026_0001",
+          "width": 8.0,
+          "depth": 8.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "Mathematics",
+          "content": "Mathematics"
+        },
+        {
+          "name": "collection_18a12e1167e04133cc9d_0001",
+          "width": 8.0,
+          "depth": 8.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "Political Economy",
+          "content": "Political Economy"
+        }
+      ],
+      "edges": [
+        {
+          "source": "entrance",
+          "destination": "collection_cdba6dc33e22fb468026_0001",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "collection_access"
+        },
+        {
+          "source": "entrance",
+          "destination": "collection_18a12e1167e04133cc9d_0001",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "collection_access"
+        }
+      ]
+    },
+    "allocations": [
+      {
+        "name": "collection_cdba6dc33e22fb468026_0001",
+        "collection": "Mathematics",
+        "document_keys": [
+          "quadratic-invariants"
+        ],
+        "shelves": [
+          [
+            "shelf_0001",
+            [
+              "quadratic-invariants"
+            ]
+          ]
+        ]
+      },
+      {
+        "name": "collection_18a12e1167e04133cc9d_0001",
+        "collection": "Political Economy",
+        "document_keys": [
+          "generative-abundance",
+          "participatory-economies",
+          "procedural-knowledge"
+        ],
+        "shelves": [
+          [
+            "shelf_0001",
+            [
+              "generative-abundance",
+              "participatory-economies",
+              "procedural-knowledge"
+            ]
+          ]
+        ]
+      }
+    ],
+    "semantics": {
+      "schema_version": 1,
+      "registry": {
+        "entities": [
+          {
+            "identifier": "flyxion.collection:03b0018c194639cddaa4ee839c40e7b3d563d191f0c75621a9fa418ffe9a9f33",
+            "title": "Political Economy",
+            "kind": "collection",
+            "source": "",
+            "description": "",
+            "categories": [
+              "Political Economy"
+            ],
+            "tags": []
+          },
+          {
+            "identifier": "flyxion.collection:bb14403faf366938f359ad5cba820dce2a44a10c093fdec82947b038126f055a",
+            "title": "Mathematics",
+            "kind": "collection",
+            "source": "",
+            "description": "",
+            "categories": [
+              "Mathematics"
+            ],
+            "tags": []
+          },
+          {
+            "identifier": "flyxion.document:1911ec228dafc8e3a752ec8c7bf09664b2e8cab9ac6ec6dbb08845b3824ea7a9",
+            "title": "Generative Abundance",
+            "kind": "document",
+            "source": "https://standardgalactic.github.io/antivenom/generative-abundance.pdf",
+            "description": "",
+            "categories": [
+              "Political Economy"
+            ],
+            "tags": [
+              "institutions",
+              "verification"
+            ]
+          },
+          {
+            "identifier": "flyxion.document:1fe0879319fb343332fd48afbc02dbdec8052adc2614bf2cf6d45c79cd3d1e63",
+            "title": "Participatory Economies at Scale",
+            "kind": "document",
+            "source": "https://standardgalactic.github.io/antivenom/economics/participatory-economies-at-scale.pdf",
+            "description": "",
+            "categories": [
+              "Political Economy"
+            ],
+            "tags": [
+              "economics",
+              "participation",
+              "science"
+            ]
+          },
+          {
+            "identifier": "flyxion.document:368fab226c63292686f6377505f49e4f69861ec6e81806823ab0400fbc2235bf",
+            "title": "The Expropriation of Procedural Knowledge",
+            "kind": "document",
+            "source": "https://standardgalactic.github.io/research/Expropriation-of-Procedural-Knowledge.pdf",
+            "description": "",
+            "categories": [
+              "Political Economy"
+            ],
+            "tags": [
+              "automation",
+              "knowledge",
+              "labor"
+            ]
+          },
+          {
+            "identifier": "flyxion.document:9c9745a1b929e322a2f23d265ff2f371361f3d75342c6185f005eadbae724459",
+            "title": "Quadratic Invariants and Relational Distance",
+            "kind": "document",
+            "source": "https://standardgalactic.github.io/calculus/Quadratic-Invariants-and-Relational-Distance.pdf",
+            "description": "",
+            "categories": [
+              "Geometry",
+              "Mathematics",
+              "Relativity"
+            ],
+            "tags": [
+              "distance",
+              "metric",
+              "orthogonality"
+            ]
+          }
+        ],
+        "relations": [
+          {
+            "source": "flyxion.collection:03b0018c194639cddaa4ee839c40e7b3d563d191f0c75621a9fa418ffe9a9f33",
+            "destination": "flyxion.document:1911ec228dafc8e3a752ec8c7bf09664b2e8cab9ac6ec6dbb08845b3824ea7a9",
+            "relationship": "contains"
+          },
+          {
+            "source": "flyxion.collection:03b0018c194639cddaa4ee839c40e7b3d563d191f0c75621a9fa418ffe9a9f33",
+            "destination": "flyxion.document:1fe0879319fb343332fd48afbc02dbdec8052adc2614bf2cf6d45c79cd3d1e63",
+            "relationship": "contains"
+          },
+          {
+            "source": "flyxion.collection:03b0018c194639cddaa4ee839c40e7b3d563d191f0c75621a9fa418ffe9a9f33",
+            "destination": "flyxion.document:368fab226c63292686f6377505f49e4f69861ec6e81806823ab0400fbc2235bf",
+            "relationship": "contains"
+          },
+          {
+            "source": "flyxion.collection:bb14403faf366938f359ad5cba820dce2a44a10c093fdec82947b038126f055a",
+            "destination": "flyxion.document:9c9745a1b929e322a2f23d265ff2f371361f3d75342c6185f005eadbae724459",
+            "relationship": "contains"
+          }
+        ]
+      },
+      "spatial": {
+        "rooms": [
+          "collection_18a12e1167e04133cc9d_0001",
+          "collection_cdba6dc33e22fb468026_0001",
+          "entrance"
+        ],
+        "furnishings": {
+          "collection_18a12e1167e04133cc9d_0001": [
+            "shelf_0001"
+          ],
+          "collection_cdba6dc33e22fb468026_0001": [
+            "shelf_0001"
+          ]
+        },
+        "bindings": [
+          {
+            "entity": "flyxion.collection:03b0018c194639cddaa4ee839c40e7b3d563d191f0c75621a9fa418ffe9a9f33",
+            "room": "collection_18a12e1167e04133cc9d_0001",
+            "furnishing": null,
+            "role": "collection"
+          },
+          {
+            "entity": "flyxion.collection:03b0018c194639cddaa4ee839c40e7b3d563d191f0c75621a9fa418ffe9a9f33",
+            "room": "entrance",
+            "furnishing": null,
+            "role": "index"
+          },
+          {
+            "entity": "flyxion.collection:bb14403faf366938f359ad5cba820dce2a44a10c093fdec82947b038126f055a",
+            "room": "collection_cdba6dc33e22fb468026_0001",
+            "furnishing": null,
+            "role": "collection"
+          },
+          {
+            "entity": "flyxion.collection:bb14403faf366938f359ad5cba820dce2a44a10c093fdec82947b038126f055a",
+            "room": "entrance",
+            "furnishing": null,
+            "role": "index"
+          },
+          {
+            "entity": "flyxion.document:1911ec228dafc8e3a752ec8c7bf09664b2e8cab9ac6ec6dbb08845b3824ea7a9",
+            "room": "collection_18a12e1167e04133cc9d_0001",
+            "furnishing": "shelf_0001",
+            "role": "document"
+          },
+          {
+            "entity": "flyxion.document:1fe0879319fb343332fd48afbc02dbdec8052adc2614bf2cf6d45c79cd3d1e63",
+            "room": "collection_18a12e1167e04133cc9d_0001",
+            "furnishing": "shelf_0001",
+            "role": "document"
+          },
+          {
+            "entity": "flyxion.document:368fab226c63292686f6377505f49e4f69861ec6e81806823ab0400fbc2235bf",
+            "room": "collection_18a12e1167e04133cc9d_0001",
+            "furnishing": "shelf_0001",
+            "role": "document"
+          },
+          {
+            "entity": "flyxion.document:9c9745a1b929e322a2f23d265ff2f371361f3d75342c6185f005eadbae724459",
+            "room": "collection_cdba6dc33e22fb468026_0001",
+            "furnishing": "shelf_0001",
+            "role": "document"
+          }
+        ]
+      },
+      "fingerprint": "a630414b23cc496d181bd8de0acfbce263e805fc7c741cb4d303a252fd001ad3"
+    },
+    "coverage": {
+      "entities": 6,
+      "relations": 4,
+      "bindings": 8,
+      "rooms": 3,
+      "represented_entities": 6,
+      "unrepresented_entities": [],
+      "coverage_ratio": 1.0,
+      "occupied_rooms": 3,
+      "empty_rooms": [],
+      "room_occupation_ratio": 1.0,
+      "multiply_located_entities": [
+        "flyxion.collection:03b0018c194639cddaa4ee839c40e7b3d563d191f0c75621a9fa418ffe9a9f33",
+        "flyxion.collection:bb14403faf366938f359ad5cba820dce2a44a10c093fdec82947b038126f055a"
+      ],
+      "entity_kinds": {
+        "collection": 2,
+        "document": 4
+      },
+      "relationship_kinds": {
+        "contains": 4
+      }
+    }
+  },
+  "architecture": {
+    "graph": {
+      "nodes": [
+        {
+          "name": "entrance",
+          "width": 8.0,
+          "depth": 8.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "index",
+          "content": "Corpus directory"
+        },
+        {
+          "name": "collection_cdba6dc33e22fb468026_0001",
+          "width": 8.0,
+          "depth": 8.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "Mathematics",
+          "content": "Mathematics"
+        },
+        {
+          "name": "collection_18a12e1167e04133cc9d_0001",
+          "width": 8.0,
+          "depth": 8.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "category": "Political Economy",
+          "content": "Political Economy"
+        }
+      ],
+      "edges": [
+        {
+          "source": "entrance",
+          "destination": "collection_cdba6dc33e22fb468026_0001",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "collection_access"
+        },
+        {
+          "source": "entrance",
+          "destination": "collection_18a12e1167e04133cc9d_0001",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "collection_access"
+        }
+      ]
+    },
+    "construction_plan": {
+      "root": "entrance",
+      "steps": [
+        {
+          "source": "entrance",
+          "destination": "collection_18a12e1167e04133cc9d_0001",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "collection_access"
+        },
+        {
+          "source": "entrance",
+          "destination": "collection_cdba6dc33e22fb468026_0001",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "relationship": "collection_access"
+        }
+      ]
+    },
+    "portal_assignments": {
+      "entrance": {
+        "collection_18a12e1167e04133cc9d_0001": "north",
+        "collection_cdba6dc33e22fb468026_0001": "south"
+      },
+      "collection_18a12e1167e04133cc9d_0001": {
+        "entrance": "south"
+      },
+      "collection_cdba6dc33e22fb468026_0001": {
+        "entrance": "south"
+      }
+    },
+    "assembly": {
+      "rooms": [
+        {
+          "name": "entrance",
+          "width": 8.0,
+          "depth": 8.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "yaw": 0.0
+        },
+        {
+          "name": "collection_18a12e1167e04133cc9d_0001",
+          "width": 8.0,
+          "depth": 8.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "translation": [
+            0.0,
+            12.399999999999999,
+            0.0
+          ],
+          "yaw": 0.0
+        },
+        {
+          "name": "collection_cdba6dc33e22fb468026_0001",
+          "width": 8.0,
+          "depth": 8.0,
+          "height": 3.0,
+          "thickness": 0.2,
+          "translation": [
+            -5.143516556418884e-16,
+            -12.399999999999999,
+            0.0
+          ],
+          "yaw": 3.141592653589793
+        }
+      ],
+      "connections": [
+        [
+          [
+            "entrance",
+            "collection_18a12e1167e04133cc9d_0001"
+          ],
+          [
+            "collection_18a12e1167e04133cc9d_0001",
+            "entrance"
+          ]
+        ],
+        [
+          [
+            "entrance",
+            "collection_cdba6dc33e22fb468026_0001"
+          ],
+          [
+            "collection_cdba6dc33e22fb468026_0001",
+            "entrance"
+          ]
+        ]
+      ],
+      "corridors": [
+        {
+          "name": "corridor_0001",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "translation": [
+            0.0,
+            6.2,
+            0.0
+          ],
+          "yaw": 0.0
+        },
+        {
+          "name": "corridor_0002",
+          "length": 4.0,
+          "width": 1.2,
+          "height": 2.2,
+          "thickness": 0.2,
+          "translation": [
+            0.0,
+            -6.2,
+            0.0
+          ],
+          "yaw": -3.141592653589793
+        }
+      ],
+      "corridor_connections": [
+        {
+          "corridor": "corridor_0001",
+          "source": [
+            "entrance",
+            "collection_18a12e1167e04133cc9d_0001"
+          ],
+          "destination": [
+            "collection_18a12e1167e04133cc9d_0001",
+            "entrance"
+          ]
+        },
+        {
+          "corridor": "corridor_0002",
+          "source": [
+            "entrance",
+            "collection_cdba6dc33e22fb468026_0001"
+          ],
+          "destination": [
+            "collection_cdba6dc33e22fb468026_0001",
+            "entrance"
+          ]
+        }
+      ]
+    }
+  },
+  "furnished_rooms": {
+    "collection_18a12e1167e04133cc9d_0001": {
+      "room": "collection_18a12e1167e04133cc9d_0001",
+      "portal_depth": 1.2,
+      "portal_margin": 0.15,
+      "statistics": {
+        "furnishings": 1,
+        "room_volume": 192.0,
+        "occupied_volume": 0.96,
+        "free_volume": 191.04,
+        "volume_occupation_ratio": 0.005,
+        "floor_area": 64.0,
+        "floor_occupied": 0.48,
+        "floor_free": 63.52,
+        "floor_occupation_ratio": 0.0075
+      },
+      "furnishings": [
+        {
+          "name": "shelf_0001",
+          "kind": "bookshelf",
+          "width": 1.2,
+          "depth": 0.4,
+          "height": 2.0,
+          "x": -3.3,
+          "y": -3.6999999999999997,
+          "z": 0.0,
+          "content": "3 corpus records",
+          "volume": 0.96,
+          "footprint_area": 0.48
+        }
+      ]
+    },
+    "collection_cdba6dc33e22fb468026_0001": {
+      "room": "collection_cdba6dc33e22fb468026_0001",
+      "portal_depth": 1.2,
+      "portal_margin": 0.15,
+      "statistics": {
+        "furnishings": 1,
+        "room_volume": 192.0,
+        "occupied_volume": 0.96,
+        "free_volume": 191.04,
+        "volume_occupation_ratio": 0.005,
+        "floor_area": 64.0,
+        "floor_occupied": 0.48,
+        "floor_free": 63.52,
+        "floor_occupation_ratio": 0.0075
+      },
+      "furnishings": [
+        {
+          "name": "shelf_0001",
+          "kind": "bookshelf",
+          "width": 1.2,
+          "depth": 0.4,
+          "height": 2.0,
+          "x": -3.3,
+          "y": -3.6999999999999997,
+          "z": 0.0,
+          "content": "1 corpus records",
+          "volume": 0.96,
+          "footprint_area": 0.48
+        }
+      ]
+    }
+  }
+}

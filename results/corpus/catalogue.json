@@ -1,0 +1,160 @@
+{
+  "scaling": [
+    {
+      "documents": 100,
+      "collections": 10,
+      "rooms": 11,
+      "collection_rooms": 10,
+      "shelves": 10,
+      "semantic_entities": 110,
+      "semantic_bindings": 120,
+      "semantic_coverage": 1.0,
+      "maximum_degree": 3,
+      "serialized_bytes": 95949,
+      "index_seconds": 0.0008616370032541454,
+      "compilation_seconds": 0.004517443987424485,
+      "total_seconds": 0.01794019399676472
+    },
+    {
+      "documents": 1000,
+      "collections": 10,
+      "rooms": 11,
+      "collection_rooms": 10,
+      "shelves": 50,
+      "semantic_entities": 1010,
+      "semantic_bindings": 1020,
+      "semantic_coverage": 1.0,
+      "maximum_degree": 3,
+      "serialized_bytes": 878029,
+      "index_seconds": 0.008956300996942446,
+      "compilation_seconds": 0.03366792600718327,
+      "total_seconds": 0.16017002100124955
+    },
+    {
+      "documents": 5000,
+      "collections": 10,
+      "rooms": 31,
+      "collection_rooms": 30,
+      "shelves": 250,
+      "semantic_entities": 5010,
+      "semantic_bindings": 5040,
+      "semantic_coverage": 1.0,
+      "maximum_degree": 3,
+      "serialized_bytes": 4361209,
+      "index_seconds": 0.04281299999274779,
+      "compilation_seconds": 0.16401560399390291,
+      "total_seconds": 0.8322140519885579
+    }
+  ],
+  "physical_realization": {
+    "documents": 4,
+    "collections": 2,
+    "rooms": 3,
+    "collection_rooms": 2,
+    "shelves": 2,
+    "vertices": 416,
+    "faces": 320,
+    "furnished_rooms": 2,
+    "reachable_documents": 4,
+    "destinations": {
+      "generative-abundance": {
+        "entity": "flyxion.document:1911ec228dafc8e3a752ec8c7bf09664b2e8cab9ac6ec6dbb08845b3824ea7a9",
+        "title": "Generative Abundance",
+        "destination": "collection_18a12e1167e04133cc9d_0001",
+        "bindings": [
+          {
+            "entity": "flyxion.document:1911ec228dafc8e3a752ec8c7bf09664b2e8cab9ac6ec6dbb08845b3824ea7a9",
+            "room": "collection_18a12e1167e04133cc9d_0001",
+            "furnishing": "shelf_0001",
+            "role": "document"
+          }
+        ],
+        "path": {
+          "rooms": [
+            "entrance",
+            "collection_18a12e1167e04133cc9d_0001"
+          ],
+          "distance": 12.399999999999999,
+          "connections": 1,
+          "minimum_width": 1.2,
+          "minimum_height": 2.2,
+          "maximum_step": 0.0
+        }
+      },
+      "participatory-economies": {
+        "entity": "flyxion.document:1fe0879319fb343332fd48afbc02dbdec8052adc2614bf2cf6d45c79cd3d1e63",
+        "title": "Participatory Economies at Scale",
+        "destination": "collection_18a12e1167e04133cc9d_0001",
+        "bindings": [
+          {
+            "entity": "flyxion.document:1fe0879319fb343332fd48afbc02dbdec8052adc2614bf2cf6d45c79cd3d1e63",
+            "room": "collection_18a12e1167e04133cc9d_0001",
+            "furnishing": "shelf_0001",
+            "role": "document"
+          }
+        ],
+        "path": {
+          "rooms": [
+            "entrance",
+            "collection_18a12e1167e04133cc9d_0001"
+          ],
+          "distance": 12.399999999999999,
+          "connections": 1,
+          "minimum_width": 1.2,
+          "minimum_height": 2.2,
+          "maximum_step": 0.0
+        }
+      },
+      "procedural-knowledge": {
+        "entity": "flyxion.document:368fab226c63292686f6377505f49e4f69861ec6e81806823ab0400fbc2235bf",
+        "title": "The Expropriation of Procedural Knowledge",
+        "destination": "collection_18a12e1167e04133cc9d_0001",
+        "bindings": [
+          {
+            "entity": "flyxion.document:368fab226c63292686f6377505f49e4f69861ec6e81806823ab0400fbc2235bf",
+            "room": "collection_18a12e1167e04133cc9d_0001",
+            "furnishing": "shelf_0001",
+            "role": "document"
+          }
+        ],
+        "path": {
+          "rooms": [
+            "entrance",
+            "collection_18a12e1167e04133cc9d_0001"
+          ],
+          "distance": 12.399999999999999,
+          "connections": 1,
+          "minimum_width": 1.2,
+          "minimum_height": 2.2,
+          "maximum_step": 0.0
+        }
+      },
+      "quadratic-invariants": {
+        "entity": "flyxion.document:9c9745a1b929e322a2f23d265ff2f371361f3d75342c6185f005eadbae724459",
+        "title": "Quadratic Invariants and Relational Distance",
+        "destination": "collection_cdba6dc33e22fb468026_0001",
+        "bindings": [
+          {
+            "entity": "flyxion.document:9c9745a1b929e322a2f23d265ff2f371361f3d75342c6185f005eadbae724459",
+            "room": "collection_cdba6dc33e22fb468026_0001",
+            "furnishing": "shelf_0001",
+            "role": "document"
+          }
+        ],
+        "path": {
+          "rooms": [
+            "entrance",
+            "collection_cdba6dc33e22fb468026_0001"
+          ],
+          "distance": 12.399999999999999,
+          "connections": 1,
+          "minimum_width": 1.2,
+          "minimum_height": 2.2,
+          "maximum_step": 0.0
+        }
+      }
+    },
+    "total_seconds": 0.004791543004103005
+  },
+  "total_seconds": 1.0166226270084735
+}

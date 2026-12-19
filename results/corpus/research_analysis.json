@@ -1,0 +1,110 @@
+{
+  "documents": 4,
+  "collections": 2,
+  "rooms": 3,
+  "collection_rooms": 2,
+  "shelves": 2,
+  "vertices": 416,
+  "faces": 320,
+  "furnished_rooms": 2,
+  "reachable_documents": 4,
+  "destinations": {
+    "generative-abundance": {
+      "entity": "flyxion.document:1911ec228dafc8e3a752ec8c7bf09664b2e8cab9ac6ec6dbb08845b3824ea7a9",
+      "title": "Generative Abundance",
+      "destination": "collection_18a12e1167e04133cc9d_0001",
+      "bindings": [
+        {
+          "entity": "flyxion.document:1911ec228dafc8e3a752ec8c7bf09664b2e8cab9ac6ec6dbb08845b3824ea7a9",
+          "room": "collection_18a12e1167e04133cc9d_0001",
+          "furnishing": "shelf_0001",
+          "role": "document"
+        }
+      ],
+      "path": {
+        "rooms": [
+          "entrance",
+          "collection_18a12e1167e04133cc9d_0001"
+        ],
+        "distance": 12.399999999999999,
+        "connections": 1,
+        "minimum_width": 1.2,
+        "minimum_height": 2.2,
+        "maximum_step": 0.0
+      }
+    },
+    "participatory-economies": {
+      "entity": "flyxion.document:1fe0879319fb343332fd48afbc02dbdec8052adc2614bf2cf6d45c79cd3d1e63",
+      "title": "Participatory Economies at Scale",
+      "destination": "collection_18a12e1167e04133cc9d_0001",
+      "bindings": [
+        {
+          "entity": "flyxion.document:1fe0879319fb343332fd48afbc02dbdec8052adc2614bf2cf6d45c79cd3d1e63",
+          "room": "collection_18a12e1167e04133cc9d_0001",
+          "furnishing": "shelf_0001",
+          "role": "document"
+        }
+      ],
+      "path": {
+        "rooms": [
+          "entrance",
+          "collection_18a12e1167e04133cc9d_0001"
+        ],
+        "distance": 12.399999999999999,
+        "connections": 1,
+        "minimum_width": 1.2,
+        "minimum_height": 2.2,
+        "maximum_step": 0.0
+      }
+    },
+    "procedural-knowledge": {
+      "entity": "flyxion.document:368fab226c63292686f6377505f49e4f69861ec6e81806823ab0400fbc2235bf",
+      "title": "The Expropriation of Procedural Knowledge",
+      "destination": "collection_18a12e1167e04133cc9d_0001",
+      "bindings": [
+        {
+          "entity": "flyxion.document:368fab226c63292686f6377505f49e4f69861ec6e81806823ab0400fbc2235bf",
+          "room": "collection_18a12e1167e04133cc9d_0001",
+          "furnishing": "shelf_0001",
+          "role": "document"
+        }
+      ],
+      "path": {
+        "rooms": [
+          "entrance",
+          "collection_18a12e1167e04133cc9d_0001"
+        ],
+        "distance": 12.399999999999999,
+        "connections": 1,
+        "minimum_width": 1.2,
+        "minimum_height": 2.2,
+        "maximum_step": 0.0
+      }
+    },
+    "quadratic-invariants": {
+      "entity": "flyxion.document:9c9745a1b929e322a2f23d265ff2f371361f3d75342c6185f005eadbae724459",
+      "title": "Quadratic Invariants and Relational Distance",
+      "destination": "collection_cdba6dc33e22fb468026_0001",
+      "bindings": [
+        {
+          "entity": "flyxion.document:9c9745a1b929e322a2f23d265ff2f371361f3d75342c6185f005eadbae724459",
+          "room": "collection_cdba6dc33e22fb468026_0001",
+          "furnishing": "shelf_0001",
+          "role": "document"
+        }
+      ],
+      "path": {
+        "rooms": [
+          "entrance",
+          "collection_cdba6dc33e22fb468026_0001"
+        ],
+        "distance": 12.399999999999999,
+        "connections": 1,
+        "minimum_width": 1.2,
+        "minimum_height": 2.2,
+        "maximum_step": 0.0
+      }
+    }
+  },
+  "total_seconds": 0.004791543004103005
+}

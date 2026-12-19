@@ -1,0 +1,203 @@
+"""Compile curated corpora into semantic spatial environments."""
+
+from dataclasses import dataclass
+
+from morphogenesis.spatial.semantic_entities import (
+    SemanticEntity,
+    SemanticRelation,
+)
+
+from morphogenesis.spatial.semantic_registry import (
+    SemanticRegistry,
+)
+
+from morphogenesis.spatial.semantic_bindings import (
+    SpatialBinding,
+    SpatialBindings,
+)
+
+from morphogenesis.spatial.semantic_manifest import (
+    SemanticManifest,
+)
+
+from morphogenesis.spatial.semantic_analysis import (
+    analyze_semantic_coverage,
+)
+
+from .allocation import (
+    AllocationPolicy,
+    predict_allocation,
+    allocate_corpus,
+)
+
+from .organization import organize_corpus
+from .records import CorpusError
+
+
+@dataclass
+class CompiledCorpus:
+    graph: object
+    semantics: SemanticManifest
+    allocations: tuple
+    prediction: dict
+    document_identifiers: dict
+
+    def manifest(self):
+        return {
+            "prediction": self.prediction,
+            "graph": self.graph.manifest(),
+            "allocations": [
+                allocation.manifest()
+                for allocation in self.allocations
+            ],
+            "semantics": self.semantics.manifest(),
+            "coverage": analyze_semantic_coverage(
+                self.semantics
+            ),
+        }
+
+
+def compile_corpus(
+    index,
+    namespace="corpus",
+    policy=None,
+):
+    if policy is None:
+        policy = AllocationPolicy()
+
+    prediction = predict_allocation(index, policy)
+
+    # Preserve compatibility with the default limits
+    # of SemanticManifest.from_json.
+    entity_count = (
+        prediction["documents"]
+        + prediction["collections"]
+    )
+
+    relation_count = prediction["documents"] + sum(
+        len(record.references)
+        for record in index.records
+    ) - len(index.unresolved_references)
+
+    binding_count = (
+        prediction["documents"]
+        + prediction["collections"]
+        + prediction["collection_rooms"]
+    )
+
+    if entity_count > 10000:
+        raise CorpusError(
+            "Compiled semantic entity budget exceeded"
+        )
+
+    if relation_count > 50000:
+        raise CorpusError(
+            "Compiled semantic relation budget exceeded"
+        )
+
+    if binding_count > 50000:
+        raise CorpusError(
+            "Compiled semantic binding budget exceeded"
+        )
+
+    allocations = allocate_corpus(index, policy)
+    graph = organize_corpus(allocations)
+
+    registry = SemanticRegistry()
+
+    document_ids = {}
+    collection_ids = {}
+
+    for collection in index.collections():
+        entity = SemanticEntity.from_source(
+            namespace + ".collection",
+            collection,
+            collection,
+            "collection",
+            categories=(collection,),
+        )
+
+        collection_ids[collection] = registry.add(
+            entity
+        )
+
+    for record in index.records:
+        entity = SemanticEntity.from_source(
+            namespace + ".document",
+            record.key,
+            record.title,
+            record.kind,
+            source=record.source,
+            description=record.abstract,
+            categories=(
+                record.collection,
+                *record.categories,
+            ),
+            tags=record.tags,
+        )
+
+        document_ids[record.key] = registry.add(
+            entity
+        )
+
+    for record in index.records:
+        identifier = document_ids[record.key]
+
+        registry.add_relation(SemanticRelation(
+            collection_ids[record.collection],
+            identifier,
+            "contains",
+        ))
+
+        for target in record.references:
+            if target in document_ids:
+                registry.add_relation(SemanticRelation(
+                    identifier,
+                    document_ids[target],
+                    "references",
+                ))
+
+    bindings = SpatialBindings(
+        registry,
+        graph.nodes,
+        furnishings={
+            allocation.name: tuple(
+                shelf_name
+                for shelf_name, _ in allocation.shelves
+            )
+            for allocation in allocations
+        },
+    )
+
+    for collection, identifier in collection_ids.items():
+        bindings.add(SpatialBinding(
+            identifier,
+            "entrance",
+            role="index",
+        ))
+
+    for allocation in allocations:
+        bindings.add(SpatialBinding(
+            collection_ids[allocation.collection],
+            allocation.name,
+            role="collection",
+        ))
+
+        for shelf_name, keys in allocation.shelves:
+            for key in keys:
+                bindings.add(SpatialBinding(
+                    document_ids[key],
+                    allocation.name,
+                    furnishing=shelf_name,
+                    role="document",
+                ))
+
+    semantics = SemanticManifest(registry, bindings)
+
+    return CompiledCorpus(
+        graph=graph,
+        semantics=semantics,
+        allocations=allocations,
+        prediction=prediction,
+        document_identifiers=document_ids,
+    )
