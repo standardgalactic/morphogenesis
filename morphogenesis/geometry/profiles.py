@@ -63,3 +63,35 @@ def signed_area(profile):
             profile[1:] + profile[:1],
         )
     )
+
+
+def arched_profile(
+    radius=1.5,
+    wall_height=2.0,
+    segments=32,
+):
+    from math import pi, sin, cos
+
+    if min(radius, wall_height) <= 0:
+        raise ValueError("Invalid dimensions")
+
+    if segments < 4:
+        raise ValueError("Insufficient subdivisions")
+
+    floor = -wall_height/2
+    spring = wall_height/2
+
+    profile = [
+        (-radius, floor),
+        (radius, floor),
+    ]
+
+    for i in range(segments+1):
+        angle = pi*i/segments
+
+        profile.append((
+            radius*cos(angle),
+            spring + radius*sin(angle),
+        ))
+
+    return profile
