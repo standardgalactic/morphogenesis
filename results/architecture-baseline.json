@@ -1,0 +1,122 @@
+[
+  {
+    "vertices": 8,
+    "edges": 12,
+    "faces": 6,
+    "euler_characteristic": 2,
+    "connected_components": 1,
+    "boundary_edges": 0,
+    "boundary_components": 0,
+    "nonmanifold_edges": 0,
+    "nonmanifold_vertices": 0,
+    "manifold": true,
+    "closed": true,
+    "orientable": true,
+    "genus": 0,
+    "crosscaps": null,
+    "name": "block",
+    "seconds": 0.5038595269943471,
+    "blend_bytes": 840612,
+    "glb_bytes": 1408,
+    "assets": {
+      "blend": "assets/architecture/block.blend",
+      "glb": "assets/architecture/block.glb"
+    }
+  },
+  {
+    "vertices": 768,
+    "edges": 1472,
+    "faces": 706,
+    "euler_characteristic": 2,
+    "connected_components": 1,
+    "boundary_edges": 0,
+    "boundary_components": 0,
+    "nonmanifold_edges": 0,
+    "nonmanifold_vertices": 0,
+    "manifold": true,
+    "closed": true,
+    "orientable": true,
+    "genus": 0,
+    "crosscaps": null,
+    "name": "column",
+    "seconds": 0.01894552500016289,
+    "blend_bytes": 903352,
+    "glb_bytes": 80688,
+    "assets": {
+      "blend": "assets/architecture/column.blend",
+      "glb": "assets/architecture/column.glb"
+    }
+  },
+  {
+    "vertices": 1025,
+    "edges": 2048,
+    "faces": 1025,
+    "euler_characteristic": 2,
+    "connected_components": 1,
+    "boundary_edges": 0,
+    "boundary_components": 0,
+    "nonmanifold_edges": 0,
+    "nonmanifold_vertices": 0,
+    "manifold": true,
+    "closed": true,
+    "orientable": true,
+    "genus": 0,
+    "crosscaps": null,
+    "name": "dome",
+    "seconds": 0.03883117200166453,
+    "blend_bytes": 927124,
+    "glb_bytes": 111348,
+    "assets": {
+      "blend": "assets/architecture/dome.blend",
+      "glb": "assets/architecture/dome.glb"
+    }
+  },
+  {
+    "vertices": 52,
+    "edges": 78,
+    "faces": 28,
+    "euler_characteristic": 2,
+    "connected_components": 1,
+    "boundary_edges": 0,
+    "boundary_components": 0,
+    "nonmanifold_edges": 0,
+    "nonmanifold_vertices": 0,
+    "manifold": true,
+    "closed": true,
+    "orientable": true,
+    "genus": 0,
+    "crosscaps": null,
+    "name": "staircase",
+    "seconds": 0.005063281001639552,
+    "blend_bytes": 843668,
+    "glb_bytes": 5180,
+    "assets": {
+      "blend": "assets/architecture/staircase.blend",
+      "glb": "assets/architecture/staircase.glb"
+    }
+  },
+  {
+    "vertices": 4608,
+    "edges": 8832,
+    "faces": 4236,
+    "euler_characteristic": 12,
+    "connected_components": 6,
+    "boundary_edges": 0,
+    "boundary_components": 0,
+    "nonmanifold_edges": 0,
+    "nonmanifold_vertices": 0,
+    "manifold": true,
+    "closed": true,
+    "orientable": true,
+    "genus": null,
+    "crosscaps": null,
+    "name": "colonnade",
+    "seconds": 0.122694927995326,
+    "blend_bytes": 1219888,
+    "glb_bytes": 479940,
+    "assets": {
+      "blend": "assets/architecture/colonnade.blend",
+      "glb": "assets/architecture/colonnade.glb"
+    }
+  }
+]
