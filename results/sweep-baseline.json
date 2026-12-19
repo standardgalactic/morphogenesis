@@ -1,0 +1,122 @@
+[
+  {
+    "vertices": 1176,
+    "edges": 2370,
+    "faces": 1196,
+    "euler_characteristic": 2,
+    "connected_components": 1,
+    "boundary_edges": 0,
+    "boundary_components": 0,
+    "nonmanifold_edges": 0,
+    "nonmanifold_vertices": 0,
+    "manifold": true,
+    "closed": true,
+    "orientable": true,
+    "genus": 0,
+    "crosscaps": null,
+    "name": "curved_pipe",
+    "seconds": 0.33174800999404397,
+    "blend_bytes": 940572,
+    "glb_bytes": 126692,
+    "assets": {
+      "blend": "assets/sweeps/curved_pipe.blend",
+      "glb": "assets/sweeps/curved_pipe.glb"
+    }
+  },
+  {
+    "vertices": 260,
+    "edges": 518,
+    "faces": 260,
+    "euler_characteristic": 2,
+    "connected_components": 1,
+    "boundary_edges": 0,
+    "boundary_components": 0,
+    "nonmanifold_edges": 0,
+    "nonmanifold_vertices": 0,
+    "manifold": true,
+    "closed": true,
+    "orientable": true,
+    "genus": 0,
+    "crosscaps": null,
+    "name": "rounded_arch",
+    "seconds": 0.011659859999781474,
+    "blend_bytes": 862092,
+    "glb_bytes": 22700,
+    "assets": {
+      "blend": "assets/sweeps/rounded_arch.blend",
+      "glb": "assets/sweeps/rounded_arch.glb"
+    }
+  },
+  {
+    "vertices": 2064,
+    "edges": 4138,
+    "faces": 2076,
+    "euler_characteristic": 2,
+    "connected_components": 1,
+    "boundary_edges": 0,
+    "boundary_components": 0,
+    "nonmanifold_edges": 0,
+    "nonmanifold_vertices": 0,
+    "manifold": true,
+    "closed": true,
+    "orientable": true,
+    "genus": 0,
+    "crosscaps": null,
+    "name": "helical_coil",
+    "seconds": 0.052405199996428564,
+    "blend_bytes": 1015804,
+    "glb_bytes": 223008,
+    "assets": {
+      "blend": "assets/sweeps/helical_coil.blend",
+      "glb": "assets/sweeps/helical_coil.glb"
+    }
+  },
+  {
+    "vertices": 1040,
+    "edges": 2090,
+    "faces": 1052,
+    "euler_characteristic": 2,
+    "connected_components": 1,
+    "boundary_edges": 0,
+    "boundary_components": 0,
+    "nonmanifold_edges": 0,
+    "nonmanifold_vertices": 0,
+    "manifold": true,
+    "closed": true,
+    "orientable": true,
+    "genus": 0,
+    "crosscaps": null,
+    "name": "tapered_stem",
+    "seconds": 0.034939619996293914,
+    "blend_bytes": 928764,
+    "glb_bytes": 112476,
+    "assets": {
+      "blend": "assets/sweeps/tapered_stem.blend",
+      "glb": "assets/sweeps/tapered_stem.glb"
+    }
+  },
+  {
+    "vertices": 144,
+    "edges": 298,
+    "faces": 156,
+    "euler_characteristic": 2,
+    "connected_components": 1,
+    "boundary_edges": 0,
+    "boundary_components": 0,
+    "nonmanifold_edges": 0,
+    "nonmanifold_vertices": 0,
+    "manifold": true,
+    "closed": true,
+    "orientable": true,
+    "genus": 0,
+    "crosscaps": null,
+    "name": "ornamental_moulding",
+    "seconds": 0.014340329995320644,
+    "blend_bytes": 852604,
+    "glb_bytes": 10244,
+    "assets": {
+      "blend": "assets/sweeps/ornamental_moulding.blend",
+      "glb": "assets/sweeps/ornamental_moulding.glb"
+    }
+  }
+]
