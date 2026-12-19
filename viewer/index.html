@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Morphogenesis</title>
+<style>
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    background: #111714;
+    color: #cbd9ce;
+    font: 14px "Nova Mono", monospace;
+}
+
+main {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 320px;
+    height: 100dvh;
+}
+
+.viewport {
+    position: relative;
+    min-height: 300px;
+    overflow: hidden;
+    background: #0d1210;
+}
+
+canvas {
+    display: block;
+    width: 100%;
+    height: 100%;
+    outline: none;
+}
+
+.crosshair {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 5px;
+    height: 5px;
+    border: 1px solid #e2eadc;
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.hud {
+    position: absolute;
+    left: 18px;
+    bottom: 18px;
+    background: #101712dd;
+    padding: 12px;
+    line-height: 1.6;
+    pointer-events: none;
+}
+
+aside {
+    overflow-y: auto;
+    border-left: 1px solid #405146;
+    padding: 20px;
+}
+
+h1 {
+    font-size: 19px;
+    font-weight: normal;
+    color: #e0eee3;
+    margin-top: 0;
+}
+
+h2 {
+    font-size: 15px;
+    color: #a9cbb2;
+    font-weight: normal;
+}
+
+input, select, button {
+    width: 100%;
+    background: #202b24;
+    color: #d7e5d9;
+    border: 1px solid #52665a;
+    padding: 10px;
+    margin: 5px 0;
+    font: inherit;
+}
+
+select { padding: 8px; }
+
+button { cursor: pointer; }
+
+button:hover { background: #34473b; }
+
+a { color: #98d9aa; }
+
+p { line-height: 1.55; overflow-wrap: anywhere; }
+
+small { color: #91a59a; line-height: 1.5; }
+
+@media (max-width: 730px) {
+    main {
+        display: flex;
+        flex-direction: column;
+        height: auto;
+    }
+    .viewport { height: 65dvh; }
+    aside { border-left: none; }
+}
+</style>
+</head>
+<body>
+<main>
+    <section class="viewport">
+        <canvas id="view" tabindex="0" aria-label="Explorable library"></canvas>
+        <div class="crosshair"></div>
+        <div class="hud">
+            <div id="location">Entrance</div>
+            <small id="coordinates"></small>
+        </div>
+    </section>
+    <aside>
+        <h1>Morphogenesis</h1>
+        <small id="statistics"></small>
+
+        <h2>Corpus directory</h2>
+
+        <input id="search" placeholder="Search titles or tags">
+        <select id="scope">
+            <option value="all">All documents</option>
+            <option value="room">Current room</option>
+            <option value="shelf">Nearby shelf</option>
+        </select>
+
+        <select id="documents" size="7" aria-label="Documents"></select>
+        <small id="matches"></small>
+
+        <h2>Selected document</h2>
+        <p id="details">Select a document from the directory.</p>
+        <p id="source"></p>
+
+        <h2>Navigation</h2>
+        <p id="route"></p>
+
+        <button id="reset">Return to entrance</button>
+
+        <p><small>
+        W A S D to walk. Arrow keys to look around.
+        Click the viewport for mouse control.
+        Escape releases the mouse.
+        </small></p>
+
+        <p id="error" role="alert"></p>
+    </aside>
+</main>
+<script src="scene.js"></script>
+<script src="collision.js"></script>
+<script src="viewer.js"></script>
+</body>
+</html>

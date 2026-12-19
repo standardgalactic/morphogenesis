@@ -1,0 +1,465 @@
+"use strict";
+
+(() => {
+    const scene = globalThis.MORPHOGENESIS_SCENE;
+    const collision = globalThis.MorphCollision;
+    const $ = id => document.getElementById(id);
+
+    if (!scene || !collision) {
+        $("error").textContent = "Scene missing. Run the scene exporter.";
+        return;
+    }
+
+    const canvas = $("view");
+    const gl = canvas.getContext("webgl", { antialias: true });
+
+    if (!gl) {
+        $("error").textContent = "WebGL is unavailable in this browser.";
+        return;
+    }
+
+    const vertexShader = `
+        attribute vec3 position;
+        attribute vec3 color;
+        varying vec3 surfaceColor;
+
+        uniform vec3 eye;
+        uniform vec3 forward;
+        uniform vec3 right;
+        uniform vec3 up;
+        uniform float aspect;
+
+        void main() {
+            vec3 d = position - eye;
+
+            float x = dot(d, right);
+            float y = dot(d, up);
+            float z = dot(d, forward);
+
+            float n = 0.05;
+            float f = 250.0;
+            float scale = 1.45;
+
+            gl_Position = vec4(
+                x * scale / aspect,
+                y * scale,
+                ((f+n)/(f-n))*z - (2.0*f*n)/(f-n),
+                z
+            );
+
+            surfaceColor = color;
+        }
+    `;
+
+    const fragmentShader = `
+        precision mediump float;
+        varying vec3 surfaceColor;
+
+        void main() {
+            gl_FragColor = vec4(surfaceColor, 1.0);
+        }
+    `;
+
+    function shader(type, source) {
+        const result = gl.createShader(type);
+        gl.shaderSource(result, source);
+        gl.compileShader(result);
+
+        if (!gl.getShaderParameter(result, gl.COMPILE_STATUS)) {
+            throw new Error(gl.getShaderInfoLog(result));
+        }
+
+        return result;
+    }
+
+    const program = gl.createProgram();
+
+    gl.attachShader(program, shader(gl.VERTEX_SHADER, vertexShader));
+    gl.attachShader(program, shader(gl.FRAGMENT_SHADER, fragmentShader));
+    gl.linkProgram(program);
+
+    if (!gl.getProgramParameter(program, gl.LINK_STATUS)) {
+        $("error").textContent = gl.getProgramInfoLog(program);
+        return;
+    }
+
+    gl.useProgram(program);
+
+    const data = [];
+
+    for (const mesh of scene.meshes) {
+        for (const triangle of mesh.triangles) {
+            const [a, b, c] = triangle.map(i => mesh.vertices[i]);
+
+            const u = b.map((v, i) => v - a[i]);
+            const v = c.map((v, i) => v - a[i]);
+
+            const normal = [
+                u[1]*v[2] - u[2]*v[1],
+                u[2]*v[0] - u[0]*v[2],
+                u[0]*v[1] - u[1]*v[0]
+            ];
+
+            const length = Math.hypot(...normal) || 1;
+            const [nx, ny, nz] = normal.map(x => x / length);
+
+            let base;
+
+            if (mesh.kind === "furnishing") {
+                base = [0.64, 0.42, 0.22];
+            } else if (nz > 0.5) {
+                base = [0.34, 0.37, 0.34];
+            } else if (nz < -0.5) {
+                base = [0.61, 0.65, 0.61];
+            } else {
+                base = [0.70, 0.76, 0.71];
+            }
+
+            const light = 0.68 + 0.32 *
+                Math.abs(0.5*nx + 0.6*ny + 0.6*nz);
+
+            const color = base.map(x => x * light);
+
+            for (const point of [a, b, c]) {
+                data.push(...point, ...color);
+            }
+        }
+    }
+
+    const buffer = gl.createBuffer();
+
+    gl.bindBuffer(gl.ARRAY_BUFFER, buffer);
+    gl.bufferData(
+        gl.ARRAY_BUFFER,
+        new Float32Array(data),
+        gl.STATIC_DRAW
+    );
+
+    for (const [name, offset] of [["position", 0], ["color", 12]]) {
+        const loc = gl.getAttribLocation(program, name);
+        gl.enableVertexAttribArray(loc);
+        gl.vertexAttribPointer(loc, 3, gl.FLOAT, false, 24, offset);
+    }
+
+    const uniforms = {};
+
+    for (const name of ["eye", "forward", "right", "up", "aspect"]) {
+        uniforms[name] = gl.getUniformLocation(program, name);
+    }
+
+    gl.enable(gl.DEPTH_TEST);
+    gl.clearColor(0.05, 0.08, 0.06, 1);
+
+    let x = scene.spawn.position[0];
+    let y = scene.spawn.position[1];
+    let yaw = scene.spawn.yaw;
+    let pitch = 0;
+
+    let currentRoom = null;
+    let lastRoom = "entrance";
+    let nearbyShelf = null;
+    let selected = null;
+
+    const keys = new Set();
+
+    const rooms = new Map(scene.rooms.map(r => [r.name, r]));
+    const roomTitle = name => rooms.get(name)?.title || name;
+
+    const documents = new Map(
+        scene.documents.map(d => [d.identifier, d])
+    );
+
+    function route(source, destination) {
+        const queue = [[source]];
+        const visited = new Set([source]);
+
+        for (let i = 0; i < queue.length; i++) {
+            const path = queue[i];
+            const end = path[path.length - 1];
+
+            if (end === destination) return path;
+
+            for (const edge of scene.navigation.edges) {
+                const next =
+                    edge.source === end ? edge.destination :
+                    edge.destination === end ? edge.source : null;
+
+                if (next && !visited.has(next)) {
+                    visited.add(next);
+                    queue.push([...path, next]);
+                }
+            }
+        }
+
+        return null;
+    }
+
+    function refreshRoute() {
+        const doc = documents.get(selected);
+
+        if (!doc) {
+            $("route").textContent = "No destination selected.";
+            return;
+        }
+
+        if (currentRoom === doc.room) {
+            $("route").textContent =
+                `Destination room reached. Shelf: ${doc.furnishing}`;
+            return;
+        }
+
+        const path = route(lastRoom, doc.room);
+
+        if (!path) {
+            $("route").textContent = "No admissible room-level route.";
+            return;
+        }
+
+        $("route").textContent =
+            (currentRoom ? "" : "From last room: ") +
+            path.map(roomTitle).join(" → ");
+    }
+
+    function refreshDirectory() {
+        const query = $("search").value.trim().toLowerCase();
+        const scope = $("scope").value;
+
+        const matches = scene.documents.filter(doc => {
+            if (scope === "room" && doc.room !== currentRoom) {
+                return false;
+            }
+
+            if (scope === "shelf" && (
+                doc.room !== currentRoom ||
+                doc.furnishing !== nearbyShelf
+            )) return false;
+
+            return [
+                doc.title,
+                ...doc.categories,
+                ...doc.tags
+            ].join(" ").toLowerCase().includes(query);
+        });
+
+        const list = $("documents");
+        list.replaceChildren();
+
+        for (const doc of matches.slice(0, 100)) {
+            const option = document.createElement("option");
+            option.value = doc.identifier;
+            option.textContent = doc.title;
+            list.appendChild(option);
+        }
+
+        list.selectedIndex = -1;
+
+        if (matches.slice(0, 100).some(d => d.identifier === selected)) {
+            list.value = selected;
+        }
+
+        $("matches").textContent =
+            `${Math.min(100, matches.length)} of ${matches.length} matches`;
+    }
+
+    function showDocument() {
+        selected = $("documents").value || null;
+        const doc = documents.get(selected);
+
+        if (!doc) return;
+
+        $("details").textContent =
+            `${doc.title}\nRoom: ${roomTitle(doc.room)}\nShelf: ${doc.furnishing}`;
+
+        $("details").style.whiteSpace = "pre-line";
+        $("source").replaceChildren();
+
+        try {
+            const url = new URL(doc.source);
+            if (!["https:", "http:"].includes(url.protocol)) {
+                throw new Error("Unsupported source");
+            }
+
+            const link = document.createElement("a");
+            link.href = url.href;
+            link.target = "_blank";
+            link.rel = "noopener noreferrer";
+            link.textContent = "Open source document";
+
+            $("source").appendChild(link);
+        } catch {
+            $("source").textContent = doc.source || "No source URL.";
+        }
+
+        refreshRoute();
+    }
+
+    function distanceToBox(b) {
+        return Math.hypot(
+            Math.max(b[0] - x, 0, x - b[2]),
+            Math.max(b[1] - y, 0, y - b[3])
+        );
+    }
+
+    function updateLocation() {
+        const room = scene.rooms.find(
+            r => collision.contains(r.bounds, x, y)
+        );
+
+        const name = room?.name || null;
+
+        if (name) lastRoom = name;
+
+        const candidates = scene.furnishings
+            .filter(f => f.room === name)
+            .sort((a, b) => distanceToBox(a.bounds) - distanceToBox(b.bounds));
+
+        const shelf = candidates[0];
+        const near = shelf && distanceToBox(shelf.bounds) < 1.5
+            ? shelf.name : null;
+
+        if (name !== currentRoom || near !== nearbyShelf) {
+            currentRoom = name;
+            nearbyShelf = near;
+            refreshDirectory();
+            refreshRoute();
+        }
+
+        $("location").textContent =
+            room ? room.title + (near ? ` / ${near}` : "") : "Passage";
+
+        $("coordinates").textContent =
+            `X ${x.toFixed(2)} · Y ${y.toFixed(2)}`;
+    }
+
+    function move(dx, dy) {
+        if (collision.canSweep(scene.collision, [x, y], [x + dx, y])) {
+            x += dx;
+        }
+
+        if (collision.canSweep(scene.collision, [x, y], [x, y + dy])) {
+            y += dy;
+        }
+    }
+
+    $("search").addEventListener("input", refreshDirectory);
+    $("scope").addEventListener("change", refreshDirectory);
+    $("documents").addEventListener("change", showDocument);
+
+    $("reset").addEventListener("click", () => {
+        [x, y] = scene.spawn.position;
+        yaw = scene.spawn.yaw;
+        pitch = 0;
+        lastRoom = "entrance";
+        canvas.focus();
+    });
+
+    const controls = new Set([
+        "w", "a", "s", "d",
+        "arrowleft", "arrowright",
+        "arrowup", "arrowdown"
+    ]);
+
+    canvas.addEventListener("keydown", e => {
+        const key = e.key.toLowerCase();
+        if (!controls.has(key)) return;
+
+        keys.add(key);
+        e.preventDefault();
+    });
+
+    window.addEventListener("keyup", e => {
+        keys.delete(e.key.toLowerCase());
+    });
+
+    window.addEventListener("blur", () => keys.clear());
+    canvas.addEventListener("blur", () => keys.clear());
+
+    canvas.addEventListener("click", () => {
+        canvas.focus();
+        try {
+            canvas.requestPointerLock?.()?.catch?.(() => {});
+        } catch {}
+    });
+
+    document.addEventListener("mousemove", e => {
+        if (document.pointerLockElement !== canvas) return;
+
+        yaw += e.movementX * 0.0025;
+        pitch -= e.movementY * 0.0025;
+    });
+
+    $("statistics").textContent =
+        `${scene.statistics.rooms} rooms · ` +
+        `${scene.statistics.documents} documents`;
+
+    function draw() {
+        const ratio = Math.min(window.devicePixelRatio || 1, 2);
+        const width = Math.max(1, Math.round(canvas.clientWidth * ratio));
+        const height = Math.max(1, Math.round(canvas.clientHeight * ratio));
+
+        if (canvas.width !== width || canvas.height !== height) {
+            canvas.width = width;
+            canvas.height = height;
+        }
+
+        gl.viewport(0, 0, width, height);
+        gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
+
+        const cp = Math.cos(pitch);
+        const sp = Math.sin(pitch);
+        const cy = Math.cos(yaw);
+        const sy = Math.sin(yaw);
+
+        gl.uniform3f(uniforms.eye, x, y, scene.spawn.eye_height);
+        gl.uniform3f(uniforms.forward, sy*cp, cy*cp, sp);
+        gl.uniform3f(uniforms.right, cy, -sy, 0);
+        gl.uniform3f(uniforms.up, -sy*sp, -cy*sp, cp);
+        gl.uniform1f(uniforms.aspect, width / height);
+
+        gl.drawArrays(gl.TRIANGLES, 0, data.length / 6);
+    }
+
+    let previous = performance.now();
+
+    function frame(now) {
+        const dt = Math.min(0.05, (now - previous) / 1000);
+        previous = now;
+
+        yaw += (
+            Number(keys.has("arrowright")) -
+            Number(keys.has("arrowleft"))
+        ) * dt * 1.8;
+
+        pitch += (
+            Number(keys.has("arrowup")) -
+            Number(keys.has("arrowdown"))
+        ) * dt * 1.5;
+
+        pitch = Math.max(-1.3, Math.min(1.3, pitch));
+
+        const forward = Number(keys.has("w")) - Number(keys.has("s"));
+        const sideways = Number(keys.has("d")) - Number(keys.has("a"));
+
+        const magnitude = Math.hypot(forward, sideways);
+
+        if (magnitude) {
+            const speed = 2.6 * dt / magnitude;
+
+            move(
+                (Math.sin(yaw)*forward + Math.cos(yaw)*sideways) * speed,
+                (Math.cos(yaw)*forward - Math.sin(yaw)*sideways) * speed
+            );
+        }
+
+        updateLocation();
+        draw();
+
+        requestAnimationFrame(frame);
+    }
+
+    refreshDirectory();
+    refreshRoute();
+    canvas.focus();
+
+    requestAnimationFrame(frame);
+})();
