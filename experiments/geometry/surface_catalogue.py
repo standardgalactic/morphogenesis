@@ -6,6 +6,10 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
 
 from morphogenesis.geometry.surfaces import SURFACES
+from morphogenesis.geometry.nonorientable import NONORIENTABLE
+from morphogenesis.geometry.sphere import uv_sphere
+from morphogenesis.topology.analysis import analyze_topology
+
 from morphogenesis.backends.blender import (
     clear_scene,
     create_mesh,
@@ -13,12 +17,23 @@ from morphogenesis.backends.blender import (
     export_glb,
 )
 
+generators = {
+    **SURFACES,
+    **NONORIENTABLE,
+    "sphere": uv_sphere,
+}
+
 catalogue = []
 
-for name, generator in SURFACES.items():
-    clear_scene()
-
+for name, generator in generators.items():
     vertices, faces = generator()
+
+    report = analyze_topology(vertices, faces)
+
+    if not report["manifold"]:
+        raise ValueError(f"Nonmanifold surface: {name}")
+
+    clear_scene()
     obj = create_mesh(name, vertices, faces)
 
     for polygon in obj.data.polygons:
@@ -27,16 +42,13 @@ for name, generator in SURFACES.items():
     save_blend(ROOT / "assets" / f"{name}.blend")
     export_glb(ROOT / "assets" / f"{name}.glb")
 
-    V = len(obj.data.vertices)
-    E = len(obj.data.edges)
-    F = len(obj.data.polygons)
-
     catalogue.append({
         "name": name,
-        "vertices": V,
-        "edges": E,
-        "faces": F,
-        "euler_characteristic": V - E + F,
+        **report,
+        "assets": {
+            "blend": f"assets/{name}.blend",
+            "glb": f"assets/{name}.glb",
+        },
     })
 
 path = ROOT / "manifests" / "surface_catalogue.json"

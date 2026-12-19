@@ -25,3 +25,8 @@ clean:
 
 surfaces:
 > ./scripts/blender-run experiments/geometry/surface_catalogue.py
+
+.PHONY: topology
+
+topology:
+> python3 experiments/geometry/topological_catalogue.py
