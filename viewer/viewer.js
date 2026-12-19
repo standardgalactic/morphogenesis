@@ -4,9 +4,10 @@
     const scene = globalThis.MORPHOGENESIS_SCENE;
     const collision = globalThis.MorphCollision;
     const wayfinding = globalThis.MorphWayfinding;
+    const inspection = globalThis.MorphInspection;
     const $ = id => document.getElementById(id);
 
-    if (!scene || !collision || !wayfinding) {
+    if (!scene || !collision || !wayfinding || !inspection) {
         $("error").textContent = "Scene missing. Run the scene exporter.";
         return;
     }
@@ -187,6 +188,91 @@
     let selected = null;
 
     const keys = new Set();
+    const pickBook = inspection.createPicker(scene);
+    const dialog = $("book-inspector");
+
+    let lastInspection = -Infinity;
+
+    function inspectTarget() {
+        const cp = Math.cos(pitch);
+
+        const hit = pickBook(
+            [x,y,scene.spawn.eye_height],
+            [
+                Math.sin(yaw)*cp,
+                Math.cos(yaw)*cp,
+                Math.sin(pitch)
+            ]
+        );
+
+        return hit ? documents.get(hit.identifier) : null;
+    }
+
+    function refreshInspection(now) {
+        if (now - lastInspection < 100) return;
+
+        lastInspection = now;
+
+        const doc = dialog.open ? null : inspectTarget();
+
+        $("looked-at").hidden = !doc;
+        $("looked-title").textContent = doc?.title || "";
+    }
+
+    function openInspection() {
+        const doc = inspectTarget();
+
+        if (!doc) return;
+
+        keys.clear();
+
+        if (document.pointerLockElement === canvas) {
+            document.exitPointerLock();
+        }
+
+        $("inspection-title").textContent = doc.title;
+
+        $("inspection-location").textContent =
+            roomTitle(doc.room) + " / " +
+            doc.furnishing.replaceAll("_"," ");
+
+        $("inspection-summary").textContent =
+            doc.description ||
+            "No summary has been supplied for this document.";
+
+        $("inspection-tags").textContent =
+            [...doc.categories, ...doc.tags].join(" · ");
+
+        const source = $("inspection-source");
+
+        source.replaceChildren();
+
+        try {
+            const url = new URL(doc.source);
+
+            if (!["http:", "https:"].includes(url.protocol)) {
+                throw new Error("Unsupported source");
+            }
+
+            const link = document.createElement("a");
+
+            link.href = url.href;
+            link.target = "_blank";
+            link.rel = "noopener noreferrer";
+            link.textContent = "Open source document";
+
+            source.appendChild(link);
+
+        } catch {
+            source.textContent = doc.source || "No source URL.";
+        }
+
+        $("looked-at").hidden = true;
+
+        dialog.showModal();
+    }
+
+    dialog.addEventListener("close", () => canvas.focus());
 
     const rooms = new Map(scene.rooms.map(r => [r.name, r]));
     const roomTitle = name => rooms.get(name)?.title || name;
@@ -372,6 +458,15 @@
 
     canvas.addEventListener("keydown", e => {
         const key = e.key.toLowerCase();
+
+        if (key === "enter") {
+            e.preventDefault();
+
+            if (!e.repeat) openInspection();
+
+            return;
+        }
+
         if (!controls.has(key)) return;
 
         keys.add(key);
@@ -486,6 +581,7 @@
         }
 
         updateLocation();
+        refreshInspection(now);
         draw();
 
         requestAnimationFrame(frame);

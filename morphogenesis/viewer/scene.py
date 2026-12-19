@@ -12,7 +12,7 @@ from morphogenesis.spatial.admissibility import AGENT_PROFILES
 from morphogenesis.spatial.navigability import build_navigation_graph
 
 
-from .wayfinding import build_wayfinding
+from .wayfinding import build_wayfinding, room_titles
 
 
 EPS = 1e-8
@@ -52,6 +52,7 @@ def mesh_record(vertices, faces, kind, name):
 def build_scene(realized, max_triangles=100000, detailed=True):
     assembly = realized.realization.assembly
     compiled = realized.compiled
+    titles = room_titles(realized)
 
     agent = AGENT_PROFILES["pedestrian"]
 
@@ -112,11 +113,9 @@ def build_scene(realized, max_triangles=100000, detailed=True):
 
         register_passages(interior)
 
-        node = compiled.graph.nodes[name]
-
         rooms.append({
             "name": name,
-            "title": node.content or name,
+            "title": titles[name],
             "center": center,
             "bounds": rectangle(interior[0]),
         })

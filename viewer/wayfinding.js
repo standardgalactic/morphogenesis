@@ -153,7 +153,7 @@
             ctx.font = "600 24px monospace";
 
             ctx.fillText(
-                sign.label.slice(0, 60),
+                (sign.context || sign.label).slice(0, 60),
                 x + w / 2,
                 y + (sign.kind === "shelf" ? 23 : 32),
                 w - 16
@@ -163,7 +163,7 @@
                 ctx.font = "14px monospace";
 
                 ctx.fillText(
-                    `${sign.count} documents`,
+                    `${sign.label} · ${sign.count} docs`,
                     x + w / 2, y + 47
                 );
             }

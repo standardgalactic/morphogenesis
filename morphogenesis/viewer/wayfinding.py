@@ -1,5 +1,7 @@
 """World-space signage derived from architectural and semantic bindings."""
 
+from collections import Counter
+
 from morphogenesis.architecture.connections import world_portal
 from morphogenesis.architecture.bookshelves import bookshelf_facing
 
@@ -22,9 +24,29 @@ def sign_quad(center, normal, width, height):
     ]
 
 
+def room_titles(realized):
+    nodes = realized.compiled.graph.nodes
+
+    names = {
+        name: node.content or name
+        for name, node in sorted(nodes.items())
+    }
+
+    totals = Counter(names.values())
+    seen = Counter()
+
+    for name, title in names.items():
+        seen[title] += 1
+
+        if totals[title] > 1:
+            names[name] = f"{title} / Room {seen[title]}"
+
+    return names
+
+
 def build_wayfinding(realized):
     assembly = realized.realization.assembly
-    nodes = realized.compiled.graph.nodes
+    titles = room_titles(realized)
 
     signs = []
     portals = []
@@ -77,7 +99,7 @@ def build_wayfinding(realized):
             x -= nx * (room.thickness + 0.008)
             y -= ny * (room.thickness + 0.008)
 
-            title = nodes[destination].content or destination
+            title = titles[destination]
             free = room.height - (portal.sill + portal.height)
             height = min(0.26, free * 0.65)
             identifier = None
@@ -121,6 +143,7 @@ def build_wayfinding(realized):
                 min(0.8, item.width * 0.8),
                 min(0.12, item.height * 0.07),
                 furnishing=item.name,
+                context=titles[name],
                 count=shelf_counts.get((name, item.name), 0),
             )
 

@@ -1,12 +1,13 @@
 import math
 import unittest
+from types import SimpleNamespace
 from collections import Counter
 
 from morphogenesis.corpus.index import read_corpus
 from morphogenesis.corpus.compiler import compile_corpus
 from morphogenesis.corpus.realization import realize_corpus
 from morphogenesis.viewer.scene import build_scene
-from morphogenesis.viewer.wayfinding import build_wayfinding, sign_quad
+from morphogenesis.viewer.wayfinding import build_wayfinding, sign_quad, room_titles
 
 
 class TestWayfinding(unittest.TestCase):
@@ -110,6 +111,32 @@ class TestWayfinding(unittest.TestCase):
 
         self.assertAlmostEqual(math.dist(a, b), 2)
         self.assertAlmostEqual(math.dist(b, c), 0.3)
+
+
+    def test_contextual_shelf_labels(self):
+        shelves = [
+            s for s in self.data["signs"]
+            if s["kind"] == "shelf"
+        ]
+
+        self.assertEqual(len({s["context"] for s in shelves}), 2)
+
+    def test_repeated_room_titles(self):
+        nodes = {
+            "a": SimpleNamespace(content="Mathematics"),
+            "b": SimpleNamespace(content="Mathematics"),
+        }
+
+        realized = SimpleNamespace(
+            compiled=SimpleNamespace(
+                graph=SimpleNamespace(nodes=nodes)
+            )
+        )
+
+        self.assertEqual(room_titles(realized), {
+            "a": "Mathematics / Room 1",
+            "b": "Mathematics / Room 2",
+        })
 
 
 if __name__ == "__main__":
