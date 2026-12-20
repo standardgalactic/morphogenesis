@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "name": "floral_tree",
+  "resource": 96,
+  "max_age": 5,
+  "geometry_seed": 18,
+  "rules": {
+    "axis": {"children": ["axis", "lateral"], "cost": 3, "decay": 0.82, "spread": 55, "tropism": 0.2},
+    "lateral": {"children": ["lateral", "tip", "tip"], "cost": 2, "decay": 0.72, "spread": 42, "tropism": 0.08},
+    "tip": {"children": [], "cost": 1, "decay": 0.65, "spread": 30, "tropism": 0.05}
+  }
+}
