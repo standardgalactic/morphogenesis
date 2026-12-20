@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Morphogenesis</title>
+<style>
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    background: #111714;
+    color: #cbd9ce;
+    font: 14px "Nova Mono", monospace;
+}
+
+main {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 320px;
+    height: 100dvh;
+}
+
+.viewport {
+    position: relative;
+    min-height: 300px;
+    overflow: hidden;
+    background: #0d1210;
+}
+
+canvas {
+    display: block;
+    width: 100%;
+    height: 100%;
+    outline: none;
+}
+
+.crosshair {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 5px;
+    height: 5px;
+    border: 1px solid #e2eadc;
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+#looked-at {
+    position: absolute;
+    top: calc(50% + 22px);
+    left: 50%;
+    transform: translateX(-50%);
+    max-width: min(80%, 500px);
+    width: max-content;
+    text-align: center;
+    background: #101712ed;
+    border: 1px solid #73917d;
+    padding: 10px 14px;
+    pointer-events: none;
+}
+
+#looked-title {
+    color: #f0e4bd;
+    margin-bottom: 5px;
+    overflow-wrap: anywhere;
+}
+
+dialog {
+    width: min(620px, 92vw);
+    max-height: 85vh;
+    overflow-y: auto;
+    padding: 24px;
+    background: #17231b;
+    border: 1px solid #73917d;
+    color: #d7e5d9;
+}
+
+dialog::backdrop { background: #000a; }
+
+.hud {
+    position: absolute;
+    left: 18px;
+    bottom: 18px;
+    background: #101712dd;
+    padding: 12px;
+    line-height: 1.6;
+    pointer-events: none;
+}
+
+aside {
+    overflow-y: auto;
+    border-left: 1px solid #405146;
+    padding: 20px;
+}
+
+h1 {
+    font-size: 19px;
+    font-weight: normal;
+    color: #e0eee3;
+    margin-top: 0;
+}
+
+h2 {
+    font-size: 15px;
+    color: #a9cbb2;
+    font-weight: normal;
+}
+
+input, select, button {
+    width: 100%;
+    background: #202b24;
+    color: #d7e5d9;
+    border: 1px solid #52665a;
+    padding: 10px;
+    margin: 5px 0;
+    font: inherit;
+}
+
+select { padding: 8px; }
+#pages:not([hidden]) { display: flex; gap: 8px; }
+#pages button { padding: 6px; }
+
+button { cursor: pointer; }
+
+button:hover { background: #34473b; }
+button:disabled { opacity: 0.5; cursor: default; }
+
+.related-document {
+    text-align: left;
+    overflow-wrap: anywhere;
+}
+
+.related-document span, .related-document small {
+    display: block;
+}
+
+.related-document small { margin-top: 5px; }
+
+a { color: #98d9aa; }
+
+p { line-height: 1.55; overflow-wrap: anywhere; }
+
+small { color: #91a59a; line-height: 1.5; }
+
+@media (max-width: 730px) {
+    main {
+        display: flex;
+        flex-direction: column;
+        height: auto;
+    }
+    .viewport { height: 65dvh; }
+    aside { border-left: none; }
+}
+</style>
+</head>
+<body>
+<main>
+    <section class="viewport">
+        <canvas id="view" tabindex="0" aria-label="Explorable library"></canvas>
+        <div class="crosshair"></div>
+        <div id="looked-at" hidden>
+            <div id="looked-title"></div>
+            <small>Click or Enter to inspect</small>
+        </div>
+        <div class="hud">
+            <div id="location">Entrance</div>
+            <div id="guidance" style="color:#e8c16e;max-width:420px"></div>
+            <small id="coordinates"></small>
+        </div>
+    </section>
+    <aside>
+        <h1>Morphogenesis</h1>
+        <small id="statistics"></small>
+
+        <h2>Corpus directory</h2>
+
+        <input id="search" type="search" aria-label="Search the directory"
+               placeholder="Titles, tags or abstracts">
+        <select id="wing" aria-label="Collection wing" hidden>
+            <option value="">All wings</option>
+        </select>
+        <select id="scope" aria-label="Search area">
+            <option value="all">All documents</option>
+            <option value="room">Current room</option>
+            <option value="shelf">Nearby shelf</option>
+        </select>
+
+        <select id="documents" size="7" aria-label="Documents"></select>
+        <small id="matches" aria-live="polite"></small>
+        <div id="pages" hidden>
+            <button id="previous">Previous</button>
+            <button id="next">Next</button>
+        </div>
+
+        <h2>Selected document</h2>
+        <p id="details">Select a document from the directory.</p>
+        <p id="source"></p>
+        <button id="inspect-selected" disabled>Read abstract</button>
+
+        <section id="directory-related" hidden>
+            <h2>Related works</h2>
+            <div class="related-list"></div>
+        </section>
+
+        <h2>Navigation</h2>
+        <select id="route-mode" aria-label="Route preference">
+            <option value="distance">Shortest estimated walk</option>
+            <option value="hops">Fewest room transitions</option>
+        </select>
+        <p id="route"></p>
+        <small id="route-metrics" aria-live="polite"></small>
+
+        <button id="reset">Return to entrance</button>
+
+        <p><small>
+        W A S D to walk. Arrow keys to look around.
+        Click a book to inspect it. Click empty space for mouse control.
+        While looking around, click or press Enter to inspect the book in your crosshair.
+        Escape releases the mouse.
+        </small></p>
+
+        <p id="error" role="alert"></p>
+    </aside>
+</main>
+<dialog id="book-inspector">
+    <h2 id="inspection-title"></h2>
+    <small id="inspection-location"></small>
+    <p id="inspection-summary"></p>
+    <p id="inspection-tags"></p>
+    <p id="inspection-source"></p>
+    <section id="inspection-related" hidden>
+        <h2>Related works</h2>
+        <div class="related-list"></div>
+    </section>
+    <form method="dialog">
+        <button>Close</button>
+    </form>
+</dialog>
+<script src="scene.js"></script>
+<script src="collision.js"></script>
+<script src="wayfinding.js"></script>
+<script src="inspection.js"></script>
+<script src="discovery.js"></script>
+<script src="directory.js"></script>
+<script src="viewer.js"></script>
+</body>
+</html>
