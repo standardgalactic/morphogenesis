@@ -238,7 +238,7 @@
         $("inspection-title").textContent = doc.title;
 
         $("inspection-location").textContent =
-            roomTitle(doc.room) + " / " +
+            wingLocation(doc) + roomTitle(doc.room) + " / " +
             doc.furnishing.replaceAll("_"," ");
 
         $("inspection-summary").textContent =
@@ -327,45 +327,48 @@
             (count ? ` · ${count} semantic connection${count === 1 ? "" : "s"}` : "");
     }
 
-    function refreshDirectory() {
-        const query = $("search").value.trim().toLowerCase();
-        const scope = $("scope").value;
+    const directory = globalThis.MorphDirectory.build(scene);
+    const wingSelect = $("wing");
+    for (const wing of directory.wings) {
+        const label = wing.collection + " (" + wing.count + ") · " +
+            roomTitle(wing.gallery) + " / " + wing.side;
+        wingSelect.add(new Option(label, wing.collection));
+    }
+    wingSelect.hidden = !directory.wings.length;
+    let offset = 0;
 
-        const matches = scene.documents.filter(doc => {
-            if (scope === "room" && doc.room !== currentRoom) {
-                return false;
-            }
-
-            if (scope === "shelf" && (
-                doc.room !== currentRoom ||
-                doc.furnishing !== nearbyShelf
-            )) return false;
-
-            return [
-                doc.title,
-                ...doc.categories,
-                ...doc.tags
-            ].join(" ").toLowerCase().includes(query);
+    function refreshDirectory(reveal = null) {
+        const page = directory.page({
+            query: $("search").value, collection: wingSelect.value,
+            scope: $("scope").value, room: currentRoom, shelf: nearbyShelf,
+            offset, reveal
         });
-
+        offset = page.start;
         const list = $("documents");
         list.replaceChildren();
-
-        for (const doc of matches.slice(0, 100)) {
-            const option = document.createElement("option");
-            option.value = doc.identifier;
-            option.textContent = doc.title;
-            list.appendChild(option);
+        for (const doc of page.items) {
+            const option = new Option(doc.title, doc.identifier);
+            option.title = doc.title + " · " + roomTitle(doc.room);
+            list.add(option);
         }
+        list.value = selected || "";
+        const end = offset + page.items.length;
+        $("matches").textContent = page.total
+            ? (offset + 1) + "–" + end + " of " + page.total + " matches"
+            : "No matches";
+        $("pages").hidden = page.total <= 100;
+        $("previous").disabled = offset === 0;
+        $("next").disabled = end >= page.total;
+    }
 
-        list.selectedIndex = -1;
+    function resetDirectory() {
+        offset = 0;
+        refreshDirectory();
+    }
 
-        if (matches.slice(0, 100).some(d => d.identifier === selected)) {
-            list.value = selected;
-        }
-
-        $("matches").textContent =
-            `${Math.min(100, matches.length)} of ${matches.length} matches`;
+    function wingLocation(doc) {
+        const wing = directory.byRoom.get(doc.room);
+        return wing ? roomTitle(wing.gallery) + " / " + wing.side + " wing · " : "";
     }
 
     function renderRelated(id, doc) {
@@ -393,13 +396,9 @@
         // would exclude it.
         $("scope").value = "all";
         $("search").value = "";
+        wingSelect.value = "";
         selectDocument(identifier);
-        refreshDirectory();
-
-        if ($("documents").value !== identifier) {
-            $("search").value = doc.title;
-            refreshDirectory();
-        }
+        refreshDirectory(identifier);
 
         if (dialog.open) dialog.close();
         canvas.focus();
@@ -423,7 +422,7 @@
         }
 
         $("details").textContent =
-            `${doc.title}\nRoom: ${roomTitle(doc.room)}\nShelf: ${doc.furnishing}`;
+            `${doc.title}\nRoom: ${wingLocation(doc)}${roomTitle(doc.room)}\nShelf: ${doc.furnishing}`;
 
         const book = (scene.books || []).find(
             b => b.identifier === doc.identifier &&
@@ -483,7 +482,7 @@
         if (name !== currentRoom || near !== nearbyShelf) {
             currentRoom = name;
             nearbyShelf = near;
-            refreshDirectory();
+            if ($("scope").value !== "all") resetDirectory();
             refreshRoute();
         }
 
@@ -504,8 +503,17 @@
         }
     }
 
-    $("search").addEventListener("input", refreshDirectory);
-    $("scope").addEventListener("change", refreshDirectory);
+    $("search").addEventListener("input", resetDirectory);
+    $("scope").addEventListener("change", resetDirectory);
+    wingSelect.addEventListener("change", resetDirectory);
+    $("previous").addEventListener("click", () => {
+        offset -= 100;
+        refreshDirectory();
+    });
+    $("next").addEventListener("click", () => {
+        offset += 100;
+        refreshDirectory();
+    });
     $("route-mode").addEventListener("change", refreshRoute);
     $("documents").addEventListener("change", showDocument);
     $("inspect-selected").addEventListener("click", () => {

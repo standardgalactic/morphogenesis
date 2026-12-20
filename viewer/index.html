@@ -117,6 +117,8 @@ input, select, button {
 }
 
 select { padding: 8px; }
+#pages:not([hidden]) { display: flex; gap: 8px; }
+#pages button { padding: 6px; }
 
 button { cursor: pointer; }
 
@@ -172,15 +174,23 @@ small { color: #91a59a; line-height: 1.5; }
 
         <h2>Corpus directory</h2>
 
-        <input id="search" placeholder="Search titles or tags">
-        <select id="scope">
+        <input id="search" type="search" aria-label="Search the directory"
+               placeholder="Titles, tags or abstracts">
+        <select id="wing" aria-label="Collection wing" hidden>
+            <option value="">All wings</option>
+        </select>
+        <select id="scope" aria-label="Search area">
             <option value="all">All documents</option>
             <option value="room">Current room</option>
             <option value="shelf">Nearby shelf</option>
         </select>
 
         <select id="documents" size="7" aria-label="Documents"></select>
-        <small id="matches"></small>
+        <small id="matches" aria-live="polite"></small>
+        <div id="pages" hidden>
+            <button id="previous">Previous</button>
+            <button id="next">Next</button>
+        </div>
 
         <h2>Selected document</h2>
         <p id="details">Select a document from the directory.</p>
@@ -231,6 +241,7 @@ small { color: #91a59a; line-height: 1.5; }
 <script src="wayfinding.js"></script>
 <script src="inspection.js"></script>
 <script src="discovery.js"></script>
+<script src="directory.js"></script>
 <script src="viewer.js"></script>
 </body>
 </html>
