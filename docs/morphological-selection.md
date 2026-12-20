@@ -189,3 +189,6 @@ already accepted prototypes rather than replacing validation, and it
 does not prove physical fit, mechanical advantage, gravitational
 realism or artistic value. It makes the selection criteria explicit so
 they can be modified and compared experimentally.
+
+The same score and diversity criteria can guide heritable variation
+in [Evolutionary Machinery](evolutionary-machinery.md).
