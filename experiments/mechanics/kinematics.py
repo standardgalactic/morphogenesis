@@ -10,12 +10,13 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
 
 import bpy
+from morphogenesis.backends.mechanical_scene import export_animation
 from morphogenesis.mechanics.gears import Gear, gear_mesh
 from morphogenesis.mechanics.kinematics import (
     train, animation_plan, pose, interference_sample
 )
 from morphogenesis.topology.analysis import analyze_topology
-from morphogenesis.mechanics.gltf_animation import read_glb, merge_rotor_clips
+from morphogenesis.mechanics.gltf_animation import read_glb, merge_rotor_clips, validate_glb
 from morphogenesis.backends.blender import clear_scene, create_mesh, save_blend
 from experiments.mechanics.gears import material, preview
 
@@ -69,43 +70,6 @@ def build(identifier, rotors, plan):
                 raise ValueError("Blender pose disagrees with analytic rotation")
     scene.frame_set(1)
     return objects,reports
-
-
-def export_animation(path):
-    properties=bpy.ops.export_scene.gltf.get_rna_type().properties
-    options={"filepath":str(path),"export_format":"GLB",
-             "export_animations":True,"export_frame_range":True,
-             "export_frame_step":1,"export_force_sampling":True}
-    if "export_animation_mode" in properties and "ACTIVE_ACTIONS" in {
-        item.identifier for item in properties["export_animation_mode"].enum_items
-    }:
-        options["export_animation_mode"]="ACTIVE_ACTIONS"
-    bpy.ops.export_scene.gltf(**options)
-
-
-def validate_glb(path, names, duration):
-    """Check the serialized clip, rather than only its source Blender actions."""
-    doc,_=read_glb(path)
-    animations=doc.get("animations",[])
-    if len(animations)!=1:
-        raise ValueError(f"Expected one synchronized animation, got {len(animations)}")
-    clip=animations[0]
-    channels=[c for c in clip["channels"] if c["target"]["path"]=="rotation"]
-    targets={doc["nodes"][c["target"]["node"]]["name"] for c in channels}
-    if targets!=set(names):
-        raise ValueError("Animation must contain every rotor")
-    seconds=[]
-    for c in channels:
-        sampler=clip["samplers"][c["sampler"]]
-        accessor=doc["accessors"][sampler["input"]]
-        span=accessor["max"][0]-accessor["min"][0]
-        if abs(span-duration)>1e-4:
-            raise ValueError(f"Animation duration mismatch: {span} vs {duration}")
-        if accessor["count"]<3:
-            raise ValueError("Insufficient rotational samples to encode full turns")
-        seconds.append(span)
-    return {"clips":len(animations),"rotation_channels":len(channels),
-            "duration_seconds":max(seconds),"meshes":len(doc.get("meshes",[]))}
 
 
 def main():

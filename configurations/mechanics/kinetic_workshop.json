@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "kinetic_workshop",
+  "fps": 24,
+  "frames_per_turn": 48,
+  "stations": [
+    {"id": "indexer", "kind": "geneva", "source": "transmission", "parameters": {"slots": 4}},
+    {"id": "transmission", "kind": "gear_train", "source": "drive", "parameters": {"teeth": [24, 24]}},
+    {"id": "press", "kind": "slider_crank", "source": "indexer"},
+    {"id": "cam", "kind": "eccentric_cam", "source": "transmission"},
+    {"id": "sky", "kind": "orrery", "source": "drive"},
+    {"id": "reducer", "kind": "planetary", "source": "drive"}
+  ]
+}

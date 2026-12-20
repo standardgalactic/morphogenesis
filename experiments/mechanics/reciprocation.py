@@ -17,41 +17,9 @@ from morphogenesis.mechanics.reciprocation import (
     SliderCrank, pose, animation_plan, parts, mesh_for, transform,
     animation_targets, interpolation_report, joint_error
 )
-from morphogenesis.mechanics.gltf_animation import read_glb,write_glb
-from experiments.mechanics.kinematics import export_animation
-from experiments.mechanics.assembly import material,preview
-
-
-def synchronized_clip(path, expected, duration, mesh_count, name="Slider crank"):
-    """Merge disjoint transform channels from our own generated GLB."""
-    doc,tail=read_glb(path)
-    clips=doc.get("animations",[])
-    if not clips:
-        raise ValueError("No animation exported")
-    merged={"name":name,"channels":[],"samplers":[]}
-    seen=set()
-    moving={name for name,_ in expected}
-    for clip in clips:
-        offset=len(merged["samplers"])
-        merged["samplers"].extend(clip["samplers"])
-        for channel in clip["channels"]:
-            target=channel["target"]
-            key=(doc["nodes"][target["node"]]["name"],target["path"])
-            if key in seen or key[0] not in moving or key[1] not in ("translation","rotation","scale"):
-                raise ValueError(f"Unexpected or duplicate animation channel: {key}")
-            seen.add(key)
-            if key in expected:
-                sampler=clip["samplers"][channel["sampler"]]
-                accessor=doc["accessors"][sampler["input"]]
-                span=accessor["max"][0]-accessor["min"][0]
-                if abs(span-duration)>1e-4 or accessor["count"]<3:
-                    raise ValueError(f"Incorrect duration or sampling: {key}")
-            merged["channels"].append({**channel,"sampler":channel["sampler"]+offset})
-    if not expected<=seen or len(doc.get("meshes",[]))!=mesh_count:
-        raise ValueError(f"Export lost parts or tracks: {expected-seen}")
-    doc["animations"]=[merged]
-    write_glb(path,doc,tail)
-    return dict(clips=1,channels=len(seen),required_channels=len(expected),meshes=mesh_count)
+from morphogenesis.mechanics.gltf_animation import synchronized_clip
+from morphogenesis.backends.mechanical_scene import export_animation
+from morphogenesis.backends.mechanical_scene import material,preview
 
 
 def build(identifier,spec,plan):

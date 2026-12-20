@@ -15,9 +15,9 @@ from morphogenesis.topology.analysis import analyze_topology
 from morphogenesis.mechanics.geneva import (
     Geneva,pose,parts,mesh_for,transform,animation_targets,animation_plan
 )
-from experiments.mechanics.assembly import material,preview
-from experiments.mechanics.kinematics import export_animation
-from experiments.mechanics.reciprocation import synchronized_clip
+from morphogenesis.backends.mechanical_scene import material,preview
+from morphogenesis.backends.mechanical_scene import export_animation
+from morphogenesis.mechanics.gltf_animation import synchronized_clip
 
 
 def build(identifier,spec,plan):

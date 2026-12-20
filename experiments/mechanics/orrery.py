@@ -10,26 +10,16 @@ from time import perf_counter
 ROOT=Path(__file__).resolve().parents[2]
 sys.path.insert(0,str(ROOT))
 import bpy
+from morphogenesis.backends.mechanical_scene import ORRERY_FINISH as FINISH
 from morphogenesis.backends.blender import clear_scene,create_mesh,save_blend
 from morphogenesis.topology.analysis import analyze_topology
 from morphogenesis.mechanics.orrery import (
     Orrery,orbits,moon_ratio,moon_radius,pose,parts,mesh_for,transform,
     animation_targets,animation_plan
 )
-from experiments.mechanics.assembly import preview
-from experiments.mechanics.kinematics import export_animation
-from experiments.mechanics.reciprocation import synchronized_clip
-
-FINISH={
-    "base":((.027,.055,.075),.40,.30),
-    "brass":((.72,.43,.12),.78,.25),
-    "steel":((.53,.63,.73),.82,.25),
-    "sun":((.92,.53,.10),.64,.27),
-    "jade":((.10,.44,.34),.26,.22),
-    "blue":((.09,.26,.61),.28,.21),
-    "copper":((.61,.22,.12),.72,.26),
-    "silver":((.59,.65,.70),.58,.28)
-}
+from morphogenesis.backends.mechanical_scene import preview
+from morphogenesis.backends.mechanical_scene import export_animation
+from morphogenesis.mechanics.gltf_animation import synchronized_clip
 
 
 def material(name):
