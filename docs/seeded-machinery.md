@@ -159,3 +159,6 @@ invent new component families, route physical shafts, optimize
 mechanical advantage, certify contact or detect all interferences.
 A validated recipe is a bounded visual and kinematic prototype, not
 a physically certified machine design.
+
+To rank a generated catalogue and choose a diverse subset for rendering,
+see [Morphological Selection](morphological-selection.md).

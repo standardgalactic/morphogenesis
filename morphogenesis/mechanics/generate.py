@@ -11,6 +11,7 @@ from time import monotonic
 from .composition import REGISTRY, compile_graph, compile_scene
 from .gears import profile
 from .epicyclic import ring_profile
+from .morphology import spatial_metrics
 
 
 GEOMETRY_KINDS = tuple(sorted(set(REGISTRY)-{"ratio"}))
@@ -153,6 +154,7 @@ def assess(recipe,options,plan_only=False):
             raise RuntimeError("Geometry exceeded predicted upper bound; update estimator")
         enforce_budget(options,plan,actual)
         result.update(validation="mesh_and_motion",geometry=actual,
+                      spatial=spatial_metrics(scene),
                       midpoint_translation_error=scene["midpoint_translation_error"],
                       midpoint_angle_error=scene["midpoint_angle_error"],
                       physical_connections_verified=False)
