@@ -1,0 +1,1 @@
+globalThis.MORPHOGENESIS_CAMPUS_BUILDING = "building_29d2bd26430d24ce_01";

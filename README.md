@@ -1,5 +1,7 @@
 # Morphogenesis
 
+[Explore the University](https://standardgalactic.github.io/morphogenesis/)
+
 [Constructive Worlds: Procedural Form and the Spatial Organization of Knowledge](docs/philosophy.md)
 
 Computational geometry and generative spatial systems.

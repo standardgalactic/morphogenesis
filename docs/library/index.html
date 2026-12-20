@@ -22,7 +22,7 @@ main {
 
 .viewport {
     position: relative;
-    min-height: 300px;
+    min-height: 0;
     overflow: hidden;
     background: #0d1210;
 }
@@ -88,6 +88,7 @@ dialog::backdrop { background: #000a; }
 }
 
 aside {
+    min-height: 0;
     overflow-y: auto;
     border-left: 1px solid #405146;
     padding: 20px;
@@ -142,14 +143,54 @@ p { line-height: 1.55; overflow-wrap: anywhere; }
 
 small { color: #91a59a; line-height: 1.5; }
 
-@media (max-width: 730px) {
-    main {
-        display: flex;
-        flex-direction: column;
-        height: auto;
+[hidden] { display: none !important; }
+main.sidebar-closed { grid-template-columns: minmax(0, 1fr); }
+#view { touch-action: none; }
+.viewer-toolbar {
+    position: absolute; top: 10px; left: 10px; right: 10px;
+    display: flex; gap: 8px; z-index: 7; pointer-events: none;
+}
+.viewer-toolbar button { width: auto; margin: 0; pointer-events: auto; }
+#automap-panel {
+    position: absolute; inset: 58px 10px 10px; z-index: 6;
+    display: flex; flex-direction: column; min-height: 0;
+    padding: 10px; border: 1px solid #73917d; background: #101712f7;
+}
+#automap-panel header { display: flex; justify-content: space-between; gap: 8px; }
+#automap { width: 100%; flex: 1; min-height: 0; }
+.map-room-outline { fill: #1d3025; stroke: #92ad98; stroke-width: 1; }
+.map-passage { fill: #15261d; stroke: #718e79; stroke-width: 1; }
+.map-furnishing { fill: #6e5037; stroke: #c7a97b; stroke-width: .6; }
+.map-label { fill: #e0eee3; pointer-events: none; }
+.map-route .map-room-outline, .map-route .map-passage { fill: #59502c; stroke: #e8c16e; stroke-width: 2; }
+.map-current .map-room-outline { stroke: #98e5a4; stroke-width: 2; }
+.map-player path { fill: #f0e4bd; stroke: #0d1210; stroke-width: 1; vector-effect: non-scaling-stroke; }
+.touch-controls { display: none; }
+.touch-controls button {
+    width: 52px; height: 52px; padding: 0; margin: 0; font-size: 20px;
+    background: #101712d9; border-radius: 6px;
+    touch-action: none; user-select: none; -webkit-user-select: none;
+}
+.touch-controls .held { background: #4b6654; }
+.touch-move { display: grid; grid-template-columns: repeat(3, 52px); gap: 4px; }
+.touch-actions { display: flex; gap: 6px; align-items: flex-end; }
+.touch-actions button { width: auto; padding: 0 12px; font-size: 13px; }
+@media (max-width: 730px), (pointer: coarse) {
+    main { display: block; position: relative; height: 100dvh; overflow: hidden; }
+    .viewport { height: 100%; }
+    aside {
+        position: absolute; top: 58px; right: 0; bottom: 0;
+        width: min(360px, 94vw); background: #111714f5;
+        z-index: 8; border: 1px solid #405146;
     }
-    .viewport { height: 65dvh; }
-    aside { border-left: none; }
+    .hud { top: 62px; bottom: auto; left: 10px; max-width: calc(100% - 20px); padding: 6px 9px; }
+    .touch-controls {
+        position: absolute; bottom: max(12px, env(safe-area-inset-bottom)); left: 10px; right: 10px;
+        display: flex; align-items: flex-end; justify-content: space-between;
+        gap: 8px; pointer-events: none;
+    }
+    .touch-controls button { pointer-events: auto; }
+    #looked-at { max-width: 88%; }
 }
 </style>
 </head>
@@ -157,6 +198,25 @@ small { color: #91a59a; line-height: 1.5; }
 <main>
     <section class="viewport">
         <canvas id="view" tabindex="0" aria-label="Explorable library"></canvas>
+        <div class="viewer-toolbar">
+            <button id="toggle-sidebar" aria-controls="sidebar" aria-expanded="true">Directory</button>
+            <button id="toggle-map" aria-controls="automap-panel" aria-expanded="false">Map</button>
+        </div>
+        <section id="automap-panel" aria-label="Floor plan" hidden>
+            <header><span>Floor plan</span><small>▲ You · gold route · green current room</small></header>
+            <svg id="automap" role="img" aria-label="Full library floor plan"></svg>
+        </section>
+        <div class="touch-controls" aria-label="Touch navigation">
+            <div class="touch-move">
+                <span></span><button data-key="w" aria-label="Walk forward">↑</button><span></span>
+                <button data-key="a" aria-label="Strafe left">←</button>
+                <button data-key="s" aria-label="Walk backward">↓</button>
+                <button data-key="d" aria-label="Strafe right">→</button>
+            </div>
+            <div class="touch-actions">
+                <button id="touch-inspect">Inspect</button>
+            </div>
+        </div>
         <div class="crosshair"></div>
         <div id="looked-at" hidden>
             <div id="looked-title"></div>
@@ -168,7 +228,7 @@ small { color: #91a59a; line-height: 1.5; }
             <small id="coordinates"></small>
         </div>
     </section>
-    <aside>
+    <aside id="sidebar">
         <h1>Morphogenesis</h1>
         <small id="statistics"></small>
 
@@ -216,7 +276,7 @@ small { color: #91a59a; line-height: 1.5; }
         W A S D to walk. Arrow keys to look around.
         Click a book to inspect it. Click empty space for mouse control.
         While looking around, click or press Enter to inspect the book in your crosshair.
-        Escape releases the mouse.
+        Escape releases the mouse. Map shows the floor plan. On touch screens, hold the arrows to move and drag the view to look around.
         </small></p>
 
         <p id="error" role="alert"></p>
@@ -242,6 +302,8 @@ small { color: #91a59a; line-height: 1.5; }
 <script src="inspection.js"></script>
 <script src="discovery.js"></script>
 <script src="directory.js"></script>
+<script src="automap.js"></script>
+<script src="touch.js"></script>
 <script src="viewer.js"></script>
 </body>
 </html>

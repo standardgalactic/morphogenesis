@@ -189,6 +189,49 @@
     let selected = null;
 
     const keys = new Set();
+    const touchKeys = globalThis.MorphTouch.heldKeys();
+    const touchButtons = [...document.querySelectorAll("[data-key]")];
+    const sidebar = $("sidebar");
+    const mapPanel = $("automap-panel");
+    const mobile = window.matchMedia("(max-width: 730px), (pointer: coarse)");
+    const updateMap = globalThis.MorphAutomap.create($("automap"), scene);
+    let drag = null;
+    let lastTouch = -Infinity;
+
+    function clearControls() {
+        keys.clear();
+        touchKeys.clear();
+        drag = null;
+        for (const button of touchButtons) button.classList.remove("held");
+    }
+
+    function setSidebar(open) {
+        sidebar.hidden = !open;
+        sidebar.closest("main").classList.toggle("sidebar-closed", !open);
+        $("toggle-sidebar").setAttribute("aria-expanded", String(open));
+        $("toggle-sidebar").textContent = open ? "Hide directory" : "Directory";
+    }
+
+    function setMap(open) {
+        clearControls();
+        mapPanel.hidden = !open;
+        $("toggle-map").setAttribute("aria-expanded", String(open));
+        $("toggle-map").textContent = open ? "Close map" : "Map";
+        if (open) {
+            if (document.pointerLockElement === canvas) document.exitPointerLock();
+            if (mobile.matches) setSidebar(false);
+        }
+        canvas.focus();
+    }
+
+    setSidebar(!mobile.matches);
+    $("toggle-sidebar").addEventListener("click", () => {
+        if (sidebar.hidden && mobile.matches && !mapPanel.hidden) setMap(false);
+        setSidebar(sidebar.hidden);
+        canvas.focus();
+    });
+    $("toggle-map").addEventListener("click", () => setMap(mapPanel.hidden));
+
     const pickBook = inspection.createPicker(scene);
     const dialog = $("book-inspector");
 
@@ -229,7 +272,7 @@
     function openInspection(doc = inspectTarget()) {
         if (!doc || dialog.open) return;
 
-        keys.clear();
+        clearControls();
 
         if (document.pointerLockElement === canvas) {
             document.exitPointerLock();
@@ -537,6 +580,23 @@
     canvas.addEventListener("keydown", e => {
         const key = e.key.toLowerCase();
 
+        if (key === "m" || key === "b") {
+            e.preventDefault();
+            if (!e.repeat) {
+                if (key === "m") setMap(mapPanel.hidden);
+                else {
+                    if (sidebar.hidden && mobile.matches && !mapPanel.hidden) setMap(false);
+                    setSidebar(sidebar.hidden);
+                }
+            }
+            return;
+        }
+        if (key === "escape" && !mapPanel.hidden) {
+            setMap(false);
+            return;
+        }
+        if (!mapPanel.hidden) return;
+
         if (key === "enter") {
             e.preventDefault();
 
@@ -555,11 +615,84 @@
         keys.delete(e.key.toLowerCase());
     });
 
-    window.addEventListener("blur", () => keys.clear());
+    window.addEventListener("blur", clearControls);
     canvas.addEventListener("blur", () => keys.clear());
+    document.addEventListener("visibilitychange", () => {
+        if (document.hidden) clearControls();
+    });
+
+    for (const button of touchButtons) {
+        const release = e => {
+            touchKeys.release(e.pointerId);
+            button.classList.toggle("held", touchKeys.has(button.dataset.key));
+        };
+        button.addEventListener("pointerdown", e => {
+            if (dialog.open || !mapPanel.hidden) return;
+            e.preventDefault();
+            button.setPointerCapture(e.pointerId);
+            touchKeys.press(e.pointerId, button.dataset.key);
+            button.classList.add("held");
+        });
+        button.addEventListener("pointerup", release);
+        button.addEventListener("pointercancel", release);
+        button.addEventListener("lostpointercapture", release);
+        // Keyboard accessibility: buttons can also be held with space/enter.
+        button.addEventListener("keydown", e => {
+            if (![" ", "Enter"].includes(e.key) || dialog.open || !mapPanel.hidden) return;
+            e.preventDefault();
+            touchKeys.press(button.dataset.key, button.dataset.key);
+            button.classList.add("held");
+        });
+        button.addEventListener("keyup", e => {
+            if ([" ", "Enter"].includes(e.key)) {
+                touchKeys.release(button.dataset.key);
+                button.classList.toggle("held", touchKeys.has(button.dataset.key));
+            }
+        });
+        button.addEventListener("blur", () => {
+            touchKeys.release(button.dataset.key);
+            button.classList.toggle("held", touchKeys.has(button.dataset.key));
+        });
+    }
+
+    $("touch-inspect").addEventListener("click", () => openInspection());
+    canvas.addEventListener("pointerdown", e => {
+        if (e.pointerType !== "touch" || dialog.open || !mapPanel.hidden || drag) return;
+        e.preventDefault();
+        lastTouch = performance.now();
+        canvas.setPointerCapture(e.pointerId);
+        drag = {id:e.pointerId,state:globalThis.MorphTouch.dragState(e.clientX,e.clientY)};
+    });
+
+    canvas.addEventListener("pointermove", e => {
+        if (!drag || drag.id !== e.pointerId) return;
+        const [dx,dy] = globalThis.MorphTouch.dragStep(drag.state,e.clientX,e.clientY);
+        yaw += dx*.005;
+        pitch -= dy*.005;
+        pitch = Math.max(-1.3,Math.min(1.3,pitch));
+    });
+
+    canvas.addEventListener("pointerup", e => {
+        if (!drag || drag.id !== e.pointerId) return;
+        lastTouch = performance.now();
+        const tapped = !drag.state.dragged &&
+            Math.hypot(e.clientX-drag.state.startX,e.clientY-drag.state.startY)<8;
+        drag = null;
+        if (tapped) {
+            const doc = inspectClick(e);
+            if (doc) openInspection(doc);
+        }
+    });
+    for (const name of ["pointercancel","lostpointercapture"]) {
+        canvas.addEventListener(name,e => {
+            if (drag?.id === e.pointerId) drag = null;
+        });
+    }
+
 
     canvas.addEventListener("click", event => {
-        if (dialog.open) return;
+        if (dialog.open || !mapPanel.hidden || event.pointerType === "touch" ||
+            performance.now()-lastTouch<700) return;
 
         canvas.focus();
         const doc = inspectClick(event);
@@ -578,7 +711,7 @@
     });
 
     document.addEventListener("mousemove", e => {
-        if (document.pointerLockElement !== canvas) return;
+        if (document.pointerLockElement !== canvas || !mapPanel.hidden) return;
 
         yaw += e.movementX * 0.0025;
         pitch -= e.movementY * 0.0025;
@@ -656,12 +789,13 @@
 
         pitch = Math.max(-1.3, Math.min(1.3, pitch));
 
-        const forward = Number(keys.has("w")) - Number(keys.has("s"));
-        const sideways = Number(keys.has("d")) - Number(keys.has("a"));
+        const held = key => keys.has(key) || touchKeys.has(key);
+        const forward = Number(held("w")) - Number(held("s"));
+        const sideways = Number(held("d")) - Number(held("a"));
 
         const magnitude = Math.hypot(forward, sideways);
 
-        if (magnitude) {
+        if (magnitude && mapPanel.hidden && !dialog.open) {
             const speed = 2.6 * dt / magnitude;
 
             move(
@@ -671,7 +805,14 @@
         }
 
         updateLocation();
-        refreshInspection(now);
+        if (!mapPanel.hidden) {
+            const doc = documents.get(selected);
+            const plan = doc ? wayfinding.routePlan(scene.navigation,lastRoom,doc.room,routeMode()) : null;
+            updateMap(x,y,yaw,currentRoom,plan,doc?.room);
+            $("looked-at").hidden = true;
+        } else {
+            refreshInspection(now);
+        }
         draw();
 
         requestAnimationFrame(frame);
