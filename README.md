@@ -14,6 +14,69 @@ Mathematical generators are maintained independently of rendering and
 export backends. Headless Blender provides an initial environment for
 mesh construction, simulation, visualization, and asset production.
 
+## Gallery
+
+Procedurally generated geometry and headless Blender renders.
+
+<table>
+  <tr>
+    <td align="center">
+      <img src="docs/gallery/spiral-vase.png" width="250" alt="Spiral Vase">
+      <br>Spiral Vase
+    </td>
+    <td align="center">
+      <img src="docs/gallery/honeycomb.png" width="250" alt="Honeycomb Lantern">
+      <br>Honeycomb Lantern
+    </td>
+    <td align="center">
+      <img src="docs/gallery/helical-lantern.png" width="250" alt="Helical Lantern">
+      <br>Helical Lantern
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="docs/gallery/rosette.png" width="250" alt="Jade Rosette">
+      <br>Jade Rosette
+    </td>
+    <td align="center">
+      <img src="docs/gallery/sunflower.png" width="250" alt="Sunflower">
+      <br>Sunflower
+    </td>
+    <td align="center">
+      <img src="docs/gallery/pinecone.png" width="250" alt="Pinecone">
+      <br>Pinecone
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="docs/gallery/amethyst.png" width="250" alt="Amethyst Cluster">
+      <br>Amethyst Cluster
+    </td>
+    <td align="center">
+      <img src="docs/gallery/quartz.png" width="250" alt="Quartz Cluster">
+      <br>Quartz Cluster
+    </td>
+    <td align="center">
+      <img src="docs/gallery/bismuth.png" width="250" alt="Bismuth Terraces">
+      <br>Bismuth Terraces
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="docs/gallery/dendrite.png" width="250" alt="Silver Dendrite">
+      <br>Silver Dendrite
+    </td>
+    <td align="center">
+      <img src="docs/gallery/bud.png" width="250" alt="Spherical Bud">
+      <br>Spherical Bud
+    </td>
+    <td align="center">
+      <img src="docs/gallery/library.png" width="250" alt="Procedural Library">
+      <br>Procedural Library
+    </td>
+  </tr>
+</table>
+
 ## Requirements
 
 - Python 3.10 or later
