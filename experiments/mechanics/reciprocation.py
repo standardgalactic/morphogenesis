@@ -22,13 +22,13 @@ from experiments.mechanics.kinematics import export_animation
 from experiments.mechanics.assembly import material,preview
 
 
-def synchronized_clip(path, expected, duration, mesh_count):
+def synchronized_clip(path, expected, duration, mesh_count, name="Slider crank"):
     """Merge disjoint transform channels from our own generated GLB."""
     doc,tail=read_glb(path)
     clips=doc.get("animations",[])
     if not clips:
         raise ValueError("No animation exported")
-    merged={"name":"Slider crank","channels":[],"samplers":[]}
+    merged={"name":name,"channels":[],"samplers":[]}
     seen=set()
     moving={name for name,_ in expected}
     for clip in clips:

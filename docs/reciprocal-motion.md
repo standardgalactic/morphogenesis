@@ -61,7 +61,7 @@ post-import contact.
 
 This is a visual and analytic rigid-part mechanism, not a manufacturing
 drawing or a stress, bearing, friction or interference simulation.
-The cam/follower half of milestone M4 remains a subsequent experiment.
+The companion [eccentric cam experiment](eccentric-cams.md) develops the cam/follower half of milestone M4.
 
 ## Local usage
 
