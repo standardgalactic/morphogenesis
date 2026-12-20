@@ -131,3 +131,6 @@ between moving parts within a station, or actual transmission efficiency.
 The next layer can replace logical source links with explicit shaft
 and coupling geometry, and add physical feasibility tests independently
 of the recipe and animation compiler.
+
+For autonomous local exploration of the existing component families,
+see [Seeded Machinery](seeded-machinery.md).
