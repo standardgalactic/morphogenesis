@@ -200,6 +200,8 @@ main.sidebar-closed { grid-template-columns: minmax(0, 1fr); }
         <canvas id="view" tabindex="0" aria-label="Explorable library"></canvas>
         <div class="viewer-toolbar">
             <button id="toggle-sidebar" aria-controls="sidebar" aria-expanded="true">Directory</button>
+            <button id="campus-directory" hidden>University</button>
+            <button id="campus-enter" hidden>Enter building</button>
             <button id="toggle-map" aria-controls="automap-panel" aria-expanded="false">Map</button>
         </div>
         <section id="automap-panel" aria-label="Floor plan" hidden>
@@ -304,6 +306,7 @@ main.sidebar-closed { grid-template-columns: minmax(0, 1fr); }
 <script src="directory.js"></script>
 <script src="automap.js"></script>
 <script src="touch.js"></script>
+<script src="campus.js"></script>
 <script src="viewer.js"></script>
 </body>
 </html>

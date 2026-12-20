@@ -102,6 +102,8 @@ def hub(output,buildings,revisions):
             shapes.append(f'<g class="unbuilt">{rect}{label}<title>{title} — not built</title></g>')
             entry=title+' <small>Not built</small>'
         rows.append(f'<tr><td>{entry}</td><td>{len(b.keys)}</td><td><code>{b.identifier}</code></td></tr>')
+    exterior = ('<p><a href="outdoors/index.html">Walk through the campus</a></p>'
+                if (output/"outdoors/index.html").is_file() else "")
     html=f"""<!doctype html>
 <html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Morphogenesis University</title>
@@ -115,6 +117,7 @@ small{{color:#94a79b}} code{{font-size:11px}} @media(max-width:720px){{main{{dis
 </style>
 <h1>Morphogenesis University</h1>
 <p>{sum(len(b.keys) for b in buildings)} works · {len(buildings)} buildings</p>
+{exterior}
 <main><section>
 <svg viewBox="-19 -10 38 {height}" role="img" aria-label="Schematic university site plan">
 <rect class="avenue" x="-2" y="-10" width="4" height="{height}"/>{''.join(shapes)}

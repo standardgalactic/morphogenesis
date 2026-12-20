@@ -13,6 +13,8 @@
         return;
     }
 
+    const campus = scene.campus || null;
+    const entranceAt = () => globalThis.MorphCampus.nearest(campus, x, y);
     const canvas = $("view");
     const gl = canvas.getContext("webgl", { antialias: true });
 
@@ -176,7 +178,7 @@
     }
 
     gl.enable(gl.DEPTH_TEST);
-    gl.clearColor(0.05, 0.08, 0.06, 1);
+    gl.clearColor(...(campus ? [0.53,0.67,0.78,1] : [0.05,0.08,0.06,1]));
 
     let x = scene.spawn.position[0];
     let y = scene.spawn.position[1];
@@ -224,7 +226,24 @@
         canvas.focus();
     }
 
-    setSidebar(!mobile.matches);
+    setSidebar(!campus && !mobile.matches);
+    if (campus) {
+        $("toggle-sidebar").hidden = true;
+        $("campus-directory").hidden = false;
+        $("campus-directory").addEventListener("click", () => window.location.assign("../index.html"));
+        $("campus-enter").addEventListener("click", enterCampus);
+        $("touch-inspect").textContent = "Enter";
+        canvas.setAttribute("aria-label", "Explorable university campus");
+    }
+
+    function enterCampus() {
+        if (!campus || !mapPanel.hidden) return;
+        const entrance = entranceAt();
+        if (entrance && globalThis.MorphCampus.validHref(entrance.href)) {
+            clearControls();
+            window.location.assign(entrance.href);
+        }
+    }
     $("toggle-sidebar").addEventListener("click", () => {
         if (sidebar.hidden && mobile.matches && !mapPanel.hidden) setMap(false);
         setSidebar(sidebar.hidden);
@@ -232,7 +251,7 @@
     });
     $("toggle-map").addEventListener("click", () => setMap(mapPanel.hidden));
 
-    const pickBook = inspection.createPicker(scene);
+    const pickBook = campus ? () => null : inspection.createPicker(scene);
     const dialog = $("book-inspector");
 
     let lastInspection = -Infinity;
@@ -270,6 +289,7 @@
     }
 
     function openInspection(doc = inspectTarget()) {
+        if (campus) { enterCampus(); return; }
         if (!doc || dialog.open) return;
 
         clearControls();
@@ -530,7 +550,7 @@
         }
 
         $("location").textContent =
-            room ? room.title + (near ? ` / ${near}` : "") : "Passage";
+            room ? room.title + (near ? ` / ${near}` : "") : campus ? "University grounds" : "Passage";
 
         $("coordinates").textContent =
             `X ${x.toFixed(2)} · Y ${y.toFixed(2)}`;
@@ -587,7 +607,7 @@
             e.preventDefault();
             if (!e.repeat) {
                 if (key === "m") setMap(mapPanel.hidden);
-                else {
+                else if (!campus) {
                     if (sidebar.hidden && mobile.matches && !mapPanel.hidden) setMap(false);
                     setSidebar(sidebar.hidden);
                 }
@@ -763,7 +783,19 @@
             scene, documents.get(selected), currentRoom, lastRoom, passage?.name, [x, y], routeMode()
         );
 
-        $("guidance").textContent = wayfinding.guidance(target, x, y, yaw);
+        if (campus) {
+            const entrance = entranceAt();
+            const button = $("campus-enter");
+            const ready = entrance && globalThis.MorphCampus.validHref(entrance.href);
+            button.hidden = !entrance || !mapPanel.hidden;
+            button.disabled = !ready;
+            $("guidance").textContent = entrance
+                ? entrance.title + " · " + entrance.books + " books · " +
+                  (ready ? "Enter or tap Enter building" : "Interior not built")
+                : "Follow the avenue to a building entrance.";
+        } else {
+            $("guidance").textContent = wayfinding.guidance(target, x, y, yaw);
+        }
 
         drawSigns({
             eye: [x, y, scene.spawn.eye_height],
