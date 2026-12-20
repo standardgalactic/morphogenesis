@@ -1,5 +1,7 @@
 # Morphogenesis
 
+[Constructive Worlds: Procedural Form and the Spatial Organization of Knowledge](docs/philosophy.md)
+
 Computational geometry and generative spatial systems.
 
 Morphogenesis is an experimental framework for the algorithmic
