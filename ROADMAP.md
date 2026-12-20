@@ -1,30 +1,36 @@
 # Research Roadmap
 
-Morphogenesis is a laboratory for reproducible geometric construction, procedural asset generation, structural analysis and the evolution of constructed forms. Headless Blender serves as the principal export and rendering backend, while mathematical and combinatorial operations should remain independently testable whenever practical.
+Morphogenesis is an experimental framework for reproducible geometric construction, procedural asset generation, structural analysis, spatial knowledge organization and the evolution of constructed forms. Headless Blender serves as the principal export and rendering backend, while mathematical and combinatorial operations should remain independently testable whenever practical.
 
 The goal is not to maximize the number of generated assets. It is to develop a small, extensible repertoire of generative operations, constraints and composition rules from which increasingly diverse objects and environments can be constructed.
 
 This is a living research agenda, not a release schedule. The order is provisional, and a completed milestone should have a demonstrable experiment rather than merely a new module.
 
-## Current foundations
+## Current foundations (December 2026)
 
 The project has developed parametric surfaces, discrete topology and differential geometry, variational experiments, extrusion, revolution, sweeping, lofting, shell construction, room and corridor assembly, graph realization, routing, boundary consolidation, navigability, semantic manifests, corpus integration, interactive library exploration, photometric rendering and several families of procedural assets.
 
 The recent asset work includes vessels, lanterns, wings, botanical arrangements, crystals, implicit surfaces, woven strands and recursive branching. These provide a vocabulary for subsequent composition. In particular, a closed mesh boundary does not by itself guarantee an intersection-free solid, a mechanically valid component, or a physically accurate simulation.
 
+The spatial architecture now includes recursive grammars, semantic cartography, corpus acquisition, book inspection, relational discovery, vector automaps, mobile navigation and independently generated disciplinary buildings. The reference university contains **120 works in seven buildings**, with a walkable exterior, reciprocal entrances and a public static deployment at [Morphogenesis University](https://standardgalactic.github.io/morphogenesis/). Interior and exterior scenes are linked by portals; their footprints are not yet geometrically reconciled.
+
+Procedural variation, contact sheets, reference involute gears, synchronized rotary animation and component assemblies are also implemented. The project now supports both reusable asset construction for prospective games, cinema and animation, and the spatial organization of knowledge. See [Constructive Worlds](docs/philosophy.md) for the conceptual relationship between these objectives.
+
+A milestone marked implemented denotes a documented reference capability with associated regression tests or demonstrations. It does not imply exhaustive geometric or physical validation, production readiness, or a freshly measured full-suite result.
+
 ## Active research track: procedural machinery
 
 The first objective is a family of original, animated mechanical assemblies built from parameterized parts and explicit kinematic relationships. Start with geometry and analytically prescribed motion, then add increasingly sophisticated constraints. Do not mistake animated motion for a verified engineering design.
 
-| Milestone | Capability | Demonstration | Acceptance criterion |
-| --- | --- | --- | --- |
-| M1. Toothed Geometry | Involute spur gears, axial bores, tooth counts, module, pressure angle and face width | Three gears and a compatible pair | Closed orientable gear boundaries; pitch and base radii agree with definitions; tooth periodicity; rejected invalid parameters |
-| M2. Kinematic Coupling | Local coordinate frames, rotary joints, phase, fixed axis separation and signed transmission ratios | Two counter-rotating external gears | Analytic angular ratio and center distance hold throughout a sampled revolution; phase and clearance inspected separately |
-| M3. Mechanical Assemblies | Shafts, hubs, bushings, spacers, housings and mating connectors | Enclosed gear train with an exploded view | Deterministic part identities, transforms and assembly manifest; no accidental placement duplication |
-| M4. Reciprocal Motion | Crank, connecting rod, slider, eccentric cam and follower | Hand-cranked reciprocating mechanism | Prescribed linkage lengths and travel bounds hold; impossible geometries rejected; no singular pose used without handling |
-| M5. Epicyclic Motion | Sun, ring and planet gears, carriers and coaxial constraints | Animated planetary transmission | Tooth count compatibility and analytic angular velocity relationships; no claim of load capacity |
-| M6. Mechanical Time | Periodic drives, indexing, intermittent motion and phase composition | Original orrery or kinetic automaton | Stable playback, reproducible phase relationships and declared cycle or non-repeating period |
-| M7. Mechanism Recipes | Typed component interfaces, assembly recipes and constraint-aware variation | Locally generated families of gearboxes and automata | Recipes reconstruct geometry and animation without an LLM; candidate counts and runtime are bounded |
+| Milestone | Status | Capability | Demonstration | Acceptance criterion |
+| --- | --- | --- | --- | --- |
+| M1. Toothed Geometry | Implemented ([notes](docs/toothed-geometry.md)) | Involute spur gears, axial bores, tooth counts, module, pressure angle and face width | Three gears and a compatible pair | Closed orientable gear boundaries; pitch and base radii agree with definitions; tooth periodicity; rejected invalid parameters |
+| M2. Kinematic Coupling | Implemented ([notes](docs/kinematic-coupling.md)) | Local coordinate frames, rotary joints, phase, fixed axis separation and signed transmission ratios | Two counter-rotating external gears | Analytic angular ratio and center distance hold throughout a sampled revolution; phase and clearance inspected separately |
+| M3. Mechanical Assemblies | Reference implementation ([notes](docs/mechanical-assemblies.md)) | Shafts, bearing housings, spacers, collars and a bedplate with explicit rotor associations | Two- and three-gear bench transmissions and a static exploded view | Stable part identities, axial relationships, component topology and prescribed rotor motion; enclosure and mechanical load validation remain open |
+| M4. Reciprocal Motion | Next | Crank, connecting rod, slider, eccentric cam and follower | Hand-cranked reciprocating mechanism | Prescribed linkage lengths and travel bounds hold; impossible geometries rejected; no singular pose used without handling |
+| M5. Epicyclic Motion | Planned | Sun, ring and planet gears, carriers and coaxial constraints | Animated planetary transmission | Tooth count compatibility and analytic angular velocity relationships; no claim of load capacity |
+| M6. Mechanical Time | Partial: full-orientation rotary cycles | Periodic drives, indexing, intermittent motion and phase composition | Original orrery or kinetic automaton | Stable playback, reproducible phase relationships and declared cycle or non-repeating period |
+| M7. Mechanism Recipes | Planned | Typed component interfaces, assembly recipes and constraint-aware variation | Locally generated families of gearboxes and automata | Recipes reconstruct geometry and animation without an LLM; candidate counts and runtime are bounded |
 
 The initial gear model should distinguish pitch radius from root and outside radii, and distinguish an approximate root transition from a manufactured cutter profile. A gear pair should not be called mechanically validated solely because its angular ratio and appearance are correct. Tooth contact, interference, tolerances, backlash, strength, wear and fabrication constraints require separate analysis.
 
@@ -32,7 +38,7 @@ For M1, use conventional external spur-gear parameters, with a reference involut
 
 For M2, two ideal external gears with tooth counts N1 and N2 and a compatible module m have pitch radii mN1/2 and mN2/2. Their signed angular velocities obey omega2 = -(N1/N2) omega1. The reference center distance is m(N1+N2)/2. These identities furnish inexpensive regression tests independent of Blender.
 
-Proposed package boundaries, subject to inspection of existing interfaces:
+Package organization (extend these interfaces as needed):
 
     morphogenesis/mechanics/      profiles, parts, joints, kinematics
     experiments/mechanics/       bounded, individually runnable studies
@@ -44,7 +50,29 @@ Proposed package boundaries, subject to inspection of existing interfaces:
 
 Do not create all of these directories in advance. Introduce them as the implementation needs them.
 
+## Active research track: spatial knowledge environments (U)
+
+This track extends the existing architecture, corpus compiler and viewer rather than creating a separate spatial engine. The university is one application of the same constructive machinery used for other assets.
+
+| Milestone | Status | Capability and demonstration |
+| --- | --- | --- |
+| U1. Spatial library | Implemented | Corpus acquisition, semantic organization, room realization, shelves, book inspection and document-level discovery |
+| U2. Spatial navigation | Implemented | Collision-aware walking, wayfinding, vector automap, keyboard and touch navigation |
+| U3. Disciplinary precincts | Implemented | Bounded corpus partitioning and independently generated, revisioned library interiors |
+| U4. Collegiate landscapes | Implemented | Walkable schematic exterior and navigable paths to library entrances |
+| U5. Reciprocal thresholds | Implemented | Exit doors and return to the corresponding exterior doorway, with the original directory preserved |
+| U6. Public university | Implemented | Static site published under docs/university, with the campus as the canonical Pages entry point |
+| U7. Morphological museum | Next candidate | Inspect actual procedural models, renders, generator provenance and parameters in curated exhibition halls |
+| U8. Campus-wide discovery | Planned | Search across buildings, preserve cross-building references and provide spatial routes or explicit transitions to results |
+| U9. Integrated environments | Planned | Reconcile exterior and interior footprints, develop reusable placement and exhibition interfaces, and expand the campus as warranted |
+
+The first museum should contain a small, deliberately curated selection from the existing asset families. The acceptance criterion is that each exhibit can be inspected and traced to its generative procedure without recompiling all of the library buildings. Large meshes should be streamed or independently loaded rather than permanently incorporated into every scene. The existing README image gallery is a completed visual catalogue, not yet a walkable museum.
+
+Campus placement is currently schematic. Neither a semantic similarity score nor physical proximity constitutes a proof of conceptual equivalence. Cross-building citation navigation, precise architectural envelopes, and a unified outdoor/interior collision model require further work.
+
 ## Subsequent and parallel research tracks
+
+These tracks describe additional research questions, not entirely unimplemented subsystems. In particular, earlier implicit surfaces and branching experiments support F and D; variant generation and contact sheets provide a partial basis for C; the university demonstrates initial parcel placement and pedestrian infrastructure relevant to S; and the rotary animation exporter already supplies part of A. Their stronger acceptance criteria remain to be investigated.
 
 ### Compositional construction (C)
 
@@ -124,21 +152,21 @@ Geometry alone is not an acoustic simulation or a verified instrument design. Re
 
 | Priority | Deliverable | Reason |
 | --- | --- | --- |
-| Now | M1 toothed profiles | Small, concrete combination of analytic geometry and reusable asset generation |
-| Next | M2 rotary coupling | Introduces motion and verifiable relations between separate objects |
-| Next | M3 assemblies and M4 reciprocation | Establishes a general language for mechanical components |
-| Then | M5 and M6 | Demonstrates complex but analytically constrained motion |
-| Alongside | C1 and C2 | Turns tested mechanisms and earlier generators into locally editable recipes |
-| After basic mechanics | F1 and D1 | Recombines prior implicit and branching work with event-based construction |
-| Later | O, G, S, I, A, T, Q | Expand the laboratory as their prerequisites mature and interest warrants |
+| Established | M1–M3, U1–U6 | Reference gear geometry, prescribed motion, component assemblies and the public university |
+| Next | M4 reciprocation | Extend rotary joints to constrained translating linkages |
+| Parallel candidate | U7 morphological museum | Connect the generated asset families with the navigable university |
+| Alongside | C1 and C2 | Generalize existing variant generators into typed, locally editable construction recipes |
+| Then | M5 and M6 | Demonstrate epicyclic and intermittent mechanisms beyond the existing rotary cycles |
+| After basic mechanics | F1 and D1 | Recombine implicit and branching work with event-based construction |
+| Later | U8–U9, O, G, S, I, A, T, Q | Extend the framework as prerequisites mature and interest warrants |
 
-There is no requirement to complete one entire track before beginning another. Revisit this sequence after a working mechanical assembly, then decide which research question has become most compelling.
+There is no requirement to complete one entire track before beginning another. The reference mechanical assemblies and university release are a natural checkpoint. Choose the next independent study based on the most compelling research question rather than requiring a complete linear sequence.
 
 ## Experiment discipline
 
 Default studies should be inexpensive enough for interactive iteration. Prefer targeted unit tests, short preview renders and a single small demonstration. Before expensive optimization, extraction, animation or simulation, estimate the workload and time using a small pilot. Report progress, elapsed time and an observed ETA; never treat an unmeasured runtime estimate as a guarantee.
 
-As an initial working convention, target new unit tests that complete within five seconds on the development machine, and small headless Blender experiments that finish within about thirty seconds. These are objectives rather than performance guarantees. Use explicit timeouts for first runs, and require an intentional opt-in for larger jobs. Do not start long runs automatically.
+As a working convention, target new targeted unit tests that complete within five seconds on the development machine, and small headless Blender experiments that finish within about thirty seconds. These are objectives rather than performance guarantees. Use explicit timeouts for first runs, and require an intentional opt-in for larger jobs. Do not start long runs automatically.
 
 Each milestone should produce a reusable mechanism, tests appropriate to the claimed properties, one documented experiment, a manifest where useful, and a representative preview when visual inspection matters. Keep generated bulk assets and temporary renders local unless deliberately curating a release.
 
