@@ -201,6 +201,134 @@ def plain_tex(text):
     return compact(text.replace(r"\\", " "))
 
 
+
+# Title pages often contain typesetting instructions rather than words.
+# Keep this separate from abstract extraction, where mathematical TeX may
+# carry information that should not be removed.
+_TITLE_DISCARD = {
+    "vspace": 1, "hspace": 1, "rule": 2, "color": 1,
+    "fontsize": 2, "setlength": 2, "addtolength": 2,
+}
+_TITLE_WRAPPERS = {
+    "textbf", "textit", "emph", "textsc", "textrm", "texttt",
+    "textsf", "textnormal", "mbox", "underline", "MakeUppercase",
+    "MakeLowercase",
+}
+_TITLE_DECLARATIONS = {
+    "tiny", "scriptsize", "footnotesize", "small", "normalsize",
+    "large", "Large", "LARGE", "huge", "Huge", "bfseries",
+    "itshape", "scshape", "rmfamily", "sffamily", "ttfamily",
+    "normalfont", "selectfont", "centering", "raggedright",
+    "raggedleft", "noindent", "protect",
+}
+_TITLE_BREAKS = {"newline", "linebreak", "par", "quad", "qquad",
+                 "enspace", "hfill", "vfill", "medskip", "bigskip", "smallskip"}
+_LENGTH_BRACKET = re.compile(
+    r"\[\s*[+-]?(?:\d+(?:\.\d*)?|\.\d+)\s*"
+    r"(?:pt|pc|in|bp|cm|mm|dd|cc|sp|em|ex)\s*\]"
+)
+
+
+def plain_tex_title(text):
+    """Remove common decorative title-page TeX without executing macros.
+
+    Unknown commands and their immediately following braced arguments are
+    retained, rather than silently deleting possible mathematical content.
+    """
+    def skip_space(i):
+        while i < len(text) and text[i].isspace():
+            i += 1
+        return i
+
+    def group(i):
+        i = skip_space(i)
+        if i >= len(text) or text[i] != "{":
+            return None, i
+        value = balanced_group(text, i)
+        end = i + len(value) + 2
+        if end > len(text) or text[end - 1] != "}":
+            return None, i
+        return value, end
+
+    def optional(i):
+        j = skip_space(i)
+        if j < len(text) and text[j] == "[":
+            end = text.find("]", j + 1)
+            if end >= 0:
+                return end + 1
+        return i
+
+    out = []
+    i = 0
+    while i < len(text):
+        ch = text[i]
+        if ch == "\\":
+            match = re.match(r"\\([A-Za-z]+\*?|.)", text[i:], re.S)
+            if not match:
+                out.append(ch)
+                i += 1
+                continue
+            name = match.group(1)
+            end = i + len(match.group(0))
+            base = name.rstrip("*")
+            if name == "\\":
+                i = optional(end)
+                out.append(" ")
+                continue
+            if name in ("&", "%", "_", "#", "$", "{", "}"):
+                out.append(name)
+                i = end
+                continue
+            if name in (" ", ",", ";", ":", "!", "-"):
+                out.append(" ")
+                i = end
+                continue
+            if base in _TITLE_DISCARD or base in ("textcolor", "texorpdfstring"):
+                j = optional(end)
+                args = []
+                count = _TITLE_DISCARD.get(base, 2)
+                for _ in range(count):
+                    value, new = group(j)
+                    if value is None:
+                        break
+                    args.append(value)
+                    j = new
+                if len(args) == count:
+                    if base in ("textcolor", "texorpdfstring"):
+                        # Process the retained argument in the same scanner,
+                        # without recursively expanding unknown macros.
+                        text = text[:i] + args[-1] + text[j:]
+                        continue
+                    i = j
+                    out.append(" ")
+                    continue
+            if base in _TITLE_WRAPPERS or base in _TITLE_DECLARATIONS or base in _TITLE_BREAKS:
+                i = optional(end) if base in _TITLE_BREAKS else end
+                if base not in _TITLE_WRAPPERS:
+                    out.append(" ")
+                continue
+            # Unknown TeX command: preserve any immediately following groups.
+            j = end
+            while True:
+                value, new = group(j)
+                if value is None:
+                    break
+                j = new
+            out.append(text[i:j])
+            i = j
+            continue
+        length = _LENGTH_BRACKET.match(text, i)
+        if length:
+            i = length.end()
+            out.append(" ")
+            continue
+        if ch in "{}":
+            i += 1
+            continue
+        out.append(" " if ch == "~" else ch)
+        i += 1
+    return compact("".join(out))
+
 def latex_metadata(text):
     text = strip_tex_comments(text)
     result = {}
@@ -214,7 +342,7 @@ def latex_metadata(text):
         title = balanced_group(text, match.end()-1)
 
         if title:
-            result["title"] = plain_tex(title)
+            result["title"] = plain_tex_title(title)
 
     abstract = re.search(
         r"\\begin\s*\{abstract\}(.*?)\\end\s*\{abstract\}",
