@@ -14,6 +14,11 @@
     }
 
     const campus = scene.campus || null;
+    if (campus) globalThis.MorphCampus.restoreOutside(scene, window.location.search);
+    else if (globalThis.MORPHOGENESIS_CAMPUS_BUILDING) {
+        globalThis.MorphCampus.installReturn(scene, globalThis.MORPHOGENESIS_CAMPUS_BUILDING);
+    }
+    const exitAt = () => globalThis.MorphCampus.exitNear(scene, x, y);
     const entranceAt = () => globalThis.MorphCampus.nearest(campus, x, y);
     const canvas = $("view");
     const gl = canvas.getContext("webgl", { antialias: true });
@@ -236,6 +241,16 @@
         canvas.setAttribute("aria-label", "Explorable university campus");
     }
 
+    if (scene.campusExit) {
+        $("campus-enter").textContent = "Exit to campus";
+        $("campus-enter").addEventListener("click", leaveCampus);
+    }
+    function leaveCampus() {
+        if (!exitAt() || !mapPanel.hidden || dialog.open) return;
+        clearControls();
+        window.location.assign(scene.campusExit.href);
+    }
+
     function enterCampus() {
         if (!campus || !mapPanel.hidden) return;
         const entrance = entranceAt();
@@ -290,6 +305,7 @@
 
     function openInspection(doc = inspectTarget()) {
         if (campus) { enterCampus(); return; }
+        if (exitAt() && !dialog.open && mapPanel.hidden) { leaveCampus(); return; }
         if (!doc || dialog.open) return;
 
         clearControls();
@@ -794,7 +810,14 @@
                   (ready ? "Enter or tap Enter building" : "Interior not built")
                 : "Follow the avenue to a building entrance.";
         } else {
-            $("guidance").textContent = wayfinding.guidance(target, x, y, yaw);
+            const atExit = exitAt();
+            if (scene.campusExit) {
+                $("campus-enter").hidden = !atExit || !mapPanel.hidden || dialog.open;
+                $("touch-inspect").textContent = atExit ? "Exit" : "Inspect";
+            }
+            $("guidance").textContent = atExit
+                ? "Exit to campus · Enter or tap Exit to campus"
+                : wayfinding.guidance(target, x, y, yaw);
         }
 
         drawSigns({

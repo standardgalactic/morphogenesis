@@ -16,10 +16,14 @@ Serve the university directory with a local HTTP server. The index
 includes a link to the outdoors. Walk toward a door and press Enter or
 the Enter building button; unbuilt interiors are labeled but disabled.
 Use the University button to return to the overview, and M to open
-the automap. Interiors retain their original Campus return link.
+the automap. In each library a door marked EXIT TO CAMPUS is behind the
+initial viewpoint. Approach it and press Enter or tap Exit to campus
+to appear outside that same building, facing the avenue. The original
+Campus return link still leads to the overview.
 
 The exterior reads campus.json without changing the existing revisions
-or rebuilding an interior. Re-export it after changing the built
+or rebuilding an interior. Each export also refreshes the generated viewers of ready interiors
+without replacing their scene.js or recomputing their revision. Re-export it after changing the built
 interiors. If the campus planner is run after changes to Python or
 viewer source, it computes new interior revisions; build those before
 exporting the exterior again. There is no automatic publication.

@@ -9,6 +9,7 @@ from time import perf_counter
 
 from .planning import Building
 from .__main__ import hub, viewer_files
+from .returns import refresh_returns
 
 ID = re.compile(r"building_[0-9a-f]{16}_[0-9]{2}")
 REV = re.compile(r"[0-9a-f]{12}")
@@ -129,6 +130,8 @@ def export(root):
             encoding="utf-8")
         for file in stage.iterdir():
             file.replace(target/file.name)
+    count = refresh_returns(root,scene["campus"]["entrances"])
+    print(f"Installed campus return doors in {count} libraries",flush=True)
     hub(root,buildings,revisions)
     return scene
 

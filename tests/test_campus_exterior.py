@@ -20,8 +20,9 @@ class TestExterior(TestCase):
         (root/"campus.json").write_text(json.dumps(plan))
         ready=root/"buildings"/(buildings[0].identifier+"-abcdef012345")
         ready.mkdir(parents=True)
-        for file in ("index.html","scene.js"):
-            (ready/file).touch()
+        (ready/"index.html").write_text(
+            '<button id="toggle-map">Map</button>\n<script src="viewer.js"></script>')
+        (ready/"scene.js").write_text("original scene")
         return plan
 
     def test_export(self):
@@ -39,6 +40,14 @@ class TestExterior(TestCase):
             self.assertTrue((root/"outdoors/campus.js").is_file())
             self.assertIn("outdoors/index.html",(root/"index.html").read_text())
             self.assertEqual((root/"campus.json").read_text(),json.dumps(plan))
+            ready = next((root/"buildings").iterdir())
+            html = (ready/"index.html").read_text()
+            self.assertIn('src="campus-return.js"',html)
+            self.assertIn('id="campus-enter"',html)
+            self.assertIn(plan["buildings"][0]["identifier"],(ready/"campus-return.js").read_text())
+            self.assertEqual((ready/"scene.js").read_text(),"original scene")
+            export(root)
+            self.assertEqual((ready/"index.html").read_text(),html)
 
     def test_invalid_plot(self):
         with TemporaryDirectory() as directory:
