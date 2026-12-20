@@ -42,15 +42,15 @@ def material(name,color,roughness=0.55):
     return result
 
 
-def build(name):
-    asset = BOTANICAL[name]()
+def build(name,asset=None,identifier=None):
+    asset = BOTANICAL[name]() if asset is None else asset
     report = analyze_topology(asset.vertices,asset.faces)
     if not (report["closed"] and report["orientable"] and
             report["connected_components"]==asset.organs+1 and
             report["euler_characteristic"]==2*(asset.organs+1)):
         raise ValueError(f"Invalid component topology: {name}")
     clear_scene()
-    obj = create_mesh(name,asset.vertices,asset.faces)
+    obj = create_mesh(identifier or name,asset.vertices,asset.faces)
     names = sorted(set(asset.materials))
     for key in names:
         obj.data.materials.append(material(key,COLORS[key],0.42 if key in
@@ -64,7 +64,7 @@ def build(name):
     return obj,{**report,"organs":asset.organs}
 
 
-def render(name,obj,size,samples):
+def render(name,obj,size,samples,identifier=None,folder="phyllotaxis"):
     corners = [Vector(x) for x in obj.bound_box]
     lo = Vector(tuple(min(v[i] for v in corners) for i in range(3)))
     hi = Vector(tuple(max(v[i] for v in corners) for i in range(3)))
@@ -104,7 +104,7 @@ def render(name,obj,size,samples):
     scene.render.resolution_y = size
     scene.render.resolution_percentage = 100
     scene.render.image_settings.file_format = "PNG"
-    dest = ROOT/"renders"/"phyllotaxis"/f"{name}-{size}-s{samples}.png"
+    dest = ROOT/"renders"/folder/f"{identifier or name}-{size}-s{samples}.png"
     dest.parent.mkdir(parents=True,exist_ok=True)
     scene.render.filepath = str(dest)
     print(f"Rendering ONE preview: {size}x{size}, {samples} CPU samples, 4 threads",flush=True)

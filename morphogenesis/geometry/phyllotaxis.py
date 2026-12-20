@@ -1,17 +1,19 @@
 """Golden-angle botanical assemblies from closed parametric components."""
 
-from dataclasses import dataclass
-from math import cos, sin, sqrt, pi, tau
+from dataclasses import dataclass, field
+from math import cos, sin, sqrt, pi, tau, isfinite
 
 
 GOLDEN_ANGLE = pi*(3-sqrt(5))
 MAX_ORGANS = 512
 
 
-def spiral_angles(count):
+def spiral_angles(count, divergence=GOLDEN_ANGLE):
     if type(count) is not int or not 1 <= count <= MAX_ORGANS:
         raise ValueError("Organ count outside budget")
-    return tuple((i*GOLDEN_ANGLE)%tau for i in range(count))
+    if not isfinite(divergence) or not 0 < divergence < tau:
+        raise ValueError("Invalid angular divergence")
+    return tuple((i*divergence)%tau for i in range(count))
 
 
 @dataclass
@@ -20,10 +22,12 @@ class BotanicalAsset:
     faces: list
     materials: list
     organs: int = 0
+    component_ranges: list = field(default_factory=list)
 
     def append(self, vertices, faces, material):
         offset = len(self.vertices)
         self.vertices.extend(vertices)
+        self.component_ranges.append((offset,len(self.vertices),material))
         self.faces.extend(tuple(offset+i for i in f) for f in faces)
         self.materials.extend([material]*len(faces))
 
@@ -94,8 +98,8 @@ def leaf(angle,r,z,length,rise,bend,width,thickness,levels=12,sides=10):
     return spindle(rings,(r*ca,r*sa,z),(rr*ca,rr*sa,zz))
 
 
-def succulent(count=52):
-    angles = spiral_angles(count)
+def succulent(count=52, divergence=GOLDEN_ANGLE):
+    angles = spiral_angles(count,divergence)
     asset = BotanicalAsset([],[],[],count)
     asset.append(*ellipsoid((0,0,0.19),(0.35,0.35,0.19)), "stem")
     for i,angle in enumerate(angles):
@@ -111,8 +115,8 @@ def succulent(count=52):
     return asset
 
 
-def pinecone(count=96):
-    angles = spiral_angles(count)
+def pinecone(count=96, divergence=GOLDEN_ANGLE):
+    angles = spiral_angles(count,divergence)
     asset = BotanicalAsset([],[],[],count)
     asset.append(*ellipsoid((0,0,1.03),(0.68,0.68,1.03),segments=32,levels=20),"wood")
     for i,angle in enumerate(angles):
@@ -127,8 +131,8 @@ def pinecone(count=96):
     return asset
 
 
-def seedhead(count=240):
-    angles = spiral_angles(count)
+def seedhead(count=240, divergence=GOLDEN_ANGLE):
+    angles = spiral_angles(count,divergence)
     asset = BotanicalAsset([],[],[],count)
     radius = 1.15
     asset.append(*ellipsoid((0,0,0.23),(radius,radius,0.23),segments=48,levels=16),
@@ -151,8 +155,8 @@ def seedhead(count=240):
     return asset
 
 
-def spherical_bud(count=144):
-    angles = spiral_angles(count)
+def spherical_bud(count=144, divergence=GOLDEN_ANGLE):
+    angles = spiral_angles(count,divergence)
     asset = BotanicalAsset([],[],[],count)
     asset.append(*ellipsoid((0,0,0.98),(0.73,0.73,0.96),segments=32,levels=20),
                  "green_core")
