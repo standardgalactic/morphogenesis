@@ -75,6 +75,62 @@ Procedurally generated geometry and headless Blender renders.
       <br>Procedural Library
     </td>
   </tr>
+  <tr>
+    <td align="center">
+      <img src="docs/gallery/coral.png" width="250" alt="Antler Coral">
+      <br>Antler Coral
+    </td>
+    <td align="center">
+      <img src="docs/gallery/filigree.png" width="250" alt="Gilded Filigree">
+      <br>Gilded Filigree
+    </td>
+    <td align="center">
+      <img src="docs/gallery/gyroid.png" width="250" alt="Gyroid Orb">
+      <br>Gyroid Orb
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="docs/gallery/gyroid-variant.png" width="250" alt="Gyroid Variation">
+      <br>Gyroid Variation
+    </td>
+    <td align="center">
+      <img src="docs/gallery/braided-ring.png" width="250" alt="Braided Ring">
+      <br>Braided Ring
+    </td>
+    <td align="center">
+      <img src="docs/gallery/woven-shell.png" width="250" alt="Woven Shell">
+      <br>Woven Shell
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="docs/gallery/gear-pair.png" width="250" alt="Involute Gears">
+      <br>Involute Gears
+    </td>
+    <td align="center">
+      <img src="docs/gallery/spur-gear.png" width="250" alt="Spur Gear">
+      <br>Spur Gear
+    </td>
+    <td align="center">
+      <img src="docs/gallery/coupled-train.png" width="250" alt="Kinematic Train">
+      <br>Kinematic Train
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="docs/gallery/bench-transmission.png" width="250" alt="Bench Transmission">
+      <br>Bench Transmission
+    </td>
+    <td align="center">
+      <img src="docs/gallery/bench-train.png" width="250" alt="Mechanical Assembly">
+      <br>Mechanical Assembly
+    </td>
+    <td align="center">
+      <img src="docs/gallery/exploded-transmission.png" width="250" alt="Exploded Transmission">
+      <br>Exploded Transmission
+    </td>
+  </tr>
 </table>
 
 ## Requirements
