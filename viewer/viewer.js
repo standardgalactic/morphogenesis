@@ -577,8 +577,11 @@
         "arrowup", "arrowdown"
     ]);
 
+    const lookAliases = {j:"arrowleft", k:"arrowdown", l:"arrowup", ";":"arrowright"};
+    const controlKey = key => lookAliases[key.toLowerCase()] || key.toLowerCase();
+
     canvas.addEventListener("keydown", e => {
-        const key = e.key.toLowerCase();
+        const key = controlKey(e.key);
 
         if (key === "m" || key === "b") {
             e.preventDefault();
@@ -612,7 +615,7 @@
     });
 
     window.addEventListener("keyup", e => {
-        keys.delete(e.key.toLowerCase());
+        keys.delete(controlKey(e.key));
     });
 
     window.addEventListener("blur", clearControls);
